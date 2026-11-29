@@ -1,0 +1,1112 @@
+{
+  "caseset_version": "2026-11-25-v2",
+  "caseset_sha256": "bcafef862c6b8edd796ff1db59b75872b02dfd96bcf37480e29b42d1c775ee18",
+  "created_at_utc": "20261125T060017_381907Z",
+  "engine": "semantic",
+  "actual_search": true,
+  "limit": 5,
+  "max_candidates": 10,
+  "model": "gpt-4o-mini",
+  "llm_enabled": true,
+  "database_game_count": 1189,
+  "records": [
+    {
+      "case": {
+        "number": 14,
+        "query": "블록을 움직여 게임 규칙 자체를 바꾸는 퍼즐 게임",
+        "expected": [
+          996
+        ],
+        "forbidden": [
+          6,
+          842,
+          1020
+        ],
+        "expected_mode": "all",
+        "constraints": {},
+        "basis": "Baba Is You는 규칙 블록을 움직여 동작과 목표를 바꾼다고 설명한다."
+      },
+      "status": "CHECKS_PASS",
+      "baseline_games": [
+        {
+          "game_id": 6,
+          "title": "Portal",
+          "title_ko": "포탈",
+          "description": "Every single time you click your mouse while holding a gun, you expect bullets to fly and enemies to fall. But here you will try out the FPS game filled with environmental puzzles and engaging story. \r\nSilent template for your adventures, Chell, wakes up in a testing facility. She’s a subject of experiments on instant travel device, supervised by snarky and hostile GLaDOS.\r\nPlayers will have to complete the tests, room by room, expecting either reward, freedom or more tests. By using the gun, that shoots portals (Portal-Gun™), players will move blocks, travel great distance quickly and learn about your current situation, which is unraveled through environmental storytelling. What you will be told might be different from what you will see.\r\nWhite environments will guide the player’s portal placement, forcing them to pay attention to the surroundings.  Portal creates tension, allowing either solving puzzles at your own leisure or moving quickly, due to the time limit or threats.",
+          "description_ko": "총을 든 채 마우스를 클릭할 때마다 당신은 으레 총알이 날아가고 적이 쓰러지기를 기대한다. 하지만 여기서는 환경을 활용한 퍼즐과 흥미진진한 이야기로 가득 찬 FPS 게임을 만나게 된다.\n당신의 모험을 위한 말 없는 분신인 첼은 한 실험 시설에서 깨어난다. 그녀는 빈정대고 적대적인 글라도스(GLaDOS)의 감독 아래, 순간 이동 장치 실험의 피험자가 된다.\n플레이어는 보상이나 자유, 혹은 또 다른 실험을 기대하며 방을 하나씩 거쳐 시험을 완수해 나가야 한다. 포탈을 발사하는 총(포탈 건™)을 사용해 블록을 옮기고, 먼 거리를 순식간에 이동하며, 환경을 통한 서사로 조금씩 드러나는 자신의 현재 상황을 알아가게 된다. 당신이 듣게 되는 이야기는 당신이 목격하는 것과 다를 수도 있다.\n흰색 환경은 플레이어가 포탈을 어디에 배치할지 안내하며, 주변을 주의 깊게 살피도록 유도한다. 포탈은 긴장감을 자아내, 여유롭게 퍼즐을 풀거나 제한 시간 혹은 위협 때문에 신속히 움직이게 만든다.",
+          "final_price": "11000.00",
+          "price_updated_at": null,
+          "is_singleplayer": true,
+          "is_multiplayer": false,
+          "is_coop": false,
+          "is_korean": false
+        },
+        {
+          "game_id": 842,
+          "title": "Gunpoint",
+          "title_ko": "건포인트",
+          "description": "Gunpoint is a stealth puzzle game that lets you rewire its levels to trick people. You play a freelance spy who takes jobs from his clients to break into high security buildings and steal sensitive data.\nTo get past security, you'll need to make creative use of your main gadget: the Crosslink. It lets you see how all the security devices in a level are wired up, and then you can just click and drag with the mouse to wire them differently. So you can connect a lightswitch to a trapdoor, then flick it when a guard walks across to make him fall through.Key Features Rewire levels to work however you want\nTrick guards into trapping themselves or shooting each other\nThrow yourself - and others - through plate glass windows\nInvestigate a noir-inspired story of murder and espionage over 20 missions\nChoose what to tell your clients, including lying to trick them\nChoose your own playstyle: quick, quiet, non-violent, no living witnesses, or any combination\nDiscover new solutions to levels that no-one else has thought of\nBuy specialist gadgets to suit how you want to play\nAll story stuff is skippable\nHardest puzzles are optional\nNo bosses - everyone dies in one shot, including you",
+          "description_ko": "Gunpoint는 레벨을 재설정하여 사람들을 속일 수 있는 잠입 퍼즐 게임입니다. 당신은 고객의 일자리를 빼앗아 보안이 높은 건물에 침입하여 민감한 데이터를 훔치는 프리랜서 스파이 역할을 맡습니다.\n보안을 통과하려면 주요 도구인 Crosslink를 창의적으로 활용해야 합니다. 이를 통해 한 레벨의 모든 보안 장치가 어떻게 연결되어 있는지 확인할 수 있으며 마우스로 클릭하고 드래그하여 다르게 연결할 수 있습니다. 따라서 전등 스위치를 다락문에 연결한 다음 경비원이 걸어갈 때 가볍게 쳐서 그를 떨어뜨릴 수 있습니다. 주요 기능 원하는 대로 레벨을 다시 배선할 수 있습니다.\n트릭 가드가 자신을 가두거나 서로 총을 쏘도록 합니다.\n판유리창을 통해 자신과 다른 사람을 던져보세요.\n20개가 넘는 임무를 통해 느와르에서 영감을 받은 살인과 간첩 이야기를 조사하세요\n고객을 속이기 위해 거짓말을 하는 것을 포함하여 고객에게 말할 내용을 선택하세요.\n자신만의 플레이 스타일을 선택하세요: 빠르고, 조용하고, 비폭력적이며, 살아있는 증인이 없거나 어떤 조합도 가능하지 않습니다.\n누구도 생각하지 못한 수준의 새로운 솔루션을 발견하세요\n원하는 플레이 방식에 맞는 전문 도구를 구입하세요.\n모든 스토리 내용을 건너뛸 수 있습니다.\n가장 어려운 퍼즐은 선택 사항입니다\n보스가 없습니다. 당신을 포함해 모두가 한방에 죽습니다.",
+          "final_price": "10500.00",
+          "price_updated_at": null,
+          "is_singleplayer": true,
+          "is_multiplayer": false,
+          "is_coop": false,
+          "is_korean": false
+        },
+        {
+          "game_id": 996,
+          "title": "Baba Is You",
+          "title_ko": "바바 이즈 유",
+          "description": "Baba Is You is a puzzle game where you can change the rules by which you play. In every level, the rules themselves are lying as blocks you can interact with; by manipulating them, you can change how the level works and cause surprising, unexpected interactions! With some simple block-pushing you can turn yourself into a rock, turn patches of grass into dangerously hot obstacles, and even change the goal you need to reach to something entirely different.\nThe game has over 100 levels that experiment with the game's mechanics in a multitude of ways, requiring the player to understand and manipulate the rules of the game and figure out devious ways to make the objects in the game world interact. The game will also feater a level editor for making your own levels and campaigns.\nThe game was originally created for & won the Nordic Game Jam 2017. The event had 142 entries in total. The game was made using Multimedia Fusion 2 by Clickteam.",
+          "description_ko": "Baba Is You는 플레이 규칙을 변경할 수 있는 퍼즐 게임입니다. 모든 레벨에서 규칙 자체는 상호 작용할 수 있는 블록으로 존재합니다. 이를 조작하면 레벨 작동 방식을 변경하고 놀랍고 예상치 못한 상호 작용을 일으킬 수 있습니다! 간단한 블록 밀기 동작으로 자신을 바위로 만들고, 잔디밭을 위험할 정도로 뜨거운 장애물로 만들 수 있으며, 도달하기 위해 필요한 목표를 완전히 다른 것으로 변경할 수도 있습니다.\n이 게임에는 게임의 메커니즘을 다양한 방법으로 실험하는 100개가 넘는 레벨이 있으며, 플레이어는 게임의 규칙을 이해하고 조작하며 게임 세계의 개체가 상호 작용하도록 하는 기만적인 방법을 알아내야 합니다. 이 게임에는 자신만의 레벨과 캠페인을 만들 수 있는 레벨 편집기도 제공됩니다.\n이 게임은 원래 Nordic Game Jam 2017을 위해 제작되었으며 우승을 차지했습니다. 이 이벤트에는 총 142개의 항목이 있었습니다. 이 게임은 Clickteam의 Multimedia Fusion 2를 사용하여 제작되었습니다.",
+          "final_price": "15500.00",
+          "price_updated_at": null,
+          "is_singleplayer": true,
+          "is_multiplayer": false,
+          "is_coop": false,
+          "is_korean": false
+        },
+        {
+          "game_id": 1020,
+          "title": "Defy Gravity Extended",
+          "title_ko": "디파이 그래비티 익스텐디드",
+          "description": "Defy Gravity is an action platformer that is a mix between classic platforming and gravity based puzzle solving.  Kara, our heroine, has access to a unique gameplay mechanic that she uses to manipulate the world around her.  She has a gun that is able to alter the laws of physics through the creation of pockets of gravity and anti-gravity. By mastering the use of these abilities Kara is able to augment her jump in order to almost fly past obstacles. These powers can also be utilized to move objects that block her path and platforms that Kara stands on in order to traverse the levels.\nKey Features:\t\t\t\t\t\t\tUnique physics engine that provides a never before experienced gameplay experience.\nXbox controller and keyboard/mouse support\n24 unique levels\nA second quest mode that radically changes the game and adds an additional 24 levels\nCustom Soundtrack\n8 Steam Achievements\n",
+          "description_ko": "Defy Gravity는 클래식 플랫폼과 중력 기반 퍼즐 해결이 혼합된 액션 플랫폼 게임입니다.  우리의 주인공인 Kara는 주변 세계를 조작하는 데 사용하는 독특한 게임플레이 메커니즘을 이용할 수 있습니다.  그녀는 중력 주머니와 반중력 주머니를 만들어 물리 법칙을 바꿀 수 있는 총을 가지고 있습니다. 이러한 능력의 사용을 숙달함으로써 Kara는 장애물을 거의 지나갈 수 있도록 점프를 강화할 수 있습니다. 이러한 힘은 레벨을 횡단하기 위해 Kara가 서있는 플랫폼과 경로를 막는 물체를 이동하는 데에도 활용될 수 있습니다.\n주요 특징: 이전에 경험하지 못한 게임 플레이 경험을 제공하는 독특한 물리 엔진.\nXbox 컨트롤러 및 키보드/마우스 지원\n24개의 독특한 레벨\n게임을 근본적으로 바꾸고 24개의 레벨을 추가하는 두 번째 퀘스트 모드\n맞춤형 사운드트랙\n8개의 Steam 업적",
+          "final_price": "2300.00",
+          "price_updated_at": null,
+          "is_singleplayer": true,
+          "is_multiplayer": true,
+          "is_coop": false,
+          "is_korean": false
+        }
+      ],
+      "intent": {
+        "schema_version": 2,
+        "query": "블록을 움직여 게임 규칙 자체를 바꾸는 퍼즐 게임",
+        "conditions": [
+          {
+            "text": "블록을 움직인다",
+            "source_quote": "블록을 움직여",
+            "strength": "required",
+            "terms": [
+              "블록",
+              "움직임",
+              "block",
+              "move"
+            ]
+          },
+          {
+            "text": "게임 규칙을 바꾼다",
+            "source_quote": "게임 규칙 자체를 바꾸는",
+            "strength": "required",
+            "terms": [
+              "게임 규칙",
+              "변경",
+              "game rules",
+              "change"
+            ]
+          },
+          {
+            "text": "퍼즐 게임이다",
+            "source_quote": "퍼즐 게임",
+            "strength": "required",
+            "terms": [
+              "퍼즐",
+              "puzzle",
+              "게임",
+              "game"
+            ]
+          }
+        ]
+      },
+      "raw_result": {
+        "results": [
+          {
+            "game_id": 996,
+            "match_score": 70,
+            "preference_hits": 0,
+            "title_hits": 0,
+            "reason": "게임 내에서 블록을 조작하여 레벨의 작동 방식을 변경할 수 있다는 설명이 있어 블록을 움직이는 활동이 포함되어 있음을 확인할 수 있다. / 게임 규칙을 변경할 수 있다는 명시적인 설명이 있어 이 조건이 충족된다. / 게임이 퍼즐 게임이라고 명시되어 있으며, 퍼즐 요소가 포함된 다양한 레벨이 존재한다.",
+            "semantic_evidence": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "met",
+                  "evidence_ids": [
+                    "description:1",
+                    "description:3"
+                  ],
+                  "explanation": "게임 내에서 블록을 조작하여 레벨의 작동 방식을 변경할 수 있다는 설명이 있어 블록을 움직이는 활동이 포함되어 있음을 확인할 수 있다.",
+                  "evidence": [
+                    {
+                      "id": "description:1",
+                      "field": "description",
+                      "quote": "In every level, the rules themselves are lying as blocks you can interact with; by manipulating them, you can change how the level works and cause surprising, unexpected interactions!"
+                    },
+                    {
+                      "id": "description:3",
+                      "field": "description",
+                      "quote": "The game has over 100 levels that experiment with the game's mechanics in a multitude of ways, requiring the player to understand and manipulate the rules of the game and figure out devious ways to make the objects in the game world interact."
+                    }
+                  ],
+                  "audit": {
+                    "index": 0,
+                    "verdict": "supported",
+                    "missing": [],
+                    "reason": "블록을 움직인다는 조건은 인용된 내용에서 블록을 조작하여 게임의 규칙을 변경할 수 있다는 설명으로 충분히 입증된다."
+                  }
+                },
+                {
+                  "index": 1,
+                  "status": "met",
+                  "evidence_ids": [
+                    "description:0",
+                    "description:1"
+                  ],
+                  "explanation": "게임 규칙을 변경할 수 있다는 명시적인 설명이 있어 이 조건이 충족된다.",
+                  "evidence": [
+                    {
+                      "id": "description:0",
+                      "field": "description",
+                      "quote": "Baba Is You is a puzzle game where you can change the rules by which you play."
+                    },
+                    {
+                      "id": "description:1",
+                      "field": "description",
+                      "quote": "In every level, the rules themselves are lying as blocks you can interact with; by manipulating them, you can change how the level works and cause surprising, unexpected interactions!"
+                    }
+                  ],
+                  "audit": {
+                    "index": 1,
+                    "verdict": "supported",
+                    "missing": [],
+                    "reason": "게임 규칙을 바꾼다는 조건은 인용된 내용에서 게임의 규칙을 변경할 수 있다는 설명으로 충분히 입증된다."
+                  }
+                },
+                {
+                  "index": 2,
+                  "status": "met",
+                  "evidence_ids": [
+                    "description:0",
+                    "description:2"
+                  ],
+                  "explanation": "게임이 퍼즐 게임이라고 명시되어 있으며, 퍼즐 요소가 포함된 다양한 레벨이 존재한다.",
+                  "evidence": [
+                    {
+                      "id": "description:0",
+                      "field": "description",
+                      "quote": "Baba Is You is a puzzle game where you can change the rules by which you play."
+                    },
+                    {
+                      "id": "description:2",
+                      "field": "description",
+                      "quote": "With some simple block-pushing you can turn yourself into a rock, turn patches of grass into dangerously hot obstacles, and even change the goal you need to reach to something entirely different."
+                    }
+                  ],
+                  "audit": {
+                    "index": 2,
+                    "verdict": "supported",
+                    "missing": [],
+                    "reason": "퍼즐 게임이라는 조건은 인용된 내용에서 'Baba Is You'가 퍼즐 게임이라는 설명으로 충분히 입증된다."
+                  }
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          }
+        ],
+        "candidate_count": 1189,
+        "checked_count": 10,
+        "unchecked_count": 1179,
+        "partial": true,
+        "diagnostics": [
+          {
+            "game_id": 996,
+            "title": "Baba Is You",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "block",
+                  "블록"
+                ]
+              },
+              {
+                "index": 1,
+                "terms": [
+                  "change",
+                  "rules",
+                  "변경"
+                ]
+              },
+              {
+                "index": 2,
+                "terms": [
+                  "puzzle",
+                  "게임",
+                  "퍼즐"
+                ]
+              }
+            ],
+            "admitted": true,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "met",
+                  "evidence_ids": [
+                    "description:1",
+                    "description:3"
+                  ],
+                  "explanation": "게임 내에서 블록을 조작하여 레벨의 작동 방식을 변경할 수 있다는 설명이 있어 블록을 움직이는 활동이 포함되어 있음을 확인할 수 있다.",
+                  "evidence": [
+                    {
+                      "id": "description:1",
+                      "field": "description",
+                      "quote": "In every level, the rules themselves are lying as blocks you can interact with; by manipulating them, you can change how the level works and cause surprising, unexpected interactions!"
+                    },
+                    {
+                      "id": "description:3",
+                      "field": "description",
+                      "quote": "The game has over 100 levels that experiment with the game's mechanics in a multitude of ways, requiring the player to understand and manipulate the rules of the game and figure out devious ways to make the objects in the game world interact."
+                    }
+                  ],
+                  "audit": {
+                    "index": 0,
+                    "verdict": "supported",
+                    "missing": [],
+                    "reason": "블록을 움직인다는 조건은 인용된 내용에서 블록을 조작하여 게임의 규칙을 변경할 수 있다는 설명으로 충분히 입증된다."
+                  }
+                },
+                {
+                  "index": 1,
+                  "status": "met",
+                  "evidence_ids": [
+                    "description:0",
+                    "description:1"
+                  ],
+                  "explanation": "게임 규칙을 변경할 수 있다는 명시적인 설명이 있어 이 조건이 충족된다.",
+                  "evidence": [
+                    {
+                      "id": "description:0",
+                      "field": "description",
+                      "quote": "Baba Is You is a puzzle game where you can change the rules by which you play."
+                    },
+                    {
+                      "id": "description:1",
+                      "field": "description",
+                      "quote": "In every level, the rules themselves are lying as blocks you can interact with; by manipulating them, you can change how the level works and cause surprising, unexpected interactions!"
+                    }
+                  ],
+                  "audit": {
+                    "index": 1,
+                    "verdict": "supported",
+                    "missing": [],
+                    "reason": "게임 규칙을 바꾼다는 조건은 인용된 내용에서 게임의 규칙을 변경할 수 있다는 설명으로 충분히 입증된다."
+                  }
+                },
+                {
+                  "index": 2,
+                  "status": "met",
+                  "evidence_ids": [
+                    "description:0",
+                    "description:2"
+                  ],
+                  "explanation": "게임이 퍼즐 게임이라고 명시되어 있으며, 퍼즐 요소가 포함된 다양한 레벨이 존재한다.",
+                  "evidence": [
+                    {
+                      "id": "description:0",
+                      "field": "description",
+                      "quote": "Baba Is You is a puzzle game where you can change the rules by which you play."
+                    },
+                    {
+                      "id": "description:2",
+                      "field": "description",
+                      "quote": "With some simple block-pushing you can turn yourself into a rock, turn patches of grass into dangerously hot obstacles, and even change the goal you need to reach to something entirely different."
+                    }
+                  ],
+                  "audit": {
+                    "index": 2,
+                    "verdict": "supported",
+                    "missing": [],
+                    "reason": "퍼즐 게임이라는 조건은 인용된 내용에서 'Baba Is You'가 퍼즐 게임이라는 설명으로 충분히 입증된다."
+                  }
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 339,
+            "title": "Resident Evil 2",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "move",
+                  "움직임"
+                ]
+              },
+              {
+                "index": 1,
+                "terms": [
+                  "change",
+                  "변경"
+                ]
+              },
+              {
+                "index": 2,
+                "terms": [
+                  "puzzle",
+                  "게임",
+                  "퍼즐"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "not_met",
+                  "evidence_ids": [
+                    "description:10"
+                  ],
+                  "explanation": "게임에서 블록을 움직인다는 직접적인 언급이 없으며, 퍼즐 해결이 포함되어 있지만 블록을 움직이는 활동은 명시되어 있지 않다.",
+                  "evidence": [
+                    {
+                      "id": "description:10",
+                      "field": "description",
+                      "quote": "The game combines puzzle solving with zombie fights."
+                    }
+                  ]
+                },
+                {
+                  "index": 1,
+                  "status": "not_met",
+                  "evidence_ids": [
+                    "description:12"
+                  ],
+                  "explanation": "게임 규칙을 바꾼다는 내용이 있지만, 구체적으로 어떤 규칙이 변경되는지에 대한 정보가 부족하다.",
+                  "evidence": [
+                    {
+                      "id": "description:12",
+                      "field": "description",
+                      "quote": "###Changes from the original Besides the updated graphics, the remake features a new camera and controls."
+                    }
+                  ]
+                },
+                {
+                  "index": 2,
+                  "status": "met",
+                  "evidence_ids": [
+                    "description:10"
+                  ],
+                  "explanation": "게임이 퍼즐 해결과 좀비 싸움을 결합하고 있다는 언급이 있어 퍼즐 게임이라는 조건을 충족한다.",
+                  "evidence": [
+                    {
+                      "id": "description:10",
+                      "field": "description",
+                      "quote": "The game combines puzzle solving with zombie fights."
+                    }
+                  ],
+                  "audit": {
+                    "index": 2,
+                    "verdict": "supported",
+                    "missing": [],
+                    "reason": "인용은 퍼즐 해결을 언급하여 '퍼즐 게임이다'는 조건을 입증한다."
+                  }
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 167,
+            "title": "AudioSurf",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "block",
+                  "블록"
+                ]
+              },
+              {
+                "index": 1,
+                "terms": [
+                  "change"
+                ]
+              },
+              {
+                "index": 2,
+                "terms": [
+                  "puzzle",
+                  "게임",
+                  "퍼즐"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "met",
+                  "evidence_ids": [
+                    "description:2"
+                  ],
+                  "explanation": "플레이어는 '카'라고 불리는 색깔 블록을 모아 같은 색 블록을 세 개 이상 묶어야 하므로 블록을 움직이는 활동이 포함된다.",
+                  "evidence": [
+                    {
+                      "id": "description:2",
+                      "field": "description",
+                      "quote": "The players have to collect colored blocks known as \"cars\" and form clusters of three or more blocks of the same color."
+                    }
+                  ],
+                  "audit": {
+                    "index": 0,
+                    "verdict": "supported",
+                    "missing": [],
+                    "reason": "블록을 움직인다는 조건은 'colored blocks known as \"cars\"'를 수집하고 클러스터를 형성하는 과정에서 블록을 움직이는 행위로 입증된다."
+                  }
+                },
+                {
+                  "index": 1,
+                  "status": "unknown",
+                  "evidence_ids": [
+                    "description:10"
+                  ],
+                  "explanation": "조건 전체의 근거 부족: 게임 규칙을 바꾼다는 조건은 제공된 인용에서 명시적으로 입증되지 않는다.",
+                  "evidence": [
+                    {
+                      "id": "description:10",
+                      "field": "description",
+                      "quote": "The main feature of Audiosurf is the synchronization of the track, traffic pattern, and color with the song you choose."
+                    }
+                  ],
+                  "audit": {
+                    "index": 1,
+                    "verdict": "insufficient",
+                    "missing": [
+                      "게임 규칙을 바꾼다"
+                    ],
+                    "reason": "게임 규칙을 바꾼다는 조건은 제공된 인용에서 명시적으로 입증되지 않는다."
+                  },
+                  "model_status": "met"
+                },
+                {
+                  "index": 2,
+                  "status": "met",
+                  "evidence_ids": [
+                    "description:0"
+                  ],
+                  "explanation": "Audiosurf는 퍼즐 리듬 게임으로 명시되어 있어 퍼즐 게임이라는 조건을 충족한다.",
+                  "evidence": [
+                    {
+                      "id": "description:0",
+                      "field": "description",
+                      "quote": "Audiosurf is a puzzle rhythm game developed by Invisible Handlebar."
+                    }
+                  ],
+                  "audit": {
+                    "index": 2,
+                    "verdict": "supported",
+                    "missing": [],
+                    "reason": "퍼즐 게임이라는 조건은 'puzzle rhythm game'이라는 설명으로 입증된다."
+                  }
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 636,
+            "title": "Aegis Defenders",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "block",
+                  "블록"
+                ]
+              },
+              {
+                "index": 1,
+                "terms": [
+                  "change",
+                  "변경"
+                ]
+              },
+              {
+                "index": 2,
+                "terms": [
+                  "게임"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "unknown",
+                  "evidence_ids": [
+                    "description:14"
+                  ],
+                  "explanation": "조건 전체의 근거 부족: 인용된 내용은 블록을 움직이는 활동을 직접적으로 언급하지 않으며, 블록을 만드는 것에 대한 설명만 포함되어 있다.",
+                  "evidence": [
+                    {
+                      "id": "description:14",
+                      "field": "description",
+                      "quote": "Build blocks, turrets, and traps to defend an area from hordes of enemies in our Tower-Defense inspired combat."
+                    }
+                  ],
+                  "audit": {
+                    "index": 0,
+                    "verdict": "insufficient",
+                    "missing": [
+                      "블록을 움직인다"
+                    ],
+                    "reason": "인용된 내용은 블록을 움직이는 활동을 직접적으로 언급하지 않으며, 블록을 만드는 것에 대한 설명만 포함되어 있다."
+                  },
+                  "model_status": "met"
+                },
+                {
+                  "index": 1,
+                  "status": "met",
+                  "evidence_ids": [
+                    "description:8"
+                  ],
+                  "explanation": "'다양한 아이템 조합을 결합하여 방어 설정을 변경해 보세요'라는 문구에서 게임 규칙을 바꾸는 요소가 존재함을 확인할 수 있다.",
+                  "evidence": [
+                    {
+                      "id": "description:8",
+                      "field": "description",
+                      "quote": "Try fusing different combinations of items together to change your defensive setup."
+                    }
+                  ],
+                  "audit": {
+                    "index": 1,
+                    "verdict": "supported",
+                    "missing": [],
+                    "reason": "인용된 내용은 아이템 조합을 통해 방어 설정을 변경하는 것을 언급하고 있어 게임 규칙을 바꾼다는 조건을 충족한다."
+                  }
+                },
+                {
+                  "index": 2,
+                  "status": "unknown",
+                  "evidence_ids": [
+                    "description:3"
+                  ],
+                  "explanation": "조건 전체의 근거 부족: 인용된 내용은 퍼즐 게임이라는 정의를 직접적으로 제공하지 않으며, 게임의 스타일에 대한 설명만 포함되어 있다.",
+                  "evidence": [
+                    {
+                      "id": "description:3",
+                      "field": "description",
+                      "quote": "Explore, build, & defend in this 2D platformer that blends Metroidvania style combat with Tower Defense strategy."
+                    }
+                  ],
+                  "audit": {
+                    "index": 2,
+                    "verdict": "insufficient",
+                    "missing": [
+                      "퍼즐 게임이다"
+                    ],
+                    "reason": "인용된 내용은 퍼즐 게임이라는 정의를 직접적으로 제공하지 않으며, 게임의 스타일에 대한 설명만 포함되어 있다."
+                  },
+                  "model_status": "met"
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 1020,
+            "title": "Defy Gravity Extended",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "block",
+                  "move"
+                ]
+              },
+              {
+                "index": 1,
+                "terms": [
+                  "change"
+                ]
+              },
+              {
+                "index": 2,
+                "terms": [
+                  "puzzle",
+                  "게임",
+                  "퍼즐"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "met",
+                  "evidence_ids": [
+                    "description:4"
+                  ],
+                  "explanation": "게임 내에서 Kara는 물체를 이동시키는 능력을 사용하여 경로를 막는 물체와 플랫폼을 조작할 수 있다고 명시되어 있다.",
+                  "evidence": [
+                    {
+                      "id": "description:4",
+                      "field": "description",
+                      "quote": "These powers can also be utilized to move objects that block her path and platforms that Kara stands on in order to traverse the levels."
+                    }
+                  ],
+                  "audit": {
+                    "index": 0,
+                    "verdict": "supported",
+                    "missing": [],
+                    "reason": "'블록을 움직인다'는 블록을 이동하는 활동을 직접적으로 언급하고 있으며, 제공된 인용에서 블록을 움직이는 것이 게임 내에서 이루어지는 행동임을 확인할 수 있다."
+                  }
+                },
+                {
+                  "index": 1,
+                  "status": "unknown",
+                  "evidence_ids": [
+                    "description:2"
+                  ],
+                  "explanation": "조건 전체의 근거 부족: '게임 규칙을 바꾼다'는 조건은 물리 법칙을 변경하는 것과는 별개로, 게임의 규칙 자체가 어떻게 변화하는지를 명시적으로 입증하는 근거가 없다.",
+                  "evidence": [
+                    {
+                      "id": "description:2",
+                      "field": "description",
+                      "quote": "She has a gun that is able to alter the laws of physics through the creation of pockets of gravity and anti-gravity."
+                    }
+                  ],
+                  "audit": {
+                    "index": 1,
+                    "verdict": "insufficient",
+                    "missing": [
+                      "게임 규칙을 바꾼다"
+                    ],
+                    "reason": "'게임 규칙을 바꾼다'는 조건은 물리 법칙을 변경하는 것과는 별개로, 게임의 규칙 자체가 어떻게 변화하는지를 명시적으로 입증하는 근거가 없다."
+                  },
+                  "model_status": "met"
+                },
+                {
+                  "index": 2,
+                  "status": "met",
+                  "evidence_ids": [
+                    "description:0"
+                  ],
+                  "explanation": "게임은 '퍼즐 해결' 요소가 포함된 '액션 플랫폼 게임'으로 설명되어 있어 퍼즐 게임으로 분류된다.",
+                  "evidence": [
+                    {
+                      "id": "description:0",
+                      "field": "description",
+                      "quote": "Defy Gravity is an action platformer that is a mix between classic platforming and gravity based puzzle solving."
+                    }
+                  ],
+                  "audit": {
+                    "index": 2,
+                    "verdict": "supported",
+                    "missing": [],
+                    "reason": "'퍼즐 게임이다'는 제공된 인용에서 퍼즐 해결 요소가 포함된 게임임을 명확히 언급하고 있어 입증된다."
+                  }
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 598,
+            "title": "South Park: The Fractured But Whole",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "block",
+                  "move",
+                  "블록"
+                ]
+              },
+              {
+                "index": 1,
+                "terms": [
+                  "change"
+                ]
+              },
+              {
+                "index": 2,
+                "terms": [
+                  "게임"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "unknown",
+                  "evidence_ids": [
+                    "description:10"
+                  ],
+                  "explanation": "조건 전체의 근거 부족: 블록을 움직인다는 조건은 인용에서 언급된 전투 시스템의 변화와 관련이 있지만, '블록을 움직인다'는 구체적인 행동이 명시적으로 입증되지 않았다.",
+                  "evidence": [
+                    {
+                      "id": "description:10",
+                      "field": "description",
+                      "quote": "The main change in the combat system is visual: now instead of a static battlefield, players and NPCs can move freely along the battlefield divided into blocks and use its features to create a tactical advantage."
+                    }
+                  ],
+                  "audit": {
+                    "index": 0,
+                    "verdict": "insufficient",
+                    "missing": [],
+                    "reason": "블록을 움직인다는 조건은 인용에서 언급된 전투 시스템의 변화와 관련이 있지만, '블록을 움직인다'는 구체적인 행동이 명시적으로 입증되지 않았다."
+                  },
+                  "model_status": "met"
+                },
+                {
+                  "index": 1,
+                  "status": "unknown",
+                  "evidence_ids": [
+                    "description:10"
+                  ],
+                  "explanation": "조건 전체의 근거 부족: 게임 규칙을 바꾼다는 조건은 인용에서 전투 시스템의 변화와 관련이 있지만, '게임 규칙을 바꾼다'는 구체적인 내용이 명시적으로 입증되지 않았다.",
+                  "evidence": [
+                    {
+                      "id": "description:10",
+                      "field": "description",
+                      "quote": "The main change in the combat system is visual: now instead of a static battlefield, players and NPCs can move freely along the battlefield divided into blocks and use its features to create a tactical advantage."
+                    }
+                  ],
+                  "audit": {
+                    "index": 1,
+                    "verdict": "insufficient",
+                    "missing": [],
+                    "reason": "게임 규칙을 바꾼다는 조건은 인용에서 전투 시스템의 변화와 관련이 있지만, '게임 규칙을 바꾼다'는 구체적인 내용이 명시적으로 입증되지 않았다."
+                  },
+                  "model_status": "met"
+                },
+                {
+                  "index": 2,
+                  "status": "unknown",
+                  "evidence_ids": [
+                    "description:7"
+                  ],
+                  "explanation": "조건 전체의 근거 부족: 퍼즐 게임이라는 조건은 인용에서 jRPG와 유사한 게임이라고 언급되지만, '퍼즐 게임이다'라는 구체적인 정의가 명시적으로 입증되지 않았다.",
+                  "evidence": [
+                    {
+                      "id": "description:7",
+                      "field": "description",
+                      "quote": "###Key features Gameplay-wise the game has not changed much: it's still a game similar to jRPG with step-by-step battles and a pseudo-open world, which is divided into story locations."
+                    }
+                  ],
+                  "audit": {
+                    "index": 2,
+                    "verdict": "insufficient",
+                    "missing": [],
+                    "reason": "퍼즐 게임이라는 조건은 인용에서 jRPG와 유사한 게임이라고 언급되지만, '퍼즐 게임이다'라는 구체적인 정의가 명시적으로 입증되지 않았다."
+                  },
+                  "model_status": "met"
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 832,
+            "title": "Shank 2",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "block",
+                  "move",
+                  "움직임"
+                ]
+              },
+              {
+                "index": 1,
+                "terms": [
+                  "변경"
+                ]
+              },
+              {
+                "index": 2,
+                "terms": [
+                  "게임"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "explanation": "유효한 원문 문장 ID가 없습니다.",
+                  "evidence": [],
+                  "model_status": "not_met"
+                },
+                {
+                  "index": 1,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "explanation": "유효한 원문 문장 ID가 없습니다.",
+                  "evidence": [],
+                  "model_status": "not_met"
+                },
+                {
+                  "index": 2,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "explanation": "유효한 원문 문장 ID가 없습니다.",
+                  "evidence": [],
+                  "model_status": "not_met"
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 421,
+            "title": "Burnout Paradise: The Ultimate Box",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "move",
+                  "움직임"
+                ]
+              },
+              {
+                "index": 1,
+                "terms": [
+                  "change",
+                  "변경"
+                ]
+              },
+              {
+                "index": 2,
+                "terms": [
+                  "게임"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "explanation": "유효한 원문 문장 ID가 없습니다.",
+                  "evidence": [],
+                  "model_status": "not_met"
+                },
+                {
+                  "index": 1,
+                  "status": "met",
+                  "evidence_ids": [
+                    "description:4"
+                  ],
+                  "explanation": "게임 규칙이 변경되었다는 언급이 있다.",
+                  "evidence": [
+                    {
+                      "id": "description:4",
+                      "field": "description",
+                      "quote": "Changes also affected the gameplay."
+                    }
+                  ],
+                  "audit": {
+                    "index": 1,
+                    "verdict": "supported",
+                    "missing": [],
+                    "reason": "게임 규칙을 바꾼다는 조건은 'Changes also affected the gameplay.'라는 인용으로 입증되었다."
+                  }
+                },
+                {
+                  "index": 2,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "explanation": "유효한 원문 문장 ID가 없습니다.",
+                  "evidence": [],
+                  "model_status": "not_met"
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 1063,
+            "title": "Frozen Synapse",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "move",
+                  "움직임"
+                ]
+              },
+              {
+                "index": 1,
+                "terms": [
+                  "change",
+                  "변경"
+                ]
+              },
+              {
+                "index": 2,
+                "terms": [
+                  "게임"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "explanation": "유효한 원문 문장 ID가 없습니다.",
+                  "evidence": [],
+                  "model_status": "not_met"
+                },
+                {
+                  "index": 1,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "explanation": "유효한 원문 문장 ID가 없습니다.",
+                  "evidence": [],
+                  "model_status": "not_met"
+                },
+                {
+                  "index": 2,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "explanation": "유효한 원문 문장 ID가 없습니다.",
+                  "evidence": [],
+                  "model_status": "not_met"
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 1110,
+            "title": "We Happy Few",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "block"
+                ]
+              },
+              {
+                "index": 1,
+                "terms": [
+                  "rules"
+                ]
+              },
+              {
+                "index": 2,
+                "terms": [
+                  "puzzle",
+                  "게임",
+                  "퍼즐"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "explanation": "유효한 원문 문장 ID가 없습니다.",
+                  "evidence": [],
+                  "model_status": "not_met"
+                },
+                {
+                  "index": 1,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "explanation": "유효한 원문 문장 ID가 없습니다.",
+                  "evidence": [],
+                  "model_status": "not_met"
+                },
+                {
+                  "index": 2,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "explanation": "유효한 원문 문장 ID가 없습니다.",
+                  "evidence": [],
+                  "model_status": "not_met"
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          }
+        ],
+        "pipeline": "general-v3-retrieval-audit"
+      },
+      "returned_ids": [
+        996
+      ],
+      "expected_hits": [
+        996
+      ],
+      "expected_missing": [],
+      "forbidden_hits": [],
+      "constraint_violations": [],
+      "duplicate_results": false,
+      "unjudged_ids": [],
+      "expected_ranks": {
+        "996": 1
+      },
+      "returned_games": [
+        {
+          "game_id": 996,
+          "title": "Baba Is You",
+          "title_ko": "바바 이즈 유",
+          "description": "Baba Is You is a puzzle game where you can change the rules by which you play. In every level, the rules themselves are lying as blocks you can interact with; by manipulating them, you can change how the level works and cause surprising, unexpected interactions! With some simple block-pushing you can turn yourself into a rock, turn patches of grass into dangerously hot obstacles, and even change the goal you need to reach to something entirely different.\nThe game has over 100 levels that experiment with the game's mechanics in a multitude of ways, requiring the player to understand and manipulate the rules of the game and figure out devious ways to make the objects in the game world interact. The game will also feater a level editor for making your own levels and campaigns.\nThe game was originally created for & won the Nordic Game Jam 2017. The event had 142 entries in total. The game was made using Multimedia Fusion 2 by Clickteam.",
+          "description_ko": "Baba Is You는 플레이 규칙을 변경할 수 있는 퍼즐 게임입니다. 모든 레벨에서 규칙 자체는 상호 작용할 수 있는 블록으로 존재합니다. 이를 조작하면 레벨 작동 방식을 변경하고 놀랍고 예상치 못한 상호 작용을 일으킬 수 있습니다! 간단한 블록 밀기 동작으로 자신을 바위로 만들고, 잔디밭을 위험할 정도로 뜨거운 장애물로 만들 수 있으며, 도달하기 위해 필요한 목표를 완전히 다른 것으로 변경할 수도 있습니다.\n이 게임에는 게임의 메커니즘을 다양한 방법으로 실험하는 100개가 넘는 레벨이 있으며, 플레이어는 게임의 규칙을 이해하고 조작하며 게임 세계의 개체가 상호 작용하도록 하는 기만적인 방법을 알아내야 합니다. 이 게임에는 자신만의 레벨과 캠페인을 만들 수 있는 레벨 편집기도 제공됩니다.\n이 게임은 원래 Nordic Game Jam 2017을 위해 제작되었으며 우승을 차지했습니다. 이 이벤트에는 총 142개의 항목이 있었습니다. 이 게임은 Clickteam의 Multimedia Fusion 2를 사용하여 제작되었습니다.",
+          "final_price": "15500.00",
+          "price_updated_at": null,
+          "is_singleplayer": true,
+          "is_multiplayer": false,
+          "is_coop": false,
+          "is_korean": false
+        }
+      ],
+      "manual_review": {
+        "state": "pending",
+        "note": "CHECKS_PASS는 대표 ID와 명시 필터 검사 통과만 의미한다. 전체 결과의 관련성과 추천 이유의 근거는 별도 검토한다."
+      },
+      "elapsed_seconds": 68.11
+    }
+  ],
+  "counts": {
+    "CHECKS_PASS": 1
+  }
+}

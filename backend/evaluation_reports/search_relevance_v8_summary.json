@@ -1,0 +1,642 @@
+{
+  "pipeline": "general-v8-evidence-ranking",
+  "report": "evaluation_reports\\20261125T171519_355951Z_service_run.json",
+  "code_hash_verified": true,
+  "backend_tests_passed": 124,
+  "frontend_build": "PASS",
+  "search_checks": {
+    "CHECKS_PASS": 23
+  },
+  "result_score_and_evidence_checks_passed": 66,
+  "ordered_pair_checks_passed": 6,
+  "genuine_tie_check_passed": true,
+  "forbidden_hits": 0,
+  "constraint_violations": 0,
+  "api": {
+    "queries": [
+      {
+        "query": "친구와 온라인으로 함께 요리하는 게임",
+        "http": 200,
+        "result_ids": [
+          468
+        ],
+        "scores": [
+          100
+        ],
+        "history_equal": true,
+        "pipeline": "general-v8-evidence-ranking"
+      },
+      {
+        "query": "농사를 짓고 마을 주민과 관계를 쌓는 게임",
+        "http": 200,
+        "result_ids": [
+          48,
+          847
+        ],
+        "scores": [
+          100,
+          75
+        ],
+        "history_equal": true,
+        "pipeline": "general-v8-evidence-ranking"
+      },
+      {
+        "query": "혼자 할 수 있는 공간 이동 포털 퍼즐 게임",
+        "http": 200,
+        "result_ids": [
+          3,
+          6,
+          874,
+          1057,
+          398,
+          696,
+          709,
+          1092
+        ],
+        "scores": [
+          100,
+          100,
+          100,
+          100,
+          75,
+          75,
+          50,
+          50
+        ],
+        "history_equal": true,
+        "pipeline": "general-v8-evidence-ranking"
+      }
+    ],
+    "diagnostic_logs_rolled_back": true
+  },
+  "game_count": 1188,
+  "backups_present": [
+    "db.before-game-features.20261126-001325.sqlite3",
+    "db.before-recommend-api.20261125-175845.sqlite3",
+    "db.before-sync-fix.20261124-164033.sqlite3"
+  ],
+  "limitations": [
+    "Scores are evidence-based ranking points, not calibrated probabilities.",
+    "Semantic search verifies up to 30 retrieved candidates; this is not an exhaustive ranking of all games.",
+    "CHECKS_PASS verifies representative expected/excluded games and explicit constraints, not perfect relevance of every result."
+  ],
+  "cases": [
+    {
+      "number": 1,
+      "query": "농사를 짓고 마을 주민과 관계를 쌓는 게임",
+      "status": "CHECKS_PASS",
+      "results": [
+        {
+          "id": 48,
+          "title": "Stardew Valley",
+          "score": 100,
+          "reason": "이 게임은 농사를 짓고 마을 주민과 관계를 쌓는 활동이 명확히 설명되어 있으며, 이러한 활동이 게임의 주요 반복 구조로 나타난다. 작물을 심고 돌보는 것과 이웃 마을 주민들과의 관계를 맺는 것이 게임의 핵심 활동으로 설명되어 있어 specificity와 prominence가 높다. 또한, 다양한 활동과 관계 형성의 구체적인 방식이 설명되어 있어 evidence_quality도 높다."
+        },
+        {
+          "id": 847,
+          "title": "Spiritfarer",
+          "score": 75,
+          "reason": "이 게임은 농사와 관계 형성이 포함되어 있지만, 영혼과의 관계 형성이 주된 활동으로, 일반적인 마을 주민과의 관계와는 다소 차이가 있다. 농사와 관계 형성이 게임의 여러 주요 시스템 중 하나로 설명되어 있어 prominence가 3이다. 활동의 구체적인 설명이 있지만, 일반적인 마을 주민과의 관계보다는 영혼과의 관계에 중점을 두고 있어 specificity와 evidence_quality가 3이다."
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "query": "공장을 만들고 자원 생산을 자동화하는 게임",
+      "status": "CHECKS_PASS",
+      "results": [
+        {
+          "id": 792,
+          "title": "Satisfactory",
+          "score": 100,
+          "reason": "Satisfactory는 플레이어가 공장을 건설하고 자동화하는 것이 주요 목표로 명시되어 있으며, 이는 공장 건설과 자원 생산 자동화 모두에 정확히 부합합니다. 게임의 설명에서 이러한 활동이 중심적인 역할을 한다고 명확히 설명되어 있어 prominence와 evidence_quality가 높습니다."
+        },
+        {
+          "id": 604,
+          "title": "Factorio",
+          "score": 82,
+          "reason": "팩토리오는 플레이어가 다양한 기계를 만들 수 있는 능력을 가지고 있으며, 이는 공장을 만드는 활동과 관련이 있습니다. 또한, 자원 처리와 아이템 개발 단계에서 자동화가 필요하다는 설명이 있어 자원 생산 자동화와 관련이 깊습니다. 게임의 주요 메커니즘으로 공장 건설과 자원 자동화가 반복적으로 나타나므로 prominence가 높습니다."
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "query": "컨베이어 벨트와 기차로 공장 물류를 연결하는 게임",
+      "status": "CHECKS_PASS",
+      "results": [
+        {
+          "id": 792,
+          "title": "Satisfactory",
+          "score": 100,
+          "reason": "이 게임은 컨베이어 벨트를 사용하여 공장 물류를 연결하는 시스템을 명확히 설명하고 있으며, 이는 게임의 주요 메커니즘 중 하나로 반복적으로 사용된다. 또한, 기차를 사용하여 공장 물류를 연결하는 시스템도 명확히 설명되어 있어, 두 조건 모두 구체적이고 중심적인 요소로 잘 부각된다. 인용된 설명은 이러한 메커니즘의 작동 방식을 구체적으로 설명하고 있어 높은 증거 품질을 제공한다."
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "query": "친구와 온라인으로 함께 요리하는 게임",
+      "status": "CHECKS_PASS",
+      "results": [
+        {
+          "id": 468,
+          "title": "Overcooked! 2",
+          "score": 100,
+          "reason": "게임 'Overcooked'는 온라인으로 친구와 함께 플레이할 수 있는 기능이 명확히 설명되어 있으며, 최대 4명의 플레이어가 함께할 수 있는 온라인 멀티플레이어 모드가 포함되어 있다. 또한, 게임의 중심 활동이 요리이며, 다양한 요리 테마와 레시피가 게임의 주요 요소로 강조되어 있다. 이러한 점에서 요청한 조건과 정확히 일치하며, 관련된 모든 증거가 구체적으로 설명되어 있다."
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "query": "같은 화면에서 친구와 협동으로 요리하는 게임",
+      "status": "CHECKS_PASS",
+      "results": [
+        {
+          "id": 304,
+          "title": "Overcooked",
+          "score": 100,
+          "reason": "게임 'Overcooked'는 같은 화면에서 친구와 협동하여 요리하는 게임으로, 로컬 협동 멀티플레이어 모드를 지원한다는 점에서 요청 조건과 정확히 일치한다. 협동 요리가 게임의 주요 메커니즘으로 반복적으로 나타나며, 구체적인 작동 방식이 명확히 설명되어 있다."
+        },
+        {
+          "id": 468,
+          "title": "Overcooked! 2",
+          "score": 100,
+          "reason": "게임 'Overcooked 2'는 같은 화면에서 친구와 협동하여 요리하는 게임으로, 로컬 및 온라인 협동 멀티플레이어 모드를 지원한다. 협동 요리가 게임의 주요 메커니즘으로 반복적으로 나타나며, 구체적인 작동 방식이 명확히 설명되어 있다."
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "query": "둘이 협동해서 공간 이동 포털 퍼즐을 푸는 게임",
+      "status": "CHECKS_PASS",
+      "results": [
+        {
+          "id": 3,
+          "title": "Portal 2",
+          "score": 100,
+          "reason": "Portal 2는 두 명의 플레이어가 협동하여 퍼즐을 푸는 모드를 제공하며, 이 모드에서 플레이어들은 로봇 역할을 맡아 글라도스의 인도 아래 실험을 진행한다. 게임의 핵심 시스템은 포탈 건을 사용하여 공간 이동 포털을 생성하고 이를 통해 퍼즐을 해결하는 것이다. 이러한 요소들은 게임의 주요 메커니즘으로, 요청한 조건과 정확히 일치한다."
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "query": "혼자 할 수 있는 공간 이동 포털 퍼즐 게임",
+      "status": "CHECKS_PASS",
+      "results": [
+        {
+          "id": 3,
+          "title": "Portal 2",
+          "score": 100,
+          "reason": "Portal 2는 포털 건을 사용하여 순간이동 포털을 생성하는 퍼즐 게임으로, '공간 이동 포털 퍼즐 게임'이라는 조건에 정확히 부합한다. 게임의 핵심 메커니즘으로 포털을 활용한 퍼즐 풀이가 반복적으로 등장하며, 이는 게임의 대표적인 특징이다. 인용된 설명에서 포털 건의 작동 방식과 게임의 퍼즐 요소가 구체적으로 설명되어 있어 높은 증거 품질을 제공한다."
+        },
+        {
+          "id": 6,
+          "title": "Portal",
+          "score": 100,
+          "reason": "Portal 게임 시리즈의 첫 번째 작품으로, 포털 건을 사용하여 퍼즐을 해결하는 게임이다. '공간 이동 포털 퍼즐 게임'이라는 조건에 정확히 부합하며, 포털을 활용한 퍼즐 풀이가 게임의 중심 메커니즘이다. 인용된 설명에서 포털 건의 사용과 게임의 퍼즐 요소가 명확히 설명되어 있어 높은 증거 품질을 제공한다."
+        },
+        {
+          "id": 874,
+          "title": "Portal Stories: Mel",
+          "score": 100,
+          "reason": "Portal Stories: Mel은 Portal 2의 모드로, 포털 건을 사용하여 퍼즐을 해결하는 게임이다. '공간 이동 포털 퍼즐 게임'이라는 조건에 정확히 부합하며, 포털을 활용한 퍼즐 풀이가 게임의 중심 메커니즘이다. 인용된 설명에서 포털 건의 사용과 게임의 퍼즐 요소가 명확히 설명되어 있어 높은 증거 품질을 제공한다."
+        },
+        {
+          "id": 1057,
+          "title": "Out There Somewhere",
+          "score": 100,
+          "reason": "Out There Somewhere는 포털 건을 사용하여 캐릭터를 순간이동시키는 퍼즐 게임으로, '공간 이동 포털 퍼즐 게임'이라는 조건에 정확히 부합한다. 포털을 활용한 퍼즐 풀이가 게임의 중심 메커니즘이며, 인용된 설명에서 포털 건의 작동 방식과 게임의 퍼즐 요소가 구체적으로 설명되어 있어 높은 증거 품질을 제공한다."
+        },
+        {
+          "id": 398,
+          "title": "The Talos Principle",
+          "score": 75,
+          "reason": "The Talos Principle는 포털을 사용하여 다른 위치로 이동할 수 있는 퍼즐 게임이다. '공간 이동 포털 퍼즐 게임'이라는 조건과 관련이 있지만, 포털 사용이 게임의 중심 메커니즘은 아니다. 인용된 설명에서 포털을 통한 이동과 퍼즐 풀이가 언급되어 있어 관련성을 확인할 수 있다."
+        },
+        {
+          "id": 696,
+          "title": "Antichamber",
+          "score": 75,
+          "reason": "Antichamber는 문을 통해 예측할 수 없는 장소로 이동하는 포털 메커니즘을 포함한 퍼즐 게임이다. '공간 이동 포털 퍼즐 게임'이라는 조건과 관련이 있지만, 포털 사용이 게임의 중심 메커니즘은 아니다. 인용된 설명에서 포털을 통한 이동과 퍼즐 풀이가 언급되어 있어 관련성을 확인할 수 있다."
+        },
+        {
+          "id": 709,
+          "title": "Serious Sam: The Second Encounter",
+          "score": 50,
+          "reason": "Serious Sam: The Second Encounter는 다양한 포털을 통해 다른 시대와 장소로 이동하는 요소가 있지만, 이는 게임의 주요 메커니즘이 아닌 부수적인 요소이다. '공간 이동 포털 퍼즐 게임'이라는 조건과 관련이 있지만, 퍼즐 요소가 중심이 아니다. 인용된 설명에서 포털을 통한 이동이 언급되어 있어 관련성을 확인할 수 있다."
+        },
+        {
+          "id": 1092,
+          "title": "Contrast",
+          "score": 50,
+          "reason": "CONTRAST는 3D 세계와 2D 그림자 세계 사이를 이동하며 퍼즐을 해결하는 게임이다. '공간 이동 포털 퍼즐 게임'이라는 조건과 관련이 있지만, 포털 사용이 아닌 빛과 그림자 조작이 중심 메커니즘이다. 인용된 설명에서 이동과 퍼즐 풀이가 언급되어 있어 관련성을 확인할 수 있다."
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "query": "카드를 조합해 덱을 만들고 매번 다른 경로에 도전하는 싱글 게임",
+      "status": "CHECKS_PASS",
+      "results": [
+        {
+          "id": 375,
+          "title": "Slay the Spire",
+          "score": 100,
+          "reason": "이 게임은 '카드를 조합해 덱을 만든다'는 조건을 충족하는 'Dynamic Deck Building' 시스템을 통해 수백 장의 카드를 선택하여 덱을 구성할 수 있으며, '매번 다른 경로에 도전한다'는 조건을 충족하는 'An Ever-changing Spire' 시스템을 통해 매번 다른 레이아웃과 경로를 제공한다. 이러한 요소들은 게임의 핵심 메커니즘으로 반복적으로 나타나며, 구체적인 설명이 제공되어 높은 등급을 받았다."
+        },
+        {
+          "id": 856,
+          "title": "Loop Hero",
+          "score": 92,
+          "reason": "이 게임은 '카드를 조합해 덱을 만든다'는 조건을 충족하는 'expanding deck of mystical cards'를 사용하여 적, 건물, 지형을 배치하는 시스템을 제공하며, '매번 다른 경로에 도전한다'는 조건을 충족하는 'randomly generated loop path'를 통해 매번 다른 탐험 경로를 제공한다. 이러한 요소들은 게임의 주요 시스템 중 하나로 명시되어 있으며, 구체적인 설명이 제공되어 높은 등급을 받았다."
+        },
+        {
+          "id": 1148,
+          "title": "Book of Demons",
+          "score": 92,
+          "reason": "이 게임은 '카드를 조합해 덱을 만든다'는 조건을 충족하는 'Build your own deck of devastating skills' 시스템을 통해 강력한 스킬 카드를 수집하고 조합할 수 있으며, '매번 다른 경로에 도전한다'는 조건을 충족하는 'procedurally generated, randomly-populated adventure'를 통해 매번 다른 던전을 제공한다. 이러한 요소들은 게임의 주요 시스템 중 하나로 명시되어 있으며, 구체적인 설명이 제공되어 높은 등급을 받았다."
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "query": "역사 속 문명을 이끌며 도시·기술·외교를 발전시키는 게임",
+      "status": "CHECKS_PASS",
+      "results": [
+        {
+          "id": 80,
+          "title": "Sid Meier's Civilization V",
+          "score": 100,
+          "reason": "'Civilization 5'는 플레이어가 역사적 문명을 선택하고 발전시키는 게임으로, 도시 건설, 기술 연구, 외교를 통한 승리 조건을 명확히 설명하고 있다. 각 문명은 역사적 인물로 대표되며, 도시와 기술 발전, 외교가 게임의 주요 메커니즘으로 반복적으로 등장한다."
+        },
+        {
+          "id": 197,
+          "title": "Sid Meier’s Civilization VI",
+          "score": 95,
+          "reason": "'Civilization VI'는 플레이어가 역사적 문명을 선택하고 발전시키는 게임으로, 도시 건설, 기술 연구, 외교 관계 구축이 주요 메커니즘이다. 모든 조건이 명확히 설명되지만, 구체적인 작동 방식보다는 속성 나열에 가깝다."
+        },
+        {
+          "id": 1096,
+          "title": "Age of Empires III: Complete Collection",
+          "score": 75,
+          "reason": "'Age of Empires 3'는 문명을 선택하고 발전시키는 게임으로, 도시 발전, 기술 업그레이드, 정치 시스템을 포함한다. 역사적 문명 발전이 포함되지만, 외교보다는 정치 시스템에 중점을 두고 있어 specificity가 다소 낮다."
+        },
+        {
+          "id": 576,
+          "title": "Tropico 5",
+          "score": 62,
+          "reason": "'Tropico 5'는 플레이어가 독재자로서 섬을 발전시키는 게임으로, 도시 발전과 기술 연구, 외교가 포함된다. 그러나 역사적 문명을 이끄는 것보다는 특정 섬을 발전시키는 데 중점을 두고 있어 specificity가 낮다."
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "query": "혹한에서 도시를 운영하고 시민 생존을 위해 법과 자원을 관리하는 게임",
+      "status": "CHECKS_PASS",
+      "results": [
+        {
+          "id": 290,
+          "title": "Frostpunk",
+          "score": 100,
+          "reason": "Frostpunk는 혹한의 환경에서 도시를 운영하는 게임으로, 도시 생존을 위해 시민과 인프라를 관리해야 한다는 점에서 '혹한에서 도시를 운영한다'는 조건을 정확히 충족한다. 또한, '법을 관리한다'는 조건은 게임 내에서 법과 관습을 확립하여 사회를 형성하는 것이 중요한 요소로 설명되어 있으며, '자원을 관리한다'는 조건은 자원 관리와 최적화가 게임의 핵심 메커니즘으로 명시되어 있다. 모든 조건이 게임의 주요 테마와 메커니즘으로 구체적으로 설명되어 있어 specificity, prominence, evidence_quality 모두 최고 등급을 받았다."
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "query": "유럽에서 트럭을 직접 운전해 화물을 배달하는 게임",
+      "status": "CHECKS_PASS",
+      "results": [
+        {
+          "id": 160,
+          "title": "Euro Truck Simulator 2",
+          "score": 100,
+          "reason": "이 게임은 유럽을 배경으로 하여 트럭을 운전하며 화물을 배달하는 것이 주된 임무로 명확히 설명되어 있다. 모든 필수 조건이 구체적으로 충족되며, 게임의 주요 활동으로 반복적으로 이루어진다. 인용된 설명은 각 조건을 직접적으로 설명하고 있어 높은 증거 품질을 제공한다."
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "query": "반복되는 시간 속에서 우주를 탐험하고 미스터리를 푸는 게임",
+      "status": "CHECKS_PASS",
+      "results": [
+        {
+          "id": 404,
+          "title": "Outer Wilds",
+          "score": 100,
+          "reason": "Outer Wilds는 '끝없는 타임 루프에 갇힌 태양계'라는 설정을 통해 반복되는 시간 속에서 우주를 탐험하는 요소를 명확히 포함하고 있다. 또한, '오픈 월드 미스터리'라는 설명과 함께 태양계의 다양한 미스터리를 푸는 것이 게임의 주요 목표로 제시되어 있다. 이러한 요소들은 게임의 중심적인 반복 구조로 작용하며, 구체적인 작동 방식과 관계가 직접 설명되어 있어 높은 평가를 받는다."
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "query": "바닷속을 탐험하면서 산소와 식량을 관리하는 생존 게임",
+      "status": "CHECKS_PASS",
+      "results": [
+        {
+          "id": 221,
+          "title": "Subnautica",
+          "score": 100,
+          "reason": "Subnautica는 바닷속을 탐험하는 게임으로, 플레이어는 산소를 보충하며 수중에서 대부분의 시간을 보낸다. 또한, 식량을 관리해야 하며, 이는 생존 게임의 핵심 요소로 작용한다. 모든 필수 조건이 구체적으로 설명되어 있으며, 게임의 주요 메커니즘으로 자리잡고 있다."
+        }
+      ]
+    },
+    {
+      "number": 14,
+      "query": "블록을 움직여 게임 규칙 자체를 바꾸는 퍼즐 게임",
+      "status": "CHECKS_PASS",
+      "results": [
+        {
+          "id": 996,
+          "title": "Baba Is You",
+          "score": 100,
+          "reason": "Baba Is You는 블록을 움직여 게임 규칙을 바꾸는 퍼즐 게임으로, 모든 레벨에서 규칙이 블록 형태로 존재하며 이를 조작하여 레벨의 작동 방식을 변경할 수 있다. 이는 게임의 핵심 메커니즘으로, 퍼즐 게임이라는 점도 명확히 설명되어 있다. 따라서 모든 필수 조건을 구체적이고 명확하게 충족한다."
+        }
+      ]
+    },
+    {
+      "number": 15,
+      "query": "공중 대시와 벽 타기로 어려운 구간을 반복 도전하는 플랫폼 게임",
+      "status": "CHECKS_PASS",
+      "results": [
+        {
+          "id": 287,
+          "title": "Celeste",
+          "score": 100,
+          "reason": "게임 'Celeste'는 공중 대시와 벽 타기를 사용하여 어려운 구간을 반복 도전하는 플랫폼 게임으로, 모든 필수 조건을 명확히 충족한다. 공중 대시와 벽 타기 기능이 명시적으로 설명되어 있으며, 반복적인 도전과 빠른 리스폰을 통해 어려운 구간을 극복하는 구조가 중심이다. 또한, 플랫폼 게임이라는 점도 명확히 언급되어 있다."
+        }
+      ]
+    },
+    {
+      "number": 16,
+      "query": "입국 심사관이 되어 서류를 검사하고 입국 여부를 판단하는 게임",
+      "status": "CHECKS_PASS",
+      "results": [
+        {
+          "id": 211,
+          "title": "Papers, Please",
+          "score": 100,
+          "reason": "이 게임은 입국 심사관이 되어 서류를 검사하고 입국 여부를 판단하는 활동을 중심으로 한다. '입국 서류를 확인하는 출입국 관리 직원의 업무'를 재현하며, '선수 임원의 임무는 실수를 저지르지 않고 원치 않는 손님을 나라에 들여 보내지 않는 것'이라는 설명이 이를 뒷받침한다. 따라서 specificity와 prominence 모두 4점이며, 구체적인 설명이 있어 evidence_quality도 4점이다."
+        }
+      ]
+    },
+    {
+      "number": 17,
+      "query": "배에서 벌어진 미스터리를 조사하는 게임",
+      "status": "CHECKS_PASS",
+      "results": [
+        {
+          "id": 754,
+          "title": "Return Of The Obra Dinn",
+          "score": 100,
+          "reason": "이 게임은 상선 '오브라 딘'에서 벌어진 미스터리를 조사하는 것이 주요 목표로, 배에서 벌어진 미스터리를 조사한다는 조건과 정확히 일치한다. 게임의 중심이 되는 활동이므로 prominence도 높다. 설명에서 게임의 목표와 미스터리의 성격이 명확히 드러나 있어 evidence_quality도 높다."
+        },
+        {
+          "id": 654,
+          "title": "Anomaly: Warzone Earth",
+          "score": 55,
+          "reason": "이 게임에서는 조사팀장으로서 함선 주변에서 일어나는 이상현상을 탐색하고 재난에 대한 정보를 알아내야 한다고 설명되어 있다. 이는 '배에서 벌어진 미스터리를 조사한다'는 조건과 관련이 있지만, '배' 자체보다는 외계 우주선의 일부가 여러 도시에 착륙한 상황을 다루고 있어 specificity가 낮다. 게임의 주요 활동 중 하나로 조사 활동이 포함되어 있어 prominence는 중간 수준이다. 설명이 명확하게 제공되어 evidence_quality는 높다."
+        }
+      ]
+    },
+    {
+      "number": 18,
+      "query": "혼자 플레이할 수 있는 게임으로만 추천해줘. 협동 전용은 제외해줘",
+      "status": "CHECKS_PASS",
+      "results": [
+        {
+          "id": 2,
+          "title": "The Witcher 3: Wild Hunt",
+          "score": 100,
+          "reason": null
+        },
+        {
+          "id": 5,
+          "title": "Tomb Raider",
+          "score": 100,
+          "reason": null
+        },
+        {
+          "id": 6,
+          "title": "Portal",
+          "score": 100,
+          "reason": null
+        },
+        {
+          "id": 9,
+          "title": "The Elder Scrolls V: Skyrim",
+          "score": 100,
+          "reason": null
+        },
+        {
+          "id": 10,
+          "title": "Half-Life 2",
+          "score": 100,
+          "reason": null
+        },
+        {
+          "id": 11,
+          "title": "BioShock Infinite",
+          "score": 100,
+          "reason": null
+        },
+        {
+          "id": 13,
+          "title": "Life is Strange",
+          "score": 100,
+          "reason": null
+        },
+        {
+          "id": 14,
+          "title": "BioShock",
+          "score": 100,
+          "reason": null
+        },
+        {
+          "id": 15,
+          "title": "God of War (2018)",
+          "score": 100,
+          "reason": null
+        },
+        {
+          "id": 17,
+          "title": "Fallout 4",
+          "score": 100,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "number": 19,
+      "query": "1만 원 이하이고 온라인으로 친구와 요리할 수 있는 게임",
+      "status": "CHECKS_PASS",
+      "results": [
+        {
+          "id": 468,
+          "title": "Overcooked! 2",
+          "score": 100,
+          "reason": "게임 'Overcooked'는 온라인으로 친구와 함께 요리할 수 있는 기능을 명확히 지원한다. 인용된 설명에 따르면, 최대 4명의 플레이어가 온라인 멀티플레이어 모드에서 함께 요리할 수 있으며, 이는 게임의 주요 메커니즘 중 하나로 강조된다. 따라서 specificity, prominence, evidence_quality 모두 최고 등급으로 평가된다."
+        }
+      ]
+    },
+    {
+      "number": 20,
+      "query": "농사와 주민 교류가 핵심이고, 협동도 되면 좋겠어",
+      "status": "CHECKS_PASS",
+      "results": [
+        {
+          "id": 48,
+          "title": "Stardew Valley",
+          "score": 94,
+          "reason": "이 게임은 농사와 주민 교류가 핵심 요소로 명확히 설명되어 있다. 주인공은 농장을 물려받아 작물을 심고 돌보며, 이웃 마을 주민들과 관계를 맺어 게임 머니를 벌 수 있다. 주민과의 관계는 대화, 심부름, 물물교환, 결혼 등 다양한 상호작용을 포함한다. 이러한 활동들은 게임의 주요 시스템 중 하나로 설명되어 있어 prominence가 높다. 근거는 구체적이고 명확하게 설명되어 있어 evidence_quality도 높다."
+        },
+        {
+          "id": 847,
+          "title": "Spiritfarer",
+          "score": 80,
+          "reason": "이 게임은 농사와 주민 교류가 주요 활동으로 포함되어 있다. 플레이어는 농사, 광산, 낚시, 수확, 요리, 제작 등의 활동을 하며, 영혼과 친구가 되어 돌보고 관계를 형성한다. 이러한 활동들은 게임의 여러 주요 시스템 중 하나로 설명되어 있어 prominence가 높다. 근거는 명시적으로 나열되어 있어 evidence_quality가 높다. 그러나 농사와 주민 교류가 게임의 중심이라고 명확히 설명되지는 않아 specificity는 약간 낮다."
+        }
+      ]
+    },
+    {
+      "number": 21,
+      "query": "박자에 맞춰 조작하는 리듬 게임",
+      "status": "CHECKS_PASS",
+      "results": [
+        {
+          "id": 552,
+          "title": "Crypt of the NecroDancer",
+          "score": 100,
+          "reason": "Crypt of the NecroDancer requires all actions to be performed in time with the music's beat, making it a rhythm roguelike game. The evidence explicitly describes the necessity of following the beat for movement and actions, making rhythm-based control a central mechanic."
+        },
+        {
+          "id": 947,
+          "title": "Beat Saber",
+          "score": 100,
+          "reason": "Beat Saber is a VR rhythm game where players slash beats in time with music, with each beat indicating specific actions. The evidence clearly describes the rhythm-based gameplay and control, making it a quintessential rhythm game."
+        },
+        {
+          "id": 167,
+          "title": "AudioSurf",
+          "score": 75,
+          "reason": "Audiosurf is described as a puzzle rhythm game where the track and gameplay synchronize with the chosen song, emphasizing rhythm and timing. The evidence clearly states the synchronization of gameplay elements with music, making it a prominent feature of the game."
+        },
+        {
+          "id": 914,
+          "title": "BIT.TRIP RUNNER",
+          "score": 75,
+          "reason": "Bit.Trip Runner involves movements synchronized to music, with actions like jumps performed at necessary moments. While rhythm synchronization is a key feature, the game is more of a rhythm-based platformer, not solely focused on rhythm game mechanics."
+        },
+        {
+          "id": 150,
+          "title": "The Lullaby of Life",
+          "score": 55,
+          "reason": "The Lullaby of Life involves solving puzzles using timing-based music notes, which relates to rhythm and timing. However, it is more of a puzzle adventure game with music elements rather than a pure rhythm game. The evidence describes the use of timing and music-driven puzzles, but it does not emphasize rhythm-based control as a core mechanic."
+        }
+      ]
+    },
+    {
+      "number": 22,
+      "query": "음악이 핵심 플레이인 게임",
+      "status": "CHECKS_PASS",
+      "results": [
+        {
+          "id": 167,
+          "title": "AudioSurf",
+          "score": 100,
+          "reason": "Audiosurf는 리듬 게임으로, 플레이어가 선택한 곡에 맞춰 트랙과 색상이 동기화되는 것이 게임의 핵심 특징이다. 이는 게임의 중심 메커니즘으로, 음악이 게임 플레이에 직접적인 영향을 미친다. 이러한 점에서 specificity와 prominence가 모두 높다. 또한, 게임의 작동 방식이 구체적으로 설명되어 있어 evidence_quality도 높다."
+        },
+        {
+          "id": 552,
+          "title": "Crypt of the NecroDancer",
+          "score": 100,
+          "reason": "Crypt of the NecroDancer는 음악의 비트에 맞춰 모든 행동이 이루어지는 리듬 로그라이크 게임이다. 음악이 게임의 핵심 메커니즘으로 작용하며, 플레이어의 모든 행동이 음악의 비트에 따라 계획되어야 한다는 점에서 specificity와 prominence가 높다. 게임의 작동 방식이 명확히 설명되어 있어 evidence_quality도 높다."
+        },
+        {
+          "id": 947,
+          "title": "Beat Saber",
+          "score": 100,
+          "reason": "Beat Saber는 VR 리듬 게임으로, 플레이어가 비트를 자르는 것이 게임의 주요 목표이다. 모든 비트는 사용해야 할 세이버와 방향을 나타내며, 음악이 게임의 핵심 메커니즘으로 작용한다. 이는 게임의 중심적인 특징으로 설명되어 있어 specificity와 prominence가 높다. 게임의 작동 방식이 구체적으로 설명되어 있어 evidence_quality도 높다."
+        },
+        {
+          "id": 150,
+          "title": "The Lullaby of Life",
+          "score": 80,
+          "reason": "The Lullaby of Life는 음악을 중심으로 퍼즐을 해결하는 게임으로, 소리를 퍼즐로 변환하여 타이밍 기반의 음악 노트를 사용해 문제를 해결한다는 점에서 음악이 핵심적인 역할을 한다. 이는 게임의 주요 메커니즘으로 설명되어 있어 prominence가 높다. 구체적인 작동 방식이 명확히 설명되어 있어 evidence_quality도 높다."
+        },
+        {
+          "id": 914,
+          "title": "BIT.TRIP RUNNER",
+          "score": 75,
+          "reason": "Bit.Trip Runner는 플레이어의 움직임이 음악과 완벽하게 동기화되는 게임으로, 올바른 움직임이 게임의 음악에 새로운 음표를 추가한다. 음악이 게임 플레이에 중요한 역할을 하지만, 다른 게임들에 비해 음악 자체가 게임의 중심 메커니즘으로 작용하는 정도는 덜하다. 따라서 specificity와 prominence는 중간 수준이다. 작동 방식이 명시적으로 설명되어 있어 evidence_quality는 중간 수준이다."
+        }
+      ]
+    },
+    {
+      "number": 23,
+      "query": "음악이 좋은 게임",
+      "status": "CHECKS_PASS",
+      "results": [
+        {
+          "id": 981,
+          "title": "Figment",
+          "score": 100,
+          "reason": "Figment는 '음악이 좋은' 태그와 설명에서 음악이 게임의 필수적인 부분으로 언급되며, 게임의 중심적인 요소로 부각된다. 이는 specificity와 prominence가 4로 평가되는 이유이다. evidence_quality는 구체적인 작동 방식이 직접 설명되어 4이다."
+        },
+        {
+          "id": 98,
+          "title": "Hades",
+          "score": 75,
+          "reason": "하데스는 '음악이 좋은' 태그와 설명에서 오리지널 사운드트랙이 게임의 중요한 요소로 언급되며, 게임의 분위기를 형성하는 데 기여한다. 이는 specificity와 prominence가 3으로 평가되는 이유이다. evidence_quality는 명시적 속성 나열로 3이다."
+        },
+        {
+          "id": 138,
+          "title": "Yooka-Laylee",
+          "score": 75,
+          "reason": "유카-레일리는 '음악이 좋은' 태그와 설명에서 유명한 작곡가들이 참여한 사운드트랙이 게임의 중요한 요소로 언급된다. 이는 specificity와 prominence가 3으로 평가되는 이유이다. evidence_quality는 명시적 속성 나열로 3이다."
+        },
+        {
+          "id": 171,
+          "title": "Dear Esther",
+          "score": 75,
+          "reason": "디어 에스더는 '음악이 좋은' 태그와 설명에서 음악이 게임의 중요한 요소로 언급되며, 게임의 분위기를 형성하는 데 기여한다. 이는 specificity와 prominence가 3으로 평가되는 이유이다. evidence_quality는 명시적 속성 나열로 3이다."
+        },
+        {
+          "id": 651,
+          "title": "Star Wars: Republic Commando",
+          "score": 75,
+          "reason": "스타워즈: 리퍼블릭 코만도는 '음악이 좋은' 태그와 설명에서 영화 음악과 오리지널 음악이 포함된 사운드트랙이 게임의 중요한 요소로 언급된다. 이는 specificity와 prominence가 3으로 평가되는 이유이다. evidence_quality는 명시적 속성 나열로 3이다."
+        },
+        {
+          "id": 763,
+          "title": "Full Throttle Remastered",
+          "score": 75,
+          "reason": "풀 스로틀 리마스터드는 '음악이 좋은' 태그와 설명에서 리마스터링된 오디오와 음악이 게임의 중요한 요소로 언급된다. 이는 specificity와 prominence가 3으로 평가되는 이유이다. evidence_quality는 명시적 속성 나열로 3이다."
+        },
+        {
+          "id": 864,
+          "title": "The Secret of Monkey Island: Special Edition",
+          "score": 75,
+          "reason": "The Secret of Monkey Island: Special Edition은 '음악이 좋은' 태그와 설명에서 리마스터링된 음악이 게임의 중요한 요소로 언급된다. 이는 specificity와 prominence가 3으로 평가되는 이유이다. evidence_quality는 명시적 속성 나열로 3이다."
+        },
+        {
+          "id": 905,
+          "title": "No Time To Explain Remastered",
+          "score": 75,
+          "reason": "No Time To Explain은 '음악이 좋은' 태그와 설명에서 멋진 음악이 게임의 중요한 요소로 언급된다. 이는 specificity와 prominence가 3으로 평가되는 이유이다. evidence_quality는 명시적 속성 나열로 3이다."
+        },
+        {
+          "id": 909,
+          "title": "Giana Sisters: Twisted Dreams",
+          "score": 75,
+          "reason": "Giana Sisters: Twisted Dreams는 '음악이 좋은' 태그와 설명에서 음악이 게임의 중요한 요소로 언급된다. 이는 specificity와 prominence가 3으로 평가되는 이유이다. evidence_quality는 명시적 속성 나열로 3이다."
+        },
+        {
+          "id": 1085,
+          "title": "Nuclear Throne",
+          "score": 75,
+          "reason": "Nuclear Throne은 '음악이 좋은' 태그와 설명에서 사운드트랙이 게임의 중요한 요소로 언급된다. 이는 specificity와 prominence가 3으로 평가되는 이유이다. evidence_quality는 명시적 속성 나열로 3이다."
+        }
+      ]
+    }
+  ]
+}

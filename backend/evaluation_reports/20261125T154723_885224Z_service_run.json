@@ -1,0 +1,3745 @@
+{
+  "search_code_sha256": "beb3d3de3b25cbd19c9d2fdcfc71927c098e9403e7498e4a7d3e18202679dea9",
+  "caseset_version": "2026-11-26-v4",
+  "caseset_sha256": "d584b009487503ed16fbd9f3eaf6583a7d93e8391b5b1683f42b14c69b5d166e",
+  "created_at_utc": "20261125T154723_885224Z",
+  "engine": "service",
+  "actual_search": true,
+  "limit": 5,
+  "max_candidates": 30,
+  "model": "gpt-4o-mini",
+  "audit_model": "gpt-4o",
+  "intent_model": "gpt-4o",
+  "llm_enabled": true,
+  "database_game_count": 1188,
+  "records": [
+    {
+      "case": {
+        "number": 11,
+        "query": "유럽에서 트럭을 직접 운전해 화물을 배달하는 게임",
+        "expected": [
+          160
+        ],
+        "forbidden": [
+          792
+        ],
+        "expected_mode": "all",
+        "constraints": {},
+        "basis": "Euro Truck Simulator 2는 유럽에서 운전자가 화물을 배송하는 게임이다."
+      },
+      "status": "CHECKS_PASS",
+      "baseline_games": [
+        {
+          "game_id": 160,
+          "title": "Euro Truck Simulator 2",
+          "title_ko": "유로 트럭 시뮬레이터 2",
+          "description": "You play as a truck driver, whose primary task throughout the game is to deliver essential goods to Europe.\n\nThe actions of foreign drivers in the game are close to reality. It means that the computer does not only act following the rules of the road but also takes some other techniques taken from real life, for example, gives a sign that passes the driver to the main road.\n\nThe time in the game is slightly different from the real time (1 minute in the set corresponds to five-ten seconds of real time). The driver can drive in total for 11 hours, after that he needs to go to the nearest Parking to make a nine-hour rest. If you do not, the driver gradually begins to struggle with sleep and yawn. The screen becomes dark, and the player, in turn, loses control of the truck, what can quickly lead to an accident.\n\nIn the game, there are temporary and permanent road signs that limit the speed mode. The maximum speed of all trucks in the game is technically limited to 90 km/h by default (but it can be disabled in the game settings).",
+          "description_ko": "당신은 트럭 운전사가 되어, 게임 내내 유럽 곳곳으로 필수 화물을 운송하는 것을 주된 임무로 삼습니다.\n게임 속 다른 운전자들의 행동은 현실에 가깝습니다. 컴퓨터는 단순히 교통 법규만 따르는 것이 아니라, 본선에 진입하는 운전자에게 양보 신호를 보내는 등 실제 생활에서 가져온 여러 운전 방식을 보여 줍니다.\n게임 속 시간은 현실 시간과 조금 다릅니다(게임 내 1분이 실제 5~10초에 해당). 운전사는 총 11시간 동안 운전할 수 있으며, 그 후에는 가장 가까운 주차장으로 가서 9시간 휴식을 취해야 합니다. 그렇지 않으면 운전사는 점점 졸음과 싸우며 하품을 하기 시작합니다. 화면이 어두워지고 플레이어는 트럭에 대한 통제력을 잃어, 자칫 사고로 이어질 수 있습니다.\n게임에는 속도를 제한하는 임시 및 상시 도로 표지판이 있습니다. 모든 트럭의 최고 속도는 기본적으로 기술적으로 시속 90km로 제한되어 있습니다(게임 설정에서 해제 가능).",
+          "final_price": "24800.00",
+          "price_updated_at": null,
+          "is_singleplayer": true,
+          "is_multiplayer": false,
+          "is_coop": false,
+          "is_korean": false
+        },
+        {
+          "game_id": 792,
+          "title": "Satisfactory",
+          "title_ko": "세티스팩터리",
+          "description": "FICSIT - AN INTRODUCTION\nWelcome to FICSIT Incorporated! A company specialised in the research, development and application of new technology and science, anything to find short-term solutions to long-term problems! As part of our brand-new Save The Day program, you’ll be sent to one of many alien planets in an effort to contribute to Project Assembly, a project I am legally bound to not tell you anything about for fear of our lives. And my job.\nAs an engineer and pioneer, you won’t only be constructing and automating the very factory that will contribute to Project Assembly, but also explore and exploit the planet and its inhabitants as you expand. Don’t worry, we’re super inclusive when it comes to alien lifeforms! We’ll even allow for pets, how cool is that!?\nJust don’t tell R&D.\nBelow you can find the three main pillars of your mission! Time to get to work, and Stay Effective!*\n*This motto is FICSIT Inc. property. Please do not use ironically.\nCONSTRUCT\nTo achieve company milestones according to satisfaction we expect you to construct your FICSIT Inc. factory in such a way that it allows for easy expansion and complexion. Not only will buildings grow more complex over time, so will the parts they produce. Project Assembly isn’t your average high-school science project. We’re making history here! Go big or go home!* Of course, this requires both high-level and low-level power management, good luck getting to nuclear! We even support stuff like multi-floor warehouses so you can stack your buildings, and a whole bunch of navigational constructs like jump pads and walkways! Walkways are the best. They’re attached to the ground and everything.\n*Employee will be expected to fund their own travel expenses\nAUTOMATE\nSo you know how your FICSIT Inc. factory can be turned into this incredibly intricate maze of conveyor belts in every direction, merging, splitting, crossing each other above and below? Conveyor belts carry, after all, the life-blood of our company! Well, since you’ll be in a pretty big area you’re going to need outposts. To make your life easier, we’ve developed self-driving trucks and trains so you can set up your very own transport system between any point in your area!\nEXPLORE & EXPLOIT\nR&D hasn’t figured out how to clone materials yet, weirdly enough, so you’re going to have to go out and use our patented method of extraterrestrial pioneering! This means exploring to find more or new stuff to exploit, to help expand your FICSIT Inc. factory. You’re on an uncharted alien planet, so try to be careful, don’t go alone if you don’t have to, and use protection! Who knows what kind of organisms have made this place their home? Or who knows what awesome treasures you’ll find? Don’t worry, this is why we assigned you your very own FICSIT Inc. handler.",
+          "description_ko": "FICSIT - 소개\nFICSIT 법인에 오신 것을 환영합니다! 장기적인 문제에 대한 단기적 해결책을 찾기 위해 무엇이든 신기술과 과학을 연구, 개발, 응용하는 전문 기업! 우리의 새로운 Save The Day 프로그램의 일환으로, 여러분은 Project Assembly에 기여하기 위한 노력의 일환으로 많은 외계 행성 중 하나로 보내질 것입니다. 이 프로젝트는 우리 생명이 두려워서 법적으로 여러분에게 아무 것도 말하지 않을 의무가 있습니다. 그리고 내 직업.\n엔지니어이자 개척자로서 당신은 프로젝트 조립에 기여할 바로 그 공장을 건설하고 자동화할 뿐만 아니라 확장하면서 지구와 그 주민들을 탐험하고 착취하게 될 것입니다. 걱정하지 마세요. 우리는 외계 생명체에 관해 매우 포괄적입니다! 애완동물도 허용할 예정인데, 정말 멋지죠!?\nR&D에 대해서는 말하지 마세요.\n아래에서 임무의 세 가지 주요 기둥을 찾을 수 있습니다! 출근하여 효율적으로 일할 시간입니다!*\n*이 모토는 FICSIT Inc.의 자산입니다. 아이러니하게 사용하지 마십시오.\n구성\n만족에 따른 회사 이정표를 달성하기 위해 우리는 귀하가 FICSIT Inc. 공장을 쉽게 확장하고 피부색을 유지할 수 있는 방식으로 건설하기를 기대합니다. 건물은 시간이 지남에 따라 더욱 복잡해질 뿐만 아니라 건물에서 생산되는 부품도 더욱 복잡해집니다. 프로젝트 조립은 평범한 고등학교 과학 프로젝트가 아닙니다. 우리는 여기서 역사를 만들고 있습니다! 커지거나 집에 가십시오!* 물론 이를 위해서는 높은 수준과 낮은 수준의 전력 관리가 모두 필요합니다. 원자력에 성공하기를 바랍니다! 건물을 쌓을 수 있는 다층 창고와 점프 패드 및 통로와 같은 다양한 탐색 구조도 지원합니다! 산책로가 최고입니다. 그들은 땅과 모든 것에 붙어 있습니다.\n*직원은 자신의 여행 경비를 조달해야 합니다.\n자동화\nFICSIT Inc. 공장이 어떻게 위아래로 서로 합쳐지고, 갈라지고, 교차하는지 모든 방향에서 믿을 수 없을 정도로 복잡한 컨베이어 벨트의 미로로 바뀔 수 있다는 것을 알고 계십니까? 컨베이어 벨트는 결국 우리 회사의 생명선을 담고 있습니다! 글쎄요, 꽤 넓은 지역에 있기 때문에 전초 기지가 필요할 것입니다. 귀하의 삶을 더 쉽게 만들기 위해 우리는 자율 주행 트럭과 기차를 개발했습니다. 따라서 귀하는 해당 지역의 어느 지점에서나 자신만의 운송 시스템을 설정할 수 있습니다!\n탐색 및 활용\nR&D에서는 이상하게도 아직 물질을 복제하는 방법을 찾지 못했습니다. 따라서 밖으로 나가서 우리의 특허받은 외계 개척 방법을 사용해야 합니다! 이는 FICSIT Inc. 공장을 확장하는 데 도움이 되도록 활용할 수 있는 더 많은 것 또는 새로운 것을 찾기 위한 탐색을 의미합니다. 당신은 미지의 외계 행성에 있으므로 조심하고, 필요하지 않다면 혼자 가지 말고 보호 장치를 사용하십시오! 어떤 종류의 유기체가 이곳을 자신의 집으로 삼았는지 누가 알겠습니까? 아니면 어떤 멋진 보물을 발견하게 될지 누가 알겠어요? 걱정하지 마세요. 이것이 바로 귀하에게 FICSIT Inc. 핸들러를 배정한 이유입니다.",
+          "final_price": "42000.00",
+          "price_updated_at": null,
+          "is_singleplayer": true,
+          "is_multiplayer": true,
+          "is_coop": true,
+          "is_korean": false
+        }
+      ],
+      "raw_result": {
+        "results": [
+          {
+            "game_id": 160,
+            "match_score": 70,
+            "preference_hits": 0,
+            "title_hits": 0,
+            "reason": "The game description explicitly states that the player's primary task is to deliver essential goods to Europe, indicating a European setting. / The player takes on the role of a truck driver, which implies that they drive a truck as part of the gameplay. / The primary task in the game is to deliver essential goods, which involves transporting cargo.",
+            "semantic_evidence": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "met",
+                  "evidence_ids": [
+                    "description:0",
+                    "description_ko:0"
+                  ],
+                  "evidence": [
+                    {
+                      "id": "description:0",
+                      "field": "description",
+                      "quote": "You play as a truck driver, whose primary task throughout the game is to deliver essential goods to Europe."
+                    },
+                    {
+                      "id": "description_ko:0",
+                      "field": "description_ko",
+                      "quote": "당신은 트럭 운전사가 되어, 게임 내내 유럽 곳곳으로 필수 화물을 운송하는 것을 주된 임무로 삼습니다."
+                    }
+                  ],
+                  "explanation": "The game description explicitly states that the player's primary task is to deliver essential goods to Europe, indicating a European setting.",
+                  "audit": {
+                    "index": 0,
+                    "verdict": "supported",
+                    "missing": [],
+                    "evidence_ids": [
+                      "description:0",
+                      "description_ko:0"
+                    ],
+                    "reason": "The game description explicitly states that the player's primary task is to deliver essential goods to Europe, indicating a European setting."
+                  }
+                },
+                {
+                  "index": 1,
+                  "status": "met",
+                  "evidence_ids": [
+                    "description:0",
+                    "description_ko:0"
+                  ],
+                  "evidence": [
+                    {
+                      "id": "description:0",
+                      "field": "description",
+                      "quote": "You play as a truck driver, whose primary task throughout the game is to deliver essential goods to Europe."
+                    },
+                    {
+                      "id": "description_ko:0",
+                      "field": "description_ko",
+                      "quote": "당신은 트럭 운전사가 되어, 게임 내내 유럽 곳곳으로 필수 화물을 운송하는 것을 주된 임무로 삼습니다."
+                    }
+                  ],
+                  "explanation": "The player takes on the role of a truck driver, which implies that they drive a truck as part of the gameplay.",
+                  "audit": {
+                    "index": 1,
+                    "verdict": "supported",
+                    "missing": [],
+                    "evidence_ids": [
+                      "description:0",
+                      "description_ko:0"
+                    ],
+                    "reason": "The player takes on the role of a truck driver, which implies that they drive a truck as part of the gameplay."
+                  }
+                },
+                {
+                  "index": 2,
+                  "status": "met",
+                  "evidence_ids": [
+                    "description:0",
+                    "description_ko:0"
+                  ],
+                  "evidence": [
+                    {
+                      "id": "description:0",
+                      "field": "description",
+                      "quote": "You play as a truck driver, whose primary task throughout the game is to deliver essential goods to Europe."
+                    },
+                    {
+                      "id": "description_ko:0",
+                      "field": "description_ko",
+                      "quote": "당신은 트럭 운전사가 되어, 게임 내내 유럽 곳곳으로 필수 화물을 운송하는 것을 주된 임무로 삼습니다."
+                    }
+                  ],
+                  "explanation": "The primary task in the game is to deliver essential goods, which involves transporting cargo.",
+                  "audit": {
+                    "index": 2,
+                    "verdict": "supported",
+                    "missing": [],
+                    "evidence_ids": [
+                      "description:0",
+                      "description_ko:0"
+                    ],
+                    "reason": "The primary task in the game is to deliver essential goods, which involves transporting cargo."
+                  }
+                }
+              ],
+              "title_support": [],
+              "features": [],
+              "verification_error": null,
+              "description_truncated": false
+            }
+          }
+        ],
+        "candidate_count": 1188,
+        "checked_count": 30,
+        "unchecked_count": 1158,
+        "partial": true,
+        "verification_error_count": 1,
+        "diagnostics": [
+          {
+            "game_id": 160,
+            "title": "Euro Truck Simulator 2",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "europe",
+                  "유럽"
+                ]
+              },
+              {
+                "index": 1,
+                "terms": [
+                  "drive",
+                  "truck",
+                  "운전",
+                  "트럭"
+                ]
+              },
+              {
+                "index": 2,
+                "terms": [
+                  "cargo",
+                  "delivery",
+                  "화물"
+                ]
+              }
+            ],
+            "admitted": true,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "met",
+                  "evidence_ids": [
+                    "description:0",
+                    "description_ko:0"
+                  ],
+                  "evidence": [
+                    {
+                      "id": "description:0",
+                      "field": "description",
+                      "quote": "You play as a truck driver, whose primary task throughout the game is to deliver essential goods to Europe."
+                    },
+                    {
+                      "id": "description_ko:0",
+                      "field": "description_ko",
+                      "quote": "당신은 트럭 운전사가 되어, 게임 내내 유럽 곳곳으로 필수 화물을 운송하는 것을 주된 임무로 삼습니다."
+                    }
+                  ],
+                  "explanation": "The game description explicitly states that the player's primary task is to deliver essential goods to Europe, indicating a European setting.",
+                  "audit": {
+                    "index": 0,
+                    "verdict": "supported",
+                    "missing": [],
+                    "evidence_ids": [
+                      "description:0",
+                      "description_ko:0"
+                    ],
+                    "reason": "The game description explicitly states that the player's primary task is to deliver essential goods to Europe, indicating a European setting."
+                  }
+                },
+                {
+                  "index": 1,
+                  "status": "met",
+                  "evidence_ids": [
+                    "description:0",
+                    "description_ko:0"
+                  ],
+                  "evidence": [
+                    {
+                      "id": "description:0",
+                      "field": "description",
+                      "quote": "You play as a truck driver, whose primary task throughout the game is to deliver essential goods to Europe."
+                    },
+                    {
+                      "id": "description_ko:0",
+                      "field": "description_ko",
+                      "quote": "당신은 트럭 운전사가 되어, 게임 내내 유럽 곳곳으로 필수 화물을 운송하는 것을 주된 임무로 삼습니다."
+                    }
+                  ],
+                  "explanation": "The player takes on the role of a truck driver, which implies that they drive a truck as part of the gameplay.",
+                  "audit": {
+                    "index": 1,
+                    "verdict": "supported",
+                    "missing": [],
+                    "evidence_ids": [
+                      "description:0",
+                      "description_ko:0"
+                    ],
+                    "reason": "The player takes on the role of a truck driver, which implies that they drive a truck as part of the gameplay."
+                  }
+                },
+                {
+                  "index": 2,
+                  "status": "met",
+                  "evidence_ids": [
+                    "description:0",
+                    "description_ko:0"
+                  ],
+                  "evidence": [
+                    {
+                      "id": "description:0",
+                      "field": "description",
+                      "quote": "You play as a truck driver, whose primary task throughout the game is to deliver essential goods to Europe."
+                    },
+                    {
+                      "id": "description_ko:0",
+                      "field": "description_ko",
+                      "quote": "당신은 트럭 운전사가 되어, 게임 내내 유럽 곳곳으로 필수 화물을 운송하는 것을 주된 임무로 삼습니다."
+                    }
+                  ],
+                  "explanation": "The primary task in the game is to deliver essential goods, which involves transporting cargo.",
+                  "audit": {
+                    "index": 2,
+                    "verdict": "supported",
+                    "missing": [],
+                    "evidence_ids": [
+                      "description:0",
+                      "description_ko:0"
+                    ],
+                    "reason": "The primary task in the game is to deliver essential goods, which involves transporting cargo."
+                  }
+                }
+              ],
+              "title_support": [],
+              "features": [],
+              "verification_error": null,
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 953,
+            "title": "Kentucky Route Zero",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "유럽"
+                ]
+              },
+              {
+                "index": 1,
+                "terms": [
+                  "drive",
+                  "운전"
+                ]
+              },
+              {
+                "index": 2,
+                "terms": [
+                  "delivery",
+                  "배달"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "evidence": [],
+                  "explanation": "조건 전체의 근거 부족: 게임의 배경이 켄터키로 명시되어 있으며, 유럽을 배경으로 한다는 근거가 없다.",
+                  "audit": {
+                    "index": 0,
+                    "verdict": "insufficient",
+                    "missing": [
+                      "유럽을 배경으로 한다"
+                    ],
+                    "evidence_ids": [
+                      "description:0",
+                      "description_ko:0"
+                    ],
+                    "reason": "게임의 배경이 켄터키로 명시되어 있으며, 유럽을 배경으로 한다는 근거가 없다."
+                  },
+                  "model_status": "met"
+                },
+                {
+                  "index": 1,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "evidence": [],
+                  "explanation": "조건 전체의 근거 부족: 운전자가 등장하지만, 트럭을 운전한다는 구체적인 근거가 없다.",
+                  "audit": {
+                    "index": 1,
+                    "verdict": "insufficient",
+                    "missing": [
+                      "트럭을 운전한다"
+                    ],
+                    "evidence_ids": [
+                      "description:2",
+                      "description_ko:3"
+                    ],
+                    "reason": "운전자가 등장하지만, 트럭을 운전한다는 구체적인 근거가 없다."
+                  },
+                  "model_status": "met"
+                },
+                {
+                  "index": 2,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "evidence": [],
+                  "explanation": "조건 전체의 근거 부족: 배달을 하는 운전자가 언급되지만, 화물을 배달한다는 구체적인 근거가 없다.",
+                  "audit": {
+                    "index": 2,
+                    "verdict": "insufficient",
+                    "missing": [
+                      "화물을 배달한다"
+                    ],
+                    "evidence_ids": [
+                      "description:2",
+                      "description_ko:3"
+                    ],
+                    "reason": "배달을 하는 운전자가 언급되지만, 화물을 배달한다는 구체적인 근거가 없다."
+                  },
+                  "model_status": "met"
+                }
+              ],
+              "title_support": [],
+              "features": [
+                {
+                  "kind": "theme",
+                  "label": "마술적 사실주의",
+                  "role": "core",
+                  "aliases": [
+                    "magical realism"
+                  ],
+                  "evidence": [
+                    {
+                      "id": "description:3",
+                      "field": "description",
+                      "quote": "KENTUCKY ROUTE ZERO is a magical realist adventure game in five acts, featuring a haunting electronic score, and a suite of hymns and bluegrass standards recorded by The Bedquilt Ramblers."
+                    },
+                    {
+                      "id": "description_ko:4",
+                      "field": "description_ko",
+                      "quote": "KENTUCKY ROUTE ZERO는 잊혀지지 않는 전자 음악과 The Bedquilt Ramblers가 녹음한 일련의 찬송가 및 블루그래스 표준을 특징으로 하는 5막으로 구성된 마술적이고 사실적인 어드벤처 게임입니다."
+                    }
+                  ]
+                },
+                {
+                  "kind": "mechanic",
+                  "label": "어드벤처",
+                  "role": "core",
+                  "aliases": [
+                    "adventure"
+                  ],
+                  "evidence": [
+                    {
+                      "id": "source_tag:0",
+                      "field": "source_tag",
+                      "quote": "Adventure"
+                    }
+                  ]
+                },
+                {
+                  "kind": "mood",
+                  "label": "분위기 있는",
+                  "role": "incidental",
+                  "aliases": [
+                    "atmospheric"
+                  ],
+                  "evidence": [
+                    {
+                      "id": "source_tag:2",
+                      "field": "source_tag",
+                      "quote": "분위기 있는"
+                    },
+                    {
+                      "id": "mood:0",
+                      "field": "mood",
+                      "quote": "분위기 있는"
+                    }
+                  ]
+                },
+                {
+                  "kind": "mood",
+                  "label": "음악이 좋은",
+                  "role": "incidental",
+                  "aliases": [
+                    "good music"
+                  ],
+                  "evidence": [
+                    {
+                      "id": "source_tag:3",
+                      "field": "source_tag",
+                      "quote": "음악이 좋은"
+                    },
+                    {
+                      "id": "mood:1",
+                      "field": "mood",
+                      "quote": "음악이 좋은"
+                    }
+                  ]
+                },
+                {
+                  "kind": "theme",
+                  "label": "스토리 중심",
+                  "role": "core",
+                  "aliases": [
+                    "story-driven"
+                  ],
+                  "evidence": [
+                    {
+                      "id": "source_tag:4",
+                      "field": "source_tag",
+                      "quote": "스토리 중심"
+                    },
+                    {
+                      "id": "mood:2",
+                      "field": "mood",
+                      "quote": "스토리 중심"
+                    }
+                  ]
+                }
+              ],
+              "verification_error": null,
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 952,
+            "title": "American Truck Simulator",
+            "lexical_coverage": [
+              {
+                "index": 1,
+                "terms": [
+                  "drive",
+                  "truck",
+                  "운전",
+                  "트럭"
+                ]
+              },
+              {
+                "index": 2,
+                "terms": [
+                  "cargo",
+                  "delivery",
+                  "배달",
+                  "화물"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "evidence": [],
+                  "explanation": "조건 전체의 근거 부족: 설명에서 미국의 지역과 랜드마크를 배경으로 한다고 명시되어 있으며, 유럽에 대한 언급이 없다.",
+                  "audit": {
+                    "index": 0,
+                    "verdict": "insufficient",
+                    "missing": [
+                      "유럽을 배경으로 한다"
+                    ],
+                    "evidence_ids": [
+                      "description:2",
+                      "description:3"
+                    ],
+                    "reason": "설명에서 미국의 지역과 랜드마크를 배경으로 한다고 명시되어 있으며, 유럽에 대한 언급이 없다."
+                  },
+                  "model_status": "met"
+                },
+                {
+                  "index": 1,
+                  "status": "met",
+                  "evidence_ids": [
+                    "description:5",
+                    "description:7"
+                  ],
+                  "evidence": [
+                    {
+                      "id": "description:5",
+                      "field": "description",
+                      "quote": "American Truck Simulator puts you in the seat of a driver for hire entering the local freight market, making you work your way up to become an owner-operator, and go on to create one of the largest transportation companies in the United States.Features Drive highly detailed truck models officially licensed from iconic truck manufacturers."
+                    },
+                    {
+                      "id": "description:7",
+                      "field": "description",
+                      "quote": "Make it yours by changing cabins, chassis, paintjobs, adding tuning accessories or more powerful engines."
+                    }
+                  ],
+                  "explanation": "플레이어가 트럭을 운전하는 역할을 맡는다는 설명이 있다.",
+                  "audit": {
+                    "index": 1,
+                    "verdict": "supported",
+                    "missing": [],
+                    "evidence_ids": [
+                      "description:5",
+                      "description:7"
+                    ],
+                    "reason": "플레이어가 트럭을 운전하는 역할을 맡는다는 설명이 있다."
+                  }
+                },
+                {
+                  "index": 2,
+                  "status": "met",
+                  "evidence_ids": [
+                    "description:11",
+                    "description:13"
+                  ],
+                  "evidence": [
+                    {
+                      "id": "description:11",
+                      "field": "description",
+                      "quote": "Deliver your cargoes to a rich variety of companies and locations like refineries, oil storage, gas stations, car factories, or roadworks."
+                    },
+                    {
+                      "id": "description:13",
+                      "field": "description",
+                      "quote": "Feel like inside a real cabin: Adjust your seat, mirrors and position your head to get the best view of the road."
+                    }
+                  ],
+                  "explanation": "플레이어가 다양한 화물을 다양한 장소에 배달하는 활동이 명시되어 있다.",
+                  "audit": {
+                    "index": 2,
+                    "verdict": "supported",
+                    "missing": [],
+                    "evidence_ids": [
+                      "description:11",
+                      "description:13"
+                    ],
+                    "reason": "플레이어가 다양한 화물을 다양한 장소에 배달하는 활동이 명시되어 있다."
+                  }
+                }
+              ],
+              "title_support": [],
+              "features": [],
+              "verification_error": null,
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 537,
+            "title": "Mirror's Edge Catalyst",
+            "lexical_coverage": [
+              {
+                "index": 1,
+                "terms": [
+                  "drive"
+                ]
+              },
+              {
+                "index": 2,
+                "terms": [
+                  "delivery",
+                  "배달"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "evidence": [],
+                  "explanation": "조건 전체의 근거 부족: The game is set in a cyberpunk dystopia in the city of Glass, not explicitly in Europe.",
+                  "audit": {
+                    "index": 0,
+                    "verdict": "insufficient",
+                    "missing": [
+                      "유럽을 배경으로 한다"
+                    ],
+                    "evidence_ids": [
+                      "description:2",
+                      "description:3"
+                    ],
+                    "reason": "The game is set in a cyberpunk dystopia in the city of Glass, not explicitly in Europe."
+                  },
+                  "model_status": "met"
+                },
+                {
+                  "index": 1,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "evidence": [],
+                  "explanation": "조건 전체의 근거 부족: The gameplay involves parkour and running, not driving trucks.",
+                  "audit": {
+                    "index": 1,
+                    "verdict": "insufficient",
+                    "missing": [
+                      "트럭을 운전한다"
+                    ],
+                    "evidence_ids": [
+                      "description:9"
+                    ],
+                    "reason": "The gameplay involves parkour and running, not driving trucks."
+                  },
+                  "model_status": "met"
+                },
+                {
+                  "index": 2,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "evidence": [],
+                  "explanation": "조건 전체의 근거 부족: The protagonist is involved in illegal delivery, but not specifically cargo delivery by truck.",
+                  "audit": {
+                    "index": 2,
+                    "verdict": "insufficient",
+                    "missing": [
+                      "화물을 배달한다"
+                    ],
+                    "evidence_ids": [
+                      "description:5"
+                    ],
+                    "reason": "The protagonist is involved in illegal delivery, but not specifically cargo delivery by truck."
+                  },
+                  "model_status": "met"
+                }
+              ],
+              "title_support": [],
+              "features": [],
+              "verification_error": null,
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 233,
+            "title": "Dying Light: The Following - Enhanced Edition",
+            "lexical_coverage": [
+              {
+                "index": 1,
+                "terms": [
+                  "drive",
+                  "운전"
+                ]
+              },
+              {
+                "index": 2,
+                "terms": [
+                  "cargo"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "evidence": [],
+                  "explanation": "조건 전체의 근거 부족: 제공된 설명에서는 게임의 배경이 유럽이라는 명시적인 언급이 없다.",
+                  "audit": {
+                    "index": 0,
+                    "verdict": "insufficient",
+                    "missing": [
+                      "유럽을 배경으로 한다"
+                    ],
+                    "evidence_ids": [],
+                    "reason": "제공된 설명에서는 게임의 배경이 유럽이라는 명시적인 언급이 없다."
+                  },
+                  "model_status": "met"
+                },
+                {
+                  "index": 1,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "evidence": [],
+                  "explanation": "조건 전체의 근거 부족: 설명에서는 버기를 운전하는 것이 언급되지만, 트럭을 운전한다는 구체적인 언급은 없다.",
+                  "audit": {
+                    "index": 1,
+                    "verdict": "insufficient",
+                    "missing": [
+                      "트럭을 운전한다"
+                    ],
+                    "evidence_ids": [],
+                    "reason": "설명에서는 버기를 운전하는 것이 언급되지만, 트럭을 운전한다는 구체적인 언급은 없다."
+                  },
+                  "model_status": "met"
+                },
+                {
+                  "index": 2,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "evidence": [],
+                  "explanation": "조건 전체의 근거 부족: 화물을 배달하는 활동에 대한 언급이 없다.",
+                  "audit": {
+                    "index": 2,
+                    "verdict": "insufficient",
+                    "missing": [
+                      "화물을 배달한다"
+                    ],
+                    "evidence_ids": [],
+                    "reason": "화물을 배달하는 활동에 대한 언급이 없다."
+                  },
+                  "model_status": "met"
+                }
+              ],
+              "title_support": [],
+              "features": [
+                {
+                  "kind": "theme",
+                  "label": "좀비 아포칼립스",
+                  "role": "core",
+                  "aliases": [
+                    "zombie apocalypse"
+                  ],
+                  "evidence": [
+                    {
+                      "id": "description:0",
+                      "field": "description",
+                      "quote": "Dying Light series introduces a world that was hit by a zombie virus outbreak."
+                    }
+                  ]
+                },
+                {
+                  "kind": "mechanic",
+                  "label": "파쿠르",
+                  "role": "core",
+                  "aliases": [
+                    "parkour"
+                  ],
+                  "evidence": [
+                    {
+                      "id": "description:5",
+                      "field": "description",
+                      "quote": "To fight off zombies, Crane will use not only a variety of weapons but also parkour movements, which are the definitive feature in Dying Light gameplay."
+                    }
+                  ]
+                },
+                {
+                  "kind": "mechanic",
+                  "label": "버기 운전",
+                  "role": "incidental",
+                  "aliases": [
+                    "buggy driving"
+                  ],
+                  "evidence": [
+                    {
+                      "id": "description:7",
+                      "field": "description",
+                      "quote": "The expansion allows the player to drive a buggy to run zombies over."
+                    }
+                  ]
+                },
+                {
+                  "kind": "mood",
+                  "label": "공포",
+                  "role": "core",
+                  "aliases": [
+                    "horror"
+                  ],
+                  "evidence": [
+                    {
+                      "id": "mood:1",
+                      "field": "mood",
+                      "quote": "공포"
+                    }
+                  ]
+                }
+              ],
+              "verification_error": null,
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 356,
+            "title": "GRID (2008)",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "europe",
+                  "유럽"
+                ]
+              },
+              {
+                "index": 1,
+                "terms": [
+                  "운전"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "met",
+                  "evidence_ids": [
+                    "description:1"
+                  ],
+                  "evidence": [
+                    {
+                      "id": "description:1",
+                      "field": "description",
+                      "quote": "Races and racing championships are held in three main locations – the United States, Europe, and Japan."
+                    }
+                  ],
+                  "explanation": "설명에서 조건 근거를 확인했습니다.",
+                  "audit": {
+                    "index": 0,
+                    "verdict": "supported",
+                    "missing": [],
+                    "evidence_ids": [
+                      "description:1"
+                    ]
+                  }
+                },
+                {
+                  "index": 1,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "evidence": [],
+                  "explanation": "조건 전체의 근거 부족: ",
+                  "audit": {
+                    "index": 1,
+                    "verdict": "insufficient",
+                    "missing": [
+                      "트럭을 운전한다"
+                    ],
+                    "evidence_ids": []
+                  },
+                  "model_status": "met"
+                },
+                {
+                  "index": 2,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "evidence": [],
+                  "explanation": "조건 전체의 근거 부족: ",
+                  "audit": {
+                    "index": 2,
+                    "verdict": "insufficient",
+                    "missing": [
+                      "화물을 배달한다"
+                    ],
+                    "evidence_ids": []
+                  },
+                  "model_status": "met"
+                }
+              ],
+              "title_support": [],
+              "features": [
+                {
+                  "kind": "theme",
+                  "label": "유럽 배경",
+                  "role": "core",
+                  "aliases": [
+                    "europe setting"
+                  ],
+                  "evidence": [
+                    {
+                      "id": "description:1",
+                      "field": "description",
+                      "quote": "Races and racing championships are held in three main locations – the United States, Europe, and Japan."
+                    }
+                  ]
+                },
+                {
+                  "kind": "mechanic",
+                  "label": "레이싱",
+                  "role": "core",
+                  "aliases": [
+                    "racing"
+                  ],
+                  "evidence": [
+                    {
+                      "id": "description:0",
+                      "field": "description",
+                      "quote": "GRID is a racing game that lets the player dive into the motorsport, assume the real racer’s role and even control their own racing team."
+                    }
+                  ]
+                },
+                {
+                  "kind": "mechanic",
+                  "label": "팀 관리",
+                  "role": "incidental",
+                  "aliases": [
+                    "team management"
+                  ],
+                  "evidence": [
+                    {
+                      "id": "description:7",
+                      "field": "description",
+                      "quote": "While progressing GRID gives an opportunity to create your own racing team, hire sponsors and other drivers, and participate in different events."
+                    }
+                  ]
+                },
+                {
+                  "kind": "mechanic",
+                  "label": "시간 되돌리기",
+                  "role": "incidental",
+                  "aliases": [
+                    "flashback"
+                  ],
+                  "evidence": [
+                    {
+                      "id": "description:8",
+                      "field": "description",
+                      "quote": "The gameplay also has a remarkable feature called “flashback” that allows rewinding time to prevent driver’s mistakes."
+                    }
+                  ]
+                }
+              ],
+              "verification_error": null,
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 10,
+            "title": "Half-Life 2",
+            "lexical_coverage": [
+              {
+                "index": 1,
+                "terms": [
+                  "운전"
+                ]
+              },
+              {
+                "index": 2,
+                "terms": [
+                  "delivery"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "evidence": [],
+                  "explanation": "조건 전체의 근거 부족: 제공된 설명에서는 유럽을 배경으로 한다는 근거가 없다.",
+                  "audit": {
+                    "index": 0,
+                    "verdict": "insufficient",
+                    "missing": [
+                      "유럽을 배경으로 한다"
+                    ],
+                    "evidence_ids": [],
+                    "reason": "제공된 설명에서는 유럽을 배경으로 한다는 근거가 없다."
+                  },
+                  "model_status": "met"
+                },
+                {
+                  "index": 1,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "evidence": [],
+                  "explanation": "조건 전체의 근거 부족: 트럭을 운전한다는 구체적인 설명이 없다.",
+                  "audit": {
+                    "index": 1,
+                    "verdict": "insufficient",
+                    "missing": [
+                      "트럭을 운전한다"
+                    ],
+                    "evidence_ids": [],
+                    "reason": "트럭을 운전한다는 구체적인 설명이 없다."
+                  },
+                  "model_status": "met"
+                },
+                {
+                  "index": 2,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "evidence": [],
+                  "explanation": "조건 전체의 근거 부족: 화물을 배달하는 활동에 대한 설명이 없다.",
+                  "audit": {
+                    "index": 2,
+                    "verdict": "insufficient",
+                    "missing": [
+                      "화물을 배달한다"
+                    ],
+                    "evidence_ids": [],
+                    "reason": "화물을 배달하는 활동에 대한 설명이 없다."
+                  },
+                  "model_status": "met"
+                }
+              ],
+              "title_support": [],
+              "features": [
+                {
+                  "kind": "mechanic",
+                  "label": "운전",
+                  "role": "incidental",
+                  "aliases": [
+                    "driving",
+                    "운전"
+                  ],
+                  "evidence": [
+                    {
+                      "id": "description:7",
+                      "field": "description",
+                      "quote": "For a story-driven FPS, Half-Life 2 is unique in its plot delivery, and making in-game mechanics feel natural, be it platforming or driving."
+                    }
+                  ]
+                },
+                {
+                  "kind": "theme",
+                  "label": "스토리 중심",
+                  "role": "incidental",
+                  "aliases": [
+                    "story-driven",
+                    "스토리 중심"
+                  ],
+                  "evidence": [
+                    {
+                      "id": "description:7",
+                      "field": "description",
+                      "quote": "For a story-driven FPS, Half-Life 2 is unique in its plot delivery, and making in-game mechanics feel natural, be it platforming or driving."
+                    }
+                  ]
+                }
+              ],
+              "verification_error": null,
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 843,
+            "title": "Crazy Taxi (1999)",
+            "lexical_coverage": [
+              {
+                "index": 1,
+                "terms": [
+                  "운전"
+                ]
+              },
+              {
+                "index": 2,
+                "terms": [
+                  "delivery"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "evidence": [],
+                  "explanation": "조건 전체의 근거 부족: 게임 설명에서 유럽을 배경으로 한다는 명시적인 언급이 없다.",
+                  "audit": {
+                    "index": 0,
+                    "verdict": "insufficient",
+                    "missing": [
+                      "유럽을 배경으로 한다"
+                    ],
+                    "evidence_ids": [
+                      "description:0",
+                      "description_ko:0"
+                    ],
+                    "reason": "게임 설명에서 유럽을 배경으로 한다는 명시적인 언급이 없다."
+                  },
+                  "model_status": "met"
+                },
+                {
+                  "index": 1,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "evidence": [],
+                  "explanation": "조건 전체의 근거 부족: 게임은 택시 운전 시뮬레이터로 설명되며, 트럭 운전에 대한 언급이 없다.",
+                  "audit": {
+                    "index": 1,
+                    "verdict": "insufficient",
+                    "missing": [
+                      "트럭을 운전한다"
+                    ],
+                    "evidence_ids": [
+                      "description:1",
+                      "description_ko:1"
+                    ],
+                    "reason": "게임은 택시 운전 시뮬레이터로 설명되며, 트럭 운전에 대한 언급이 없다."
+                  },
+                  "model_status": "met"
+                },
+                {
+                  "index": 2,
+                  "status": "met",
+                  "evidence_ids": [
+                    "description:2",
+                    "description_ko:2"
+                  ],
+                  "evidence": [
+                    {
+                      "id": "description:2",
+                      "field": "description",
+                      "quote": "The goal of the game is to deliver passengers to their destinations, performing numerous tricks."
+                    },
+                    {
+                      "id": "description_ko:2",
+                      "field": "description_ko",
+                      "quote": "게임의 목표는 수많은 트릭을 수행하여 승객을 목적지까지 운송하는 것입니다."
+                    }
+                  ],
+                  "explanation": "게임의 목표가 승객을 목적지까지 운송하는 것으로, 이는 화물을 배달하는 활동과 유사하다.",
+                  "audit": {
+                    "index": 2,
+                    "verdict": "supported",
+                    "missing": [],
+                    "evidence_ids": [
+                      "description:2",
+                      "description_ko:2"
+                    ],
+                    "reason": "게임의 목표가 승객을 목적지까지 운송하는 것으로, 이는 화물을 배달하는 활동과 유사하다."
+                  }
+                }
+              ],
+              "title_support": [],
+              "features": [
+                {
+                  "kind": "mechanic",
+                  "label": "택시 운전",
+                  "role": "core",
+                  "aliases": [
+                    "taxi driving simulator",
+                    "택시 운전 시뮬레이터"
+                  ],
+                  "evidence": [
+                    {
+                      "id": "description:1",
+                      "field": "description",
+                      "quote": "It’s a taxi driver simulator."
+                    },
+                    {
+                      "id": "description_ko:1",
+                      "field": "description_ko",
+                      "quote": "택시운전 시뮬레이터입니다."
+                    }
+                  ]
+                },
+                {
+                  "kind": "mechanic",
+                  "label": "승객 운송",
+                  "role": "core",
+                  "aliases": [
+                    "delivering passengers",
+                    "승객을 목적지까지 운송"
+                  ],
+                  "evidence": [
+                    {
+                      "id": "description:2",
+                      "field": "description",
+                      "quote": "The goal of the game is to deliver passengers to their destinations, performing numerous tricks."
+                    },
+                    {
+                      "id": "description_ko:2",
+                      "field": "description_ko",
+                      "quote": "게임의 목표는 수많은 트릭을 수행하여 승객을 목적지까지 운송하는 것입니다."
+                    }
+                  ]
+                },
+                {
+                  "kind": "theme",
+                  "label": "도시 배경",
+                  "role": "incidental",
+                  "aliases": [
+                    "driving through the city",
+                    "도시를 운전"
+                  ],
+                  "evidence": [
+                    {
+                      "id": "description:8",
+                      "field": "description",
+                      "quote": "Driving through the city isn’t that easy as it seems to be."
+                    },
+                    {
+                      "id": "description_ko:10",
+                      "field": "description_ko",
+                      "quote": "도시를 운전하는 것은 생각만큼 쉽지 않습니다."
+                    }
+                  ]
+                },
+                {
+                  "kind": "quality",
+                  "label": "음악이 좋은",
+                  "role": "evaluation",
+                  "aliases": [
+                    "good music",
+                    "음악이 좋은"
+                  ],
+                  "evidence": [
+                    {
+                      "id": "source_tag:3",
+                      "field": "source_tag",
+                      "quote": "음악이 좋은"
+                    },
+                    {
+                      "id": "mood:0",
+                      "field": "mood",
+                      "quote": "음악이 좋은"
+                    }
+                  ]
+                }
+              ],
+              "verification_error": null,
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 879,
+            "title": "DiRT 5",
+            "lexical_coverage": [
+              {
+                "index": 1,
+                "terms": [
+                  "drive",
+                  "truck",
+                  "운전",
+                  "트럭"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "evidence": [],
+                  "explanation": "조건 전체의 근거 부족: 게임이 세계의 상징적인 경로를 포함한다고 언급되지만, 유럽을 특정하지 않음.",
+                  "audit": {
+                    "index": 0,
+                    "verdict": "insufficient",
+                    "missing": [
+                      "유럽을 배경으로 한다"
+                    ],
+                    "evidence_ids": [
+                      "description:1"
+                    ],
+                    "reason": "게임이 세계의 상징적인 경로를 포함한다고 언급되지만, 유럽을 특정하지 않음."
+                  },
+                  "model_status": "met"
+                },
+                {
+                  "index": 1,
+                  "status": "met",
+                  "evidence_ids": [
+                    "description:2"
+                  ],
+                  "evidence": [
+                    {
+                      "id": "description:2",
+                      "field": "description",
+                      "quote": "Drive the widest roster of cars from rally icons, to trucks, to GT heroes and lots more."
+                    }
+                  ],
+                  "explanation": "트럭을 운전할 수 있다는 명시적 언급이 있음.",
+                  "audit": {
+                    "index": 1,
+                    "verdict": "supported",
+                    "missing": [],
+                    "evidence_ids": [
+                      "description:2"
+                    ],
+                    "reason": "트럭을 운전할 수 있다는 명시적 언급이 있음."
+                  }
+                },
+                {
+                  "index": 2,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "evidence": [],
+                  "explanation": "조건 전체의 근거 부족: 트럭 운전은 언급되지만, 화물 배달에 대한 언급은 없음.",
+                  "audit": {
+                    "index": 2,
+                    "verdict": "insufficient",
+                    "missing": [
+                      "화물을 배달한다"
+                    ],
+                    "evidence_ids": [],
+                    "reason": "트럭 운전은 언급되지만, 화물 배달에 대한 언급은 없음."
+                  },
+                  "model_status": "met"
+                }
+              ],
+              "title_support": [],
+              "features": [],
+              "verification_error": null,
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 312,
+            "title": "The Long Dark",
+            "lexical_coverage": [
+              {
+                "index": 2,
+                "terms": [
+                  "cargo",
+                  "배달",
+                  "화물"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "evidence": [],
+                  "explanation": "검증 응답 형식 오류로 보류했습니다."
+                },
+                {
+                  "index": 1,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "evidence": [],
+                  "explanation": "검증 응답 형식 오류로 보류했습니다."
+                },
+                {
+                  "index": 2,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "evidence": [],
+                  "explanation": "검증 응답 형식 오류로 보류했습니다."
+                }
+              ],
+              "title_support": [],
+              "features": null,
+              "verification_error": "의미 검증 조건 누락: 1",
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 612,
+            "title": "SpaceChem",
+            "lexical_coverage": [
+              {
+                "index": 2,
+                "terms": [
+                  "cargo",
+                  "화물"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "evidence": [],
+                  "explanation": "조건 전체의 근거 부족: 제공된 설명에는 유럽을 배경으로 한다는 정보가 없다.",
+                  "audit": {
+                    "index": 0,
+                    "verdict": "insufficient",
+                    "missing": [
+                      "유럽을 배경으로 한다"
+                    ],
+                    "evidence_ids": [],
+                    "reason": "제공된 설명에는 유럽을 배경으로 한다는 정보가 없다."
+                  },
+                  "model_status": "met"
+                },
+                {
+                  "index": 1,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "evidence": [],
+                  "explanation": "조건 전체의 근거 부족: 제공된 설명에는 트럭을 운전한다는 정보가 없다.",
+                  "audit": {
+                    "index": 1,
+                    "verdict": "insufficient",
+                    "missing": [
+                      "트럭을 운전한다"
+                    ],
+                    "evidence_ids": [],
+                    "reason": "제공된 설명에는 트럭을 운전한다는 정보가 없다."
+                  },
+                  "model_status": "met"
+                },
+                {
+                  "index": 2,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "evidence": [],
+                  "explanation": "조건 전체의 근거 부족: 제공된 설명에는 화물을 배달한다는 정보가 없다.",
+                  "audit": {
+                    "index": 2,
+                    "verdict": "insufficient",
+                    "missing": [
+                      "화물을 배달한다"
+                    ],
+                    "evidence_ids": [],
+                    "reason": "제공된 설명에는 화물을 배달한다는 정보가 없다."
+                  },
+                  "model_status": "met"
+                }
+              ],
+              "title_support": [],
+              "features": [
+                {
+                  "kind": "mechanic",
+                  "label": "퍼즐",
+                  "role": "core",
+                  "aliases": [
+                    "puzzle"
+                  ],
+                  "evidence": [
+                    {
+                      "id": "description:0",
+                      "field": "description",
+                      "quote": "SpaceChem - a new puzzle with a unique design."
+                    }
+                  ]
+                },
+                {
+                  "kind": "theme",
+                  "label": "화학",
+                  "role": "core",
+                  "aliases": [
+                    "chemical",
+                    "chemistry"
+                  ],
+                  "evidence": [
+                    {
+                      "id": "description:1",
+                      "field": "description",
+                      "quote": "You play as a SpaceChem Reactor Engineer, which, using the available source chemical elements, using chemical reactions, nuclear fission or synthesis to create new ones."
+                    }
+                  ]
+                },
+                {
+                  "kind": "mechanic",
+                  "label": "생산 관리",
+                  "role": "core",
+                  "aliases": [
+                    "production management"
+                  ],
+                  "evidence": [
+                    {
+                      "id": "description:5",
+                      "field": "description",
+                      "quote": "In the production stages, the player opens several reactors, and he, combining them with pipes, must provide cargo ships with the necessary chemical elements."
+                    }
+                  ]
+                },
+                {
+                  "kind": "mechanic",
+                  "label": "방어",
+                  "role": "core",
+                  "aliases": [
+                    "defense"
+                  ],
+                  "evidence": [
+                    {
+                      "id": "description:6",
+                      "field": "description",
+                      "quote": "In the defensive stages (usually the final tasks of each episode), the player must be using the available means, stop any monster trying to destroy the production station SpaceChem."
+                    }
+                  ]
+                }
+              ],
+              "verification_error": null,
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 1165,
+            "title": "Space Station Designer",
+            "lexical_coverage": [
+              {
+                "index": 2,
+                "terms": [
+                  "cargo",
+                  "화물"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "evidence": [],
+                  "explanation": "조건 전체의 근거 부족: The provided sources describe a game focused on space station construction and management, with no mention of a European setting.",
+                  "audit": {
+                    "index": 0,
+                    "verdict": "insufficient",
+                    "missing": [
+                      "유럽을 배경으로 한다"
+                    ],
+                    "evidence_ids": [],
+                    "reason": "The provided sources describe a game focused on space station construction and management, with no mention of a European setting."
+                  },
+                  "model_status": "met"
+                },
+                {
+                  "index": 1,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "evidence": [],
+                  "explanation": "조건 전체의 근거 부족: The game involves managing space stations and logistics, but there is no evidence of driving trucks.",
+                  "audit": {
+                    "index": 1,
+                    "verdict": "insufficient",
+                    "missing": [
+                      "트럭을 운전한다"
+                    ],
+                    "evidence_ids": [],
+                    "reason": "The game involves managing space stations and logistics, but there is no evidence of driving trucks."
+                  },
+                  "model_status": "met"
+                },
+                {
+                  "index": 2,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "evidence": [],
+                  "explanation": "조건 전체의 근거 부족: While logistics are managed in the game, there is no specific evidence of delivering cargo in the manner described, such as driving trucks.",
+                  "audit": {
+                    "index": 2,
+                    "verdict": "insufficient",
+                    "missing": [
+                      "화물을 배달한다"
+                    ],
+                    "evidence_ids": [],
+                    "reason": "While logistics are managed in the game, there is no specific evidence of delivering cargo in the manner described, such as driving trucks."
+                  },
+                  "model_status": "met"
+                }
+              ],
+              "title_support": [],
+              "features": [],
+              "verification_error": null,
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 602,
+            "title": "X-COM: UFO Defense",
+            "lexical_coverage": [
+              {
+                "index": 2,
+                "terms": [
+                  "delivery",
+                  "배달"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "evidence": [],
+                  "explanation": "조건 전체의 근거 부족: 제공된 설명에는 유럽을 배경으로 한다는 정보가 없다.",
+                  "audit": {
+                    "index": 0,
+                    "verdict": "insufficient",
+                    "missing": [
+                      "유럽을 배경으로 한다"
+                    ],
+                    "evidence_ids": [],
+                    "reason": "제공된 설명에는 유럽을 배경으로 한다는 정보가 없다."
+                  },
+                  "model_status": "met"
+                },
+                {
+                  "index": 1,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "evidence": [],
+                  "explanation": "조건 전체의 근거 부족: 트럭을 운전하는 활동에 대한 정보가 없다.",
+                  "audit": {
+                    "index": 1,
+                    "verdict": "insufficient",
+                    "missing": [
+                      "트럭을 운전한다"
+                    ],
+                    "evidence_ids": [],
+                    "reason": "트럭을 운전하는 활동에 대한 정보가 없다."
+                  },
+                  "model_status": "met"
+                },
+                {
+                  "index": 2,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "evidence": [],
+                  "explanation": "조건 전체의 근거 부족: 화물을 배달하는 활동에 대한 정보가 없다.",
+                  "audit": {
+                    "index": 2,
+                    "verdict": "insufficient",
+                    "missing": [
+                      "화물을 배달한다"
+                    ],
+                    "evidence_ids": [],
+                    "reason": "화물을 배달하는 활동에 대한 정보가 없다."
+                  },
+                  "model_status": "met"
+                }
+              ],
+              "title_support": [],
+              "features": [
+                {
+                  "kind": "theme",
+                  "label": "외계인과의 전투",
+                  "role": "core",
+                  "aliases": [
+                    "alien combat"
+                  ],
+                  "evidence": [
+                    {
+                      "id": "description:2",
+                      "field": "description",
+                      "quote": "To combat this scourge, they decide to create a service X-COM (Extraterrestrial Combat Unit ), which is designed to protect humanity from aliens."
+                    }
+                  ]
+                },
+                {
+                  "kind": "mechanic",
+                  "label": "전략 관리",
+                  "role": "core",
+                  "aliases": [
+                    "strategic management"
+                  ],
+                  "evidence": [
+                    {
+                      "id": "description:5",
+                      "field": "description",
+                      "quote": "Strategic (Geoscape): The player can manage X-COM bases and change their structure, equip planes, manage research goals: order the delivery of supplies, recruit new staff members, order the production of advanced equipment and sell alien artefacts on the black market for money."
+                    }
+                  ]
+                },
+                {
+                  "kind": "mechanic",
+                  "label": "전술 전투",
+                  "role": "core",
+                  "aliases": [
+                    "tactical combat"
+                  ],
+                  "evidence": [
+                    {
+                      "id": "description:6",
+                      "field": "description",
+                      "quote": "Tactical (Battlescape): Here the game goes into the phase of tactical combat."
+                    }
+                  ]
+                }
+              ],
+              "verification_error": null,
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 1183,
+            "title": "Rude Supermarket Simulator",
+            "lexical_coverage": [
+              {
+                "index": 2,
+                "terms": [
+                  "delivery",
+                  "배달"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "evidence": [],
+                  "explanation": "조건 전체의 근거 부족: The provided descriptions focus on supermarket management and do not mention Europe as a setting, truck driving, or cargo delivery.",
+                  "audit": {
+                    "index": 0,
+                    "verdict": "insufficient",
+                    "missing": [
+                      "유럽을 배경으로 한다",
+                      "트럭을 운전한다",
+                      "화물을 배달한다"
+                    ],
+                    "evidence_ids": [
+                      "description:0",
+                      "description:1",
+                      "description:2",
+                      "description:3",
+                      "description:4",
+                      "description:5",
+                      "description:6",
+                      "description:7",
+                      "description:8",
+                      "description:9",
+                      "description:10",
+                      "description:11",
+                      "description:12",
+                      "description:13",
+                      "description:14",
+                      "description:15",
+                      "description:16",
+                      "description:17",
+                      "description:18",
+                      "description:19",
+                      "description:20",
+                      "description:21",
+                      "description:22",
+                      "description:23",
+                      "description:24",
+                      "description:25",
+                      "description:26",
+                      "description:27",
+                      "description:28",
+                      "description:29",
+                      "description:30",
+                      "description:31",
+                      "description:32",
+                      "description:33"
+                    ],
+                    "reason": "The provided descriptions focus on supermarket management and do not mention Europe as a setting, truck driving, or cargo delivery."
+                  },
+                  "model_status": "met"
+                },
+                {
+                  "index": 1,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "evidence": [],
+                  "explanation": "조건 전체의 근거 부족: The provided descriptions focus on supermarket management and do not mention Europe as a setting, truck driving, or cargo delivery.",
+                  "audit": {
+                    "index": 1,
+                    "verdict": "insufficient",
+                    "missing": [
+                      "유럽을 배경으로 한다",
+                      "트럭을 운전한다",
+                      "화물을 배달한다"
+                    ],
+                    "evidence_ids": [
+                      "description:0",
+                      "description:1",
+                      "description:2",
+                      "description:3",
+                      "description:4",
+                      "description:5",
+                      "description:6",
+                      "description:7",
+                      "description:8",
+                      "description:9",
+                      "description:10",
+                      "description:11",
+                      "description:12",
+                      "description:13",
+                      "description:14",
+                      "description:15",
+                      "description:16",
+                      "description:17",
+                      "description:18",
+                      "description:19",
+                      "description:20",
+                      "description:21",
+                      "description:22",
+                      "description:23",
+                      "description:24",
+                      "description:25",
+                      "description:26",
+                      "description:27",
+                      "description:28",
+                      "description:29",
+                      "description:30",
+                      "description:31",
+                      "description:32",
+                      "description:33"
+                    ],
+                    "reason": "The provided descriptions focus on supermarket management and do not mention Europe as a setting, truck driving, or cargo delivery."
+                  },
+                  "model_status": "met"
+                },
+                {
+                  "index": 2,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "evidence": [],
+                  "explanation": "조건 전체의 근거 부족: The provided descriptions focus on supermarket management and do not mention Europe as a setting, truck driving, or cargo delivery.",
+                  "audit": {
+                    "index": 2,
+                    "verdict": "insufficient",
+                    "missing": [
+                      "유럽을 배경으로 한다",
+                      "트럭을 운전한다",
+                      "화물을 배달한다"
+                    ],
+                    "evidence_ids": [
+                      "description:0",
+                      "description:1",
+                      "description:2",
+                      "description:3",
+                      "description:4",
+                      "description:5",
+                      "description:6",
+                      "description:7",
+                      "description:8",
+                      "description:9",
+                      "description:10",
+                      "description:11",
+                      "description:12",
+                      "description:13",
+                      "description:14",
+                      "description:15",
+                      "description:16",
+                      "description:17",
+                      "description:18",
+                      "description:19",
+                      "description:20",
+                      "description:21",
+                      "description:22",
+                      "description:23",
+                      "description:24",
+                      "description:25",
+                      "description:26",
+                      "description:27",
+                      "description:28",
+                      "description:29",
+                      "description:30",
+                      "description:31",
+                      "description:32",
+                      "description:33"
+                    ],
+                    "reason": "The provided descriptions focus on supermarket management and do not mention Europe as a setting, truck driving, or cargo delivery."
+                  },
+                  "model_status": "met"
+                }
+              ],
+              "title_support": [],
+              "features": [],
+              "verification_error": null,
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 252,
+            "title": "Days Gone",
+            "lexical_coverage": [
+              {
+                "index": 1,
+                "terms": [
+                  "truck",
+                  "트럭"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "evidence": [],
+                  "explanation": "조건 전체의 근거 부족: 게임의 배경이 '혹독한 황야'로 설명되어 있지만, 유럽이라는 특정 지역에 대한 언급은 없다.",
+                  "audit": {
+                    "index": 0,
+                    "verdict": "insufficient",
+                    "missing": [
+                      "유럽을 배경으로 한다"
+                    ],
+                    "evidence_ids": [
+                      "description:0",
+                      "description_ko:0"
+                    ],
+                    "reason": "게임의 배경이 '혹독한 황야'로 설명되어 있지만, 유럽이라는 특정 지역에 대한 언급은 없다."
+                  },
+                  "model_status": "met"
+                },
+                {
+                  "index": 1,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "evidence": [],
+                  "explanation": "조건 전체의 근거 부족: 트럭 정류장을 검색하는 활동은 있지만, 트럭을 직접 운전한다는 근거는 없다.",
+                  "audit": {
+                    "index": 1,
+                    "verdict": "insufficient",
+                    "missing": [
+                      "트럭을 운전한다"
+                    ],
+                    "evidence_ids": [
+                      "description:5",
+                      "description_ko:5"
+                    ],
+                    "reason": "트럭 정류장을 검색하는 활동은 있지만, 트럭을 직접 운전한다는 근거는 없다."
+                  },
+                  "model_status": "met"
+                },
+                {
+                  "index": 2,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "evidence": [],
+                  "explanation": "조건 전체의 근거 부족: 자원을 수집하는 활동은 있지만, 화물을 배달하는 활동에 대한 명시적인 언급은 없다.",
+                  "audit": {
+                    "index": 2,
+                    "verdict": "insufficient",
+                    "missing": [
+                      "화물을 배달한다"
+                    ],
+                    "evidence_ids": [
+                      "description:5",
+                      "description_ko:5"
+                    ],
+                    "reason": "자원을 수집하는 활동은 있지만, 화물을 배달하는 활동에 대한 명시적인 언급은 없다."
+                  },
+                  "model_status": "met"
+                }
+              ],
+              "title_support": [],
+              "features": [],
+              "verification_error": null,
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 304,
+            "title": "Overcooked",
+            "lexical_coverage": [
+              {
+                "index": 1,
+                "terms": [
+                  "truck",
+                  "트럭"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "evidence": [],
+                  "explanation": "조건 전체의 근거 부족: 게임은 양파 왕국을 배경으로 하며, 주방이 과속 트럭에 설치될 수 있지만, 유럽 배경이나 트럭 운전, 화물 배달에 대한 직접적인 언급은 없다.",
+                  "audit": {
+                    "index": 0,
+                    "verdict": "insufficient",
+                    "missing": [
+                      "유럽을 배경으로 한다",
+                      "트럭을 운전한다",
+                      "화물을 배달한다"
+                    ],
+                    "evidence_ids": [
+                      "description:0",
+                      "description:4",
+                      "description:8"
+                    ],
+                    "reason": "게임은 양파 왕국을 배경으로 하며, 주방이 과속 트럭에 설치될 수 있지만, 유럽 배경이나 트럭 운전, 화물 배달에 대한 직접적인 언급은 없다."
+                  },
+                  "model_status": "met"
+                },
+                {
+                  "index": 1,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "evidence": [],
+                  "explanation": "조건 전체의 근거 부족: 게임은 양파 왕국을 배경으로 하며, 주방이 과속 트럭에 설치될 수 있지만, 유럽 배경이나 트럭 운전, 화물 배달에 대한 직접적인 언급은 없다.",
+                  "audit": {
+                    "index": 1,
+                    "verdict": "insufficient",
+                    "missing": [
+                      "유럽을 배경으로 한다",
+                      "트럭을 운전한다",
+                      "화물을 배달한다"
+                    ],
+                    "evidence_ids": [
+                      "description:0",
+                      "description:4",
+                      "description:8"
+                    ],
+                    "reason": "게임은 양파 왕국을 배경으로 하며, 주방이 과속 트럭에 설치될 수 있지만, 유럽 배경이나 트럭 운전, 화물 배달에 대한 직접적인 언급은 없다."
+                  },
+                  "model_status": "met"
+                },
+                {
+                  "index": 2,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "evidence": [],
+                  "explanation": "조건 전체의 근거 부족: 게임은 양파 왕국을 배경으로 하며, 주방이 과속 트럭에 설치될 수 있지만, 유럽 배경이나 트럭 운전, 화물 배달에 대한 직접적인 언급은 없다.",
+                  "audit": {
+                    "index": 2,
+                    "verdict": "insufficient",
+                    "missing": [
+                      "유럽을 배경으로 한다",
+                      "트럭을 운전한다",
+                      "화물을 배달한다"
+                    ],
+                    "evidence_ids": [
+                      "description:0",
+                      "description:4",
+                      "description:8"
+                    ],
+                    "reason": "게임은 양파 왕국을 배경으로 하며, 주방이 과속 트럭에 설치될 수 있지만, 유럽 배경이나 트럭 운전, 화물 배달에 대한 직접적인 언급은 없다."
+                  },
+                  "model_status": "met"
+                }
+              ],
+              "title_support": [],
+              "features": [
+                {
+                  "kind": "theme",
+                  "label": "양파 왕국 배경",
+                  "role": "incidental",
+                  "aliases": [
+                    "onion kingdom setting"
+                  ],
+                  "evidence": [
+                    {
+                      "id": "description:8",
+                      "field": "description",
+                      "quote": "The game is set in the Onion Kingdom that was attacked by an insatiable spaghetti monster."
+                    }
+                  ]
+                },
+                {
+                  "kind": "mechanic",
+                  "label": "요리",
+                  "role": "core",
+                  "aliases": [
+                    "cooking"
+                  ],
+                  "evidence": [
+                    {
+                      "id": "description:1",
+                      "field": "description",
+                      "quote": "Each level is a kitchen, and your goal is to cook a list of meals following the onscreen recipes."
+                    }
+                  ]
+                },
+                {
+                  "kind": "mechanic",
+                  "label": "캐릭터 전환",
+                  "role": "core",
+                  "aliases": [
+                    "character switching"
+                  ],
+                  "evidence": [
+                    {
+                      "id": "description:3",
+                      "field": "description",
+                      "quote": "The player controls two characters that can be switched at any time or ordered to do a list of actions."
+                    }
+                  ]
+                },
+                {
+                  "kind": "mood",
+                  "label": "유쾌한",
+                  "role": "incidental",
+                  "aliases": [
+                    "humorous"
+                  ],
+                  "evidence": [
+                    {
+                      "id": "mood:1",
+                      "field": "mood",
+                      "quote": "유쾌한"
+                    }
+                  ]
+                }
+              ],
+              "verification_error": null,
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 611,
+            "title": "Phasmophobia",
+            "lexical_coverage": [
+              {
+                "index": 1,
+                "terms": [
+                  "truck",
+                  "트럭"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "evidence": [],
+                  "explanation": "조건 전체의 근거 부족: 제공된 설명에는 유럽을 배경으로 한다는 정보가 없다.",
+                  "audit": {
+                    "index": 0,
+                    "verdict": "insufficient",
+                    "missing": [
+                      "유럽을 배경으로 한다"
+                    ],
+                    "evidence_ids": [],
+                    "reason": "제공된 설명에는 유럽을 배경으로 한다는 정보가 없다."
+                  },
+                  "model_status": "met"
+                },
+                {
+                  "index": 1,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "evidence": [],
+                  "explanation": "조건 전체의 근거 부족: 설명에는 트럭을 운전하는 활동이 언급되지 않았다.",
+                  "audit": {
+                    "index": 1,
+                    "verdict": "insufficient",
+                    "missing": [
+                      "트럭을 운전한다"
+                    ],
+                    "evidence_ids": [],
+                    "reason": "설명에는 트럭을 운전하는 활동이 언급되지 않았다."
+                  },
+                  "model_status": "met"
+                },
+                {
+                  "index": 2,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "evidence": [],
+                  "explanation": "조건 전체의 근거 부족: 설명에는 화물을 배달하는 활동이 언급되지 않았다.",
+                  "audit": {
+                    "index": 2,
+                    "verdict": "insufficient",
+                    "missing": [
+                      "화물을 배달한다"
+                    ],
+                    "evidence_ids": [],
+                    "reason": "설명에는 화물을 배달하는 활동이 언급되지 않았다."
+                  },
+                  "model_status": "met"
+                }
+              ],
+              "title_support": [],
+              "features": [
+                {
+                  "kind": "mechanic",
+                  "label": "유령 사냥",
+                  "role": "core",
+                  "aliases": [
+                    "ghost hunting"
+                  ],
+                  "evidence": [
+                    {
+                      "id": "description:0",
+                      "field": "description",
+                      "quote": "Phasmophobia is a 4 player online co-op psychological horror where you and your team members of paranormal investigators will enter haunted locations filled with paranormal activity and gather as much evidence of the paranormal as you can."
+                    },
+                    {
+                      "id": "description:1",
+                      "field": "description",
+                      "quote": "You will use your ghost hunting equipment to search for and record evidence of whatever ghost is haunting the location to sell onto a ghost removal team."
+                    }
+                  ]
+                },
+                {
+                  "kind": "theme",
+                  "label": "초자연",
+                  "role": "core",
+                  "aliases": [
+                    "paranormal"
+                  ],
+                  "evidence": [
+                    {
+                      "id": "description:0",
+                      "field": "description",
+                      "quote": "Phasmophobia is a 4 player online co-op psychological horror where you and your team members of paranormal investigators will enter haunted locations filled with paranormal activity and gather as much evidence of the paranormal as you can."
+                    },
+                    {
+                      "id": "description:1",
+                      "field": "description",
+                      "quote": "You will use your ghost hunting equipment to search for and record evidence of whatever ghost is haunting the location to sell onto a ghost removal team."
+                    }
+                  ]
+                },
+                {
+                  "kind": "mood",
+                  "label": "공포",
+                  "role": "core",
+                  "aliases": [
+                    "horror"
+                  ],
+                  "evidence": [
+                    {
+                      "id": "description:0",
+                      "field": "description",
+                      "quote": "Phasmophobia is a 4 player online co-op psychological horror where you and your team members of paranormal investigators will enter haunted locations filled with paranormal activity and gather as much evidence of the paranormal as you can."
+                    }
+                  ]
+                },
+                {
+                  "kind": "mechanic",
+                  "label": "협동 멀티플레이어",
+                  "role": "core",
+                  "aliases": [
+                    "co-op multiplayer"
+                  ],
+                  "evidence": [
+                    {
+                      "id": "description:0",
+                      "field": "description",
+                      "quote": "Phasmophobia is a 4 player online co-op psychological horror where you and your team members of paranormal investigators will enter haunted locations filled with paranormal activity and gather as much evidence of the paranormal as you can."
+                    },
+                    {
+                      "id": "description:5",
+                      "field": "description",
+                      "quote": "Co-op multiplayer: Play alongside your friends with up to 4 players in this co-op horror where teamwork is key to your success."
+                    }
+                  ]
+                }
+              ],
+              "verification_error": null,
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 676,
+            "title": "Gears of War",
+            "lexical_coverage": [
+              {
+                "index": 1,
+                "terms": [
+                  "truck",
+                  "트럭"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "evidence": [],
+                  "explanation": "조건 전체의 근거 부족: The game is set on the exoplanet Sera, not in Europe.",
+                  "audit": {
+                    "index": 0,
+                    "verdict": "insufficient",
+                    "missing": [
+                      "유럽을 배경으로 한다"
+                    ],
+                    "evidence_ids": [
+                      "description:4",
+                      "description_ko:5"
+                    ],
+                    "reason": "The game is set on the exoplanet Sera, not in Europe."
+                  },
+                  "model_status": "met"
+                },
+                {
+                  "index": 1,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "evidence": [],
+                  "explanation": "조건 전체의 근거 부족: The mention of 'truck-sized monsters' does not imply driving trucks.",
+                  "audit": {
+                    "index": 1,
+                    "verdict": "insufficient",
+                    "missing": [
+                      "트럭을 운전한다"
+                    ],
+                    "evidence_ids": [
+                      "description:6",
+                      "description_ko:7"
+                    ],
+                    "reason": "The mention of 'truck-sized monsters' does not imply driving trucks."
+                  },
+                  "model_status": "met"
+                },
+                {
+                  "index": 2,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "evidence": [],
+                  "explanation": "조건 전체의 근거 부족: There is no evidence of delivering cargo in the game.",
+                  "audit": {
+                    "index": 2,
+                    "verdict": "insufficient",
+                    "missing": [
+                      "화물을 배달한다"
+                    ],
+                    "evidence_ids": [],
+                    "reason": "There is no evidence of delivering cargo in the game."
+                  },
+                  "model_status": "met"
+                }
+              ],
+              "title_support": [],
+              "features": [],
+              "verification_error": null,
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 792,
+            "title": "Satisfactory",
+            "lexical_coverage": [
+              {
+                "index": 1,
+                "terms": [
+                  "truck",
+                  "트럭"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "evidence": [],
+                  "explanation": "조건 전체의 근거 부족: 제공된 설명에서는 게임의 배경이 유럽이라는 언급이 없으며, 외계 행성을 배경으로 한다고 명시되어 있다.",
+                  "audit": {
+                    "index": 0,
+                    "verdict": "insufficient",
+                    "missing": [
+                      "유럽을 배경으로 한다"
+                    ],
+                    "evidence_ids": [],
+                    "reason": "제공된 설명에서는 게임의 배경이 유럽이라는 언급이 없으며, 외계 행성을 배경으로 한다고 명시되어 있다."
+                  },
+                  "model_status": "met"
+                },
+                {
+                  "index": 1,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "evidence": [],
+                  "explanation": "조건 전체의 근거 부족: 설명에서는 자율 주행 트럭이 언급되지만, 플레이어가 직접 트럭을 운전한다는 근거는 없다.",
+                  "audit": {
+                    "index": 1,
+                    "verdict": "insufficient",
+                    "missing": [
+                      "트럭을 운전한다"
+                    ],
+                    "evidence_ids": [
+                      "description:25",
+                      "description_ko:28"
+                    ],
+                    "reason": "설명에서는 자율 주행 트럭이 언급되지만, 플레이어가 직접 트럭을 운전한다는 근거는 없다."
+                  },
+                  "model_status": "met"
+                },
+                {
+                  "index": 2,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "evidence": [],
+                  "explanation": "조건 전체의 근거 부족: 화물 배달에 대한 직접적인 언급이나 근거가 제공된 설명에 없다.",
+                  "audit": {
+                    "index": 2,
+                    "verdict": "insufficient",
+                    "missing": [
+                      "화물을 배달한다"
+                    ],
+                    "evidence_ids": [],
+                    "reason": "화물 배달에 대한 직접적인 언급이나 근거가 제공된 설명에 없다."
+                  },
+                  "model_status": "met"
+                }
+              ],
+              "title_support": [],
+              "features": [
+                {
+                  "kind": "mechanic",
+                  "label": "자동화 시스템",
+                  "role": "incidental",
+                  "aliases": [
+                    "automation system"
+                  ],
+                  "evidence": [
+                    {
+                      "id": "description:25",
+                      "field": "description",
+                      "quote": "To make your life easier, we’ve developed self-driving trucks and trains so you can set up your very own transport system between any point in your area!"
+                    },
+                    {
+                      "id": "description_ko:28",
+                      "field": "description_ko",
+                      "quote": "귀하의 삶을 더 쉽게 만들기 위해 우리는 자율 주행 트럭과 기차를 개발했습니다."
+                    }
+                  ]
+                },
+                {
+                  "kind": "theme",
+                  "label": "외계 행성 탐험",
+                  "role": "core",
+                  "aliases": [
+                    "alien planet exploration"
+                  ],
+                  "evidence": [
+                    {
+                      "id": "description:2",
+                      "field": "description",
+                      "quote": "As part of our brand-new Save The Day program, you’ll be sent to one of many alien planets in an effort to contribute to Project Assembly, a project I am legally bound to not tell you anything about for fear of our lives."
+                    },
+                    {
+                      "id": "description_ko:2",
+                      "field": "description_ko",
+                      "quote": "우리의 새로운 Save The Day 프로그램의 일환으로, 여러분은 Project Assembly에 기여하기 위한 노력의 일환으로 많은 외계 행성 중 하나로 보내질 것입니다."
+                    }
+                  ]
+                }
+              ],
+              "verification_error": null,
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 817,
+            "title": "Gang Beasts",
+            "lexical_coverage": [
+              {
+                "index": 1,
+                "terms": [
+                  "truck",
+                  "트럭"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "evidence": [],
+                  "explanation": "조건 전체의 근거 부족: 제공된 설명에는 유럽을 배경으로 한다는 명시적인 언급이 없다.",
+                  "audit": {
+                    "index": 0,
+                    "verdict": "insufficient",
+                    "missing": [
+                      "유럽을 배경으로 한다"
+                    ],
+                    "evidence_ids": [],
+                    "reason": "제공된 설명에는 유럽을 배경으로 한다는 명시적인 언급이 없다."
+                  },
+                  "model_status": "met"
+                },
+                {
+                  "index": 1,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "evidence": [],
+                  "explanation": "조건 전체의 근거 부족: 설명에서 트럭이 등장하지만, 플레이어가 트럭을 직접 운전한다는 근거는 없다.",
+                  "audit": {
+                    "index": 1,
+                    "verdict": "insufficient",
+                    "missing": [
+                      "트럭을 운전한다"
+                    ],
+                    "evidence_ids": [],
+                    "reason": "설명에서 트럭이 등장하지만, 플레이어가 트럭을 직접 운전한다는 근거는 없다."
+                  },
+                  "model_status": "met"
+                },
+                {
+                  "index": 2,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "evidence": [],
+                  "explanation": "조건 전체의 근거 부족: 화물을 배달하는 활동에 대한 언급이 없다.",
+                  "audit": {
+                    "index": 2,
+                    "verdict": "insufficient",
+                    "missing": [
+                      "화물을 배달한다"
+                    ],
+                    "evidence_ids": [],
+                    "reason": "화물을 배달하는 활동에 대한 언급이 없다."
+                  },
+                  "model_status": "met"
+                }
+              ],
+              "title_support": [],
+              "features": [
+                {
+                  "kind": "mechanic",
+                  "label": "멀티플레이어 파티 게임",
+                  "role": "core",
+                  "aliases": [
+                    "multiplayer party game"
+                  ],
+                  "evidence": [
+                    {
+                      "id": "description:0",
+                      "field": "description",
+                      "quote": "Gang Beasts is a silly multiplayer party game with surly gelatinous characters, brutal mêlée fight sequences, and absurdly hazardous environments."
+                    }
+                  ]
+                },
+                {
+                  "kind": "mechanic",
+                  "label": "격투",
+                  "role": "core",
+                  "aliases": [
+                    "melee fight"
+                  ],
+                  "evidence": [
+                    {
+                      "id": "description:0",
+                      "field": "description",
+                      "quote": "Gang Beasts is a silly multiplayer party game with surly gelatinous characters, brutal mêlée fight sequences, and absurdly hazardous environments."
+                    }
+                  ]
+                },
+                {
+                  "kind": "theme",
+                  "label": "위험한 환경",
+                  "role": "incidental",
+                  "aliases": [
+                    "hazardous environments"
+                  ],
+                  "evidence": [
+                    {
+                      "id": "description:0",
+                      "field": "description",
+                      "quote": "Gang Beasts is a silly multiplayer party game with surly gelatinous characters, brutal mêlée fight sequences, and absurdly hazardous environments."
+                    }
+                  ]
+                },
+                {
+                  "kind": "mood",
+                  "label": "유쾌한",
+                  "role": "incidental",
+                  "aliases": [
+                    "amusing",
+                    "유쾌한"
+                  ],
+                  "evidence": [
+                    {
+                      "id": "mood:1",
+                      "field": "mood",
+                      "quote": "유쾌한"
+                    }
+                  ]
+                },
+                {
+                  "kind": "mood",
+                  "label": "코미디",
+                  "role": "incidental",
+                  "aliases": [
+                    "comedy",
+                    "코미디"
+                  ],
+                  "evidence": [
+                    {
+                      "id": "mood:2",
+                      "field": "mood",
+                      "quote": "코미디"
+                    }
+                  ]
+                }
+              ],
+              "verification_error": null,
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 723,
+            "title": "Crossout",
+            "lexical_coverage": [
+              {
+                "index": 1,
+                "terms": [
+                  "truck",
+                  "운전"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "evidence": [],
+                  "explanation": "조건 전체의 근거 부족: 게임의 배경은 포스트 아포칼립스 세계로, 유럽이라는 특정 지역이 언급되지 않음.",
+                  "audit": {
+                    "index": 0,
+                    "verdict": "insufficient",
+                    "missing": [
+                      "유럽을 배경으로 한다"
+                    ],
+                    "evidence_ids": [
+                      "description:0",
+                      "description:1",
+                      "description:2"
+                    ],
+                    "reason": "게임의 배경은 포스트 아포칼립스 세계로, 유럽이라는 특정 지역이 언급되지 않음."
+                  },
+                  "model_status": "met"
+                },
+                {
+                  "index": 1,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "evidence": [],
+                  "explanation": "조건 전체의 근거 부족: 플레이어는 장갑차를 운전하지만, 트럭을 운전한다는 명시적 근거가 없음.",
+                  "audit": {
+                    "index": 1,
+                    "verdict": "insufficient",
+                    "missing": [
+                      "트럭을 운전한다"
+                    ],
+                    "evidence_ids": [
+                      "description:0",
+                      "description:6"
+                    ],
+                    "reason": "플레이어는 장갑차를 운전하지만, 트럭을 운전한다는 명시적 근거가 없음."
+                  },
+                  "model_status": "met"
+                },
+                {
+                  "index": 2,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "evidence": [],
+                  "explanation": "조건 전체의 근거 부족: 게임의 주요 활동은 전투와 차량 커스터마이징이며, 화물 배달에 대한 언급이 없음.",
+                  "audit": {
+                    "index": 2,
+                    "verdict": "insufficient",
+                    "missing": [
+                      "화물을 배달한다"
+                    ],
+                    "evidence_ids": [
+                      "description:0",
+                      "description:6"
+                    ],
+                    "reason": "게임의 주요 활동은 전투와 차량 커스터마이징이며, 화물 배달에 대한 언급이 없음."
+                  },
+                  "model_status": "met"
+                }
+              ],
+              "title_support": [],
+              "features": [
+                {
+                  "kind": "mechanic",
+                  "label": "차량 전투",
+                  "role": "core",
+                  "aliases": [
+                    "vehicular combat"
+                  ],
+                  "evidence": [
+                    {
+                      "id": "description:0",
+                      "field": "description",
+                      "quote": "Crossout is a post-apocalyptic vehicular combat game, where players can create battle machines from scratch."
+                    },
+                    {
+                      "id": "description:6",
+                      "field": "description",
+                      "quote": "###Gameplay The player has to fight enemy characters (in PvE modes) and other players (in PvP battles) using armored cars."
+                    }
+                  ]
+                },
+                {
+                  "kind": "theme",
+                  "label": "포스트 아포칼립스",
+                  "role": "core",
+                  "aliases": [
+                    "post-apocalyptic"
+                  ],
+                  "evidence": [
+                    {
+                      "id": "description:0",
+                      "field": "description",
+                      "quote": "Crossout is a post-apocalyptic vehicular combat game, where players can create battle machines from scratch."
+                    },
+                    {
+                      "id": "description:2",
+                      "field": "description",
+                      "quote": "The game takes place 20 years after an apocalyptic event called Crossout."
+                    }
+                  ]
+                },
+                {
+                  "kind": "mechanic",
+                  "label": "차량 커스터마이징",
+                  "role": "core",
+                  "aliases": [
+                    "vehicle customization"
+                  ],
+                  "evidence": [
+                    {
+                      "id": "description:11",
+                      "field": "description",
+                      "quote": "###Customization The game offers a variety of options for customization."
+                    },
+                    {
+                      "id": "description:12",
+                      "field": "description",
+                      "quote": "Every player can assemble his or her unique car from scratch from dozens of spare parts."
+                    }
+                  ]
+                }
+              ],
+              "verification_error": null,
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 139,
+            "title": "Ticket to Ride",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "europe",
+                  "유럽"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "met",
+                  "evidence_ids": [
+                    "description:12",
+                    "description:13"
+                  ],
+                  "evidence": [
+                    {
+                      "id": "description:12",
+                      "field": "description",
+                      "quote": "Europe and 1910 USA maps were released in 2008 for Xbox 360 version of the game."
+                    },
+                    {
+                      "id": "description:13",
+                      "field": "description",
+                      "quote": "These maps appeared later in the Mac and PC versions of the game alongside the Switzerland and Legendary Asia maps."
+                    }
+                  ],
+                  "explanation": "The game includes a Europe map as part of its downloadable content, indicating a European setting.",
+                  "audit": {
+                    "index": 0,
+                    "verdict": "supported",
+                    "missing": [],
+                    "evidence_ids": [
+                      "description:12",
+                      "description:13"
+                    ],
+                    "reason": "The game includes a Europe map as part of its downloadable content, indicating a European setting."
+                  }
+                },
+                {
+                  "index": 1,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "evidence": [],
+                  "explanation": "조건 전체의 근거 부족: The game involves trains and railroads, not trucks.",
+                  "audit": {
+                    "index": 1,
+                    "verdict": "insufficient",
+                    "missing": [
+                      "트럭을 운전한다"
+                    ],
+                    "evidence_ids": [],
+                    "reason": "The game involves trains and railroads, not trucks."
+                  },
+                  "model_status": "met"
+                },
+                {
+                  "index": 2,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "evidence": [],
+                  "explanation": "조건 전체의 근거 부족: The game involves connecting cities with railroads, not delivering cargo.",
+                  "audit": {
+                    "index": 2,
+                    "verdict": "insufficient",
+                    "missing": [
+                      "화물을 배달한다"
+                    ],
+                    "evidence_ids": [],
+                    "reason": "The game involves connecting cities with railroads, not delivering cargo."
+                  },
+                  "model_status": "met"
+                }
+              ],
+              "title_support": [],
+              "features": [],
+              "verification_error": null,
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 225,
+            "title": "Resident Evil 4 (2005)",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "europe",
+                  "유럽"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "met",
+                  "evidence_ids": [
+                    "description:6",
+                    "description_ko:4"
+                  ],
+                  "evidence": [
+                    {
+                      "id": "description:6",
+                      "field": "description",
+                      "quote": "In a rural part of Europe, Leon fights hordes of villagers infected by a mind-controlling parasite, and reunites with the spy Ada Wong."
+                    },
+                    {
+                      "id": "description_ko:4",
+                      "field": "description_ko",
+                      "quote": "유럽의 시골 지역에서 레온은 정신을 조종하는 기생충에 감염된 마을 사람들 무리와 싸우고 스파이 에이다 웡과 재회합니다."
+                    }
+                  ],
+                  "explanation": "게임은 유럽의 시골 지역을 배경으로 한다고 명시되어 있다.",
+                  "audit": {
+                    "index": 0,
+                    "verdict": "supported",
+                    "missing": [],
+                    "evidence_ids": [
+                      "description:6",
+                      "description_ko:4"
+                    ],
+                    "reason": "게임은 유럽의 시골 지역을 배경으로 한다고 명시되어 있다."
+                  }
+                },
+                {
+                  "index": 1,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "evidence": [],
+                  "explanation": "조건 전체의 근거 부족: 제공된 설명에는 트럭을 운전하는 활동에 대한 언급이 없다.",
+                  "audit": {
+                    "index": 1,
+                    "verdict": "insufficient",
+                    "missing": [
+                      "트럭을 운전한다"
+                    ],
+                    "evidence_ids": [],
+                    "reason": "제공된 설명에는 트럭을 운전하는 활동에 대한 언급이 없다."
+                  },
+                  "model_status": "met"
+                },
+                {
+                  "index": 2,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "evidence": [],
+                  "explanation": "조건 전체의 근거 부족: 제공된 설명에는 화물을 배달하는 활동에 대한 언급이 없다.",
+                  "audit": {
+                    "index": 2,
+                    "verdict": "insufficient",
+                    "missing": [
+                      "화물을 배달한다"
+                    ],
+                    "evidence_ids": [],
+                    "reason": "제공된 설명에는 화물을 배달하는 활동에 대한 언급이 없다."
+                  },
+                  "model_status": "met"
+                }
+              ],
+              "title_support": [],
+              "features": [],
+              "verification_error": null,
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 241,
+            "title": "Syberia",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "europe",
+                  "유럽"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "met",
+                  "evidence_ids": [
+                    "description:1"
+                  ],
+                  "evidence": [
+                    {
+                      "id": "description:1",
+                      "field": "description",
+                      "quote": "You take on the role of Kate Walker, who has to travel over half of Europe to fix her business issues."
+                    }
+                  ],
+                  "explanation": "설명에서 조건 근거를 확인했습니다.",
+                  "audit": {
+                    "index": 0,
+                    "verdict": "supported",
+                    "missing": [],
+                    "evidence_ids": [
+                      "description:1"
+                    ]
+                  }
+                },
+                {
+                  "index": 1,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "evidence": [],
+                  "explanation": "조건 전체의 근거 부족: ",
+                  "audit": {
+                    "index": 1,
+                    "verdict": "insufficient",
+                    "missing": [
+                      "트럭을 운전한다"
+                    ],
+                    "evidence_ids": []
+                  },
+                  "model_status": "met"
+                },
+                {
+                  "index": 2,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "evidence": [],
+                  "explanation": "조건 전체의 근거 부족: ",
+                  "audit": {
+                    "index": 2,
+                    "verdict": "insufficient",
+                    "missing": [
+                      "화물을 배달한다"
+                    ],
+                    "evidence_ids": []
+                  },
+                  "model_status": "met"
+                }
+              ],
+              "title_support": [],
+              "features": [
+                {
+                  "kind": "theme",
+                  "label": "유럽 배경",
+                  "role": "core",
+                  "aliases": [
+                    "유럽을 배경으로 한다"
+                  ],
+                  "evidence": [
+                    {
+                      "id": "description:1",
+                      "field": "description",
+                      "quote": "You take on the role of Kate Walker, who has to travel over half of Europe to fix her business issues."
+                    }
+                  ]
+                },
+                {
+                  "kind": "mechanic",
+                  "label": "퍼즐 해결",
+                  "role": "core",
+                  "aliases": [
+                    "퍼즐 풀기"
+                  ],
+                  "evidence": [
+                    {
+                      "id": "description:4",
+                      "field": "description",
+                      "quote": "The main gameplay activity is classical for point-and-click quests and for the most part is solving numerous complicated puzzles that are tightly connected with the plot development and extend and deepen the story."
+                    }
+                  ]
+                },
+                {
+                  "kind": "theme",
+                  "label": "초현실적 분위기",
+                  "role": "incidental",
+                  "aliases": [
+                    "초현실적",
+                    "환상적"
+                  ],
+                  "evidence": [
+                    {
+                      "id": "description:2",
+                      "field": "description",
+                      "quote": "However, her adventure appears to be exciting and surreal, and, actually, life-changing."
+                    },
+                    {
+                      "id": "description:7",
+                      "field": "description",
+                      "quote": "The gameplay supports the surreal atmosphere of the game which twists the reality with human dreams and hopes."
+                    }
+                  ]
+                },
+                {
+                  "kind": "theme",
+                  "label": "스토리 중심",
+                  "role": "incidental",
+                  "aliases": [
+                    "스토리 중심"
+                  ],
+                  "evidence": [
+                    {
+                      "id": "description:0",
+                      "field": "description",
+                      "quote": "Syberia is an adventure game where a twisted story is combined with puzzle solving and a graphical quest’s elements."
+                    }
+                  ]
+                }
+              ],
+              "verification_error": null,
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 262,
+            "title": "Call of Duty: WWII",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "europe",
+                  "유럽"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "met",
+                  "evidence_ids": [
+                    "description:3",
+                    "description_ko:3"
+                  ],
+                  "evidence": [
+                    {
+                      "id": "description:3",
+                      "field": "description",
+                      "quote": "Land in Normandy on D-Day and battle across Europe through iconic locations in history’s most monumental war."
+                    },
+                    {
+                      "id": "description_ko:3",
+                      "field": "description_ko",
+                      "quote": "D-Day에 노르망디에 상륙하여 역사상 가장 기념비적인 전쟁의 상징적인 장소를 통해 유럽 전역에서 전투를 벌이세요."
+                    }
+                  ],
+                  "explanation": "게임은 유럽을 배경으로 하며, 노르망디 상륙작전과 유럽 전역의 전투를 포함한다.",
+                  "audit": {
+                    "index": 0,
+                    "verdict": "supported",
+                    "missing": [],
+                    "evidence_ids": [
+                      "description:3",
+                      "description_ko:3"
+                    ],
+                    "reason": "게임은 유럽을 배경으로 하며, 노르망디 상륙작전과 유럽 전역의 전투를 포함한다."
+                  }
+                },
+                {
+                  "index": 1,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "evidence": [],
+                  "explanation": "조건 전체의 근거 부족: 제공된 자료에는 트럭 운전에 대한 언급이 없다.",
+                  "audit": {
+                    "index": 1,
+                    "verdict": "insufficient",
+                    "missing": [
+                      "트럭을 운전한다"
+                    ],
+                    "evidence_ids": [],
+                    "reason": "제공된 자료에는 트럭 운전에 대한 언급이 없다."
+                  },
+                  "model_status": "met"
+                },
+                {
+                  "index": 2,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "evidence": [],
+                  "explanation": "조건 전체의 근거 부족: 제공된 자료에는 화물 배달에 대한 언급이 없다.",
+                  "audit": {
+                    "index": 2,
+                    "verdict": "insufficient",
+                    "missing": [
+                      "화물을 배달한다"
+                    ],
+                    "evidence_ids": [],
+                    "reason": "제공된 자료에는 화물 배달에 대한 언급이 없다."
+                  },
+                  "model_status": "met"
+                }
+              ],
+              "title_support": [],
+              "features": [],
+              "verification_error": null,
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 314,
+            "title": "Company of Heroes",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "europe",
+                  "유럽"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "met",
+                  "evidence_ids": [
+                    "description:2"
+                  ],
+                  "evidence": [
+                    {
+                      "id": "description:2",
+                      "field": "description",
+                      "quote": "The game starts with the invasion of Normandy by the Allied forces and leads through Europe."
+                    }
+                  ],
+                  "explanation": "설명에서 조건 근거를 확인했습니다.",
+                  "audit": {
+                    "index": 0,
+                    "verdict": "supported",
+                    "missing": [],
+                    "evidence_ids": [
+                      "description:2"
+                    ]
+                  }
+                },
+                {
+                  "index": 1,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "evidence": [],
+                  "explanation": "조건 전체의 근거 부족: ",
+                  "audit": {
+                    "index": 1,
+                    "verdict": "insufficient",
+                    "missing": [
+                      "트럭을 운전한다"
+                    ],
+                    "evidence_ids": []
+                  },
+                  "model_status": "met"
+                },
+                {
+                  "index": 2,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "evidence": [],
+                  "explanation": "조건 전체의 근거 부족: ",
+                  "audit": {
+                    "index": 2,
+                    "verdict": "insufficient",
+                    "missing": [
+                      "화물을 배달한다"
+                    ],
+                    "evidence_ids": []
+                  },
+                  "model_status": "met"
+                }
+              ],
+              "title_support": [],
+              "features": [
+                {
+                  "kind": "theme",
+                  "label": "유럽 배경",
+                  "role": "core",
+                  "aliases": [
+                    "유럽을 배경으로 한다"
+                  ],
+                  "evidence": [
+                    {
+                      "id": "description:2",
+                      "field": "description",
+                      "quote": "The game starts with the invasion of Normandy by the Allied forces and leads through Europe."
+                    }
+                  ]
+                },
+                {
+                  "kind": "mechanic",
+                  "label": "전략적 전투",
+                  "role": "core",
+                  "aliases": [
+                    "rts",
+                    "전략 게임"
+                  ],
+                  "evidence": [
+                    {
+                      "id": "description:0",
+                      "field": "description",
+                      "quote": "Company of Heroes is an RTS game set during the WWII, featuring an extensive single-player campaign and various multiplayer modes."
+                    }
+                  ]
+                },
+                {
+                  "kind": "theme",
+                  "label": "제2차 세계 대전",
+                  "role": "core",
+                  "aliases": [
+                    "wwii",
+                    "제2차 세계 대전"
+                  ],
+                  "evidence": [
+                    {
+                      "id": "description:0",
+                      "field": "description",
+                      "quote": "Company of Heroes is an RTS game set during the WWII, featuring an extensive single-player campaign and various multiplayer modes."
+                    }
+                  ]
+                }
+              ],
+              "verification_error": null,
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 351,
+            "title": "Killing Floor 2",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "europe",
+                  "유럽"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "met",
+                  "evidence_ids": [
+                    "description:2",
+                    "description_ko:2"
+                  ],
+                  "evidence": [
+                    {
+                      "id": "description:2",
+                      "field": "description",
+                      "quote": "A biotech corporation Horzine attempts to create military clones, yet something goes wrong and now the mutant clones are spread all around Europe."
+                    },
+                    {
+                      "id": "description_ko:2",
+                      "field": "description_ko",
+                      "quote": "생명공학 기업 Horzine이 군용 클론을 만들려고 시도하지만 문제가 발생하여 이제 돌연변이 클론이 유럽 전역에 퍼집니다."
+                    }
+                  ],
+                  "explanation": "The game is set in Europe, as indicated by the spread of mutant clones across the continent.",
+                  "audit": {
+                    "index": 0,
+                    "verdict": "supported",
+                    "missing": [],
+                    "evidence_ids": [
+                      "description:2",
+                      "description_ko:2"
+                    ],
+                    "reason": "The game is set in Europe, as indicated by the spread of mutant clones across the continent."
+                  }
+                },
+                {
+                  "index": 1,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "evidence": [],
+                  "explanation": "조건 전체의 근거 부족: There is no evidence in the provided sources that players drive trucks.",
+                  "audit": {
+                    "index": 1,
+                    "verdict": "insufficient",
+                    "missing": [
+                      "트럭을 운전한다"
+                    ],
+                    "evidence_ids": [],
+                    "reason": "There is no evidence in the provided sources that players drive trucks."
+                  },
+                  "model_status": "met"
+                },
+                {
+                  "index": 2,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "evidence": [],
+                  "explanation": "조건 전체의 근거 부족: There is no evidence in the provided sources that players deliver cargo.",
+                  "audit": {
+                    "index": 2,
+                    "verdict": "insufficient",
+                    "missing": [
+                      "화물을 배달한다"
+                    ],
+                    "evidence_ids": [],
+                    "reason": "There is no evidence in the provided sources that players deliver cargo."
+                  },
+                  "model_status": "met"
+                }
+              ],
+              "title_support": [],
+              "features": [],
+              "verification_error": null,
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 398,
+            "title": "The Talos Principle",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "europe",
+                  "유럽"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "met",
+                  "evidence_ids": [
+                    "description:2",
+                    "description_ko:2"
+                  ],
+                  "evidence": [
+                    {
+                      "id": "description:2",
+                      "field": "description",
+                      "quote": "You are led by Elohim, your mentor, who allows you to explore the world and open portals to other locations, such as Ancient Egypt or Medieval Europe."
+                    },
+                    {
+                      "id": "description_ko:2",
+                      "field": "description_ko",
+                      "quote": "당신은 세계를 탐험하고 고대 이집트나 중세 유럽과 같은 다른 지역으로 가는 포털을 열 수 있게 해주는 멘토인 엘로힘의 인도를 받습니다."
+                    }
+                  ],
+                  "explanation": "The game allows exploration of locations such as Medieval Europe, indicating a European setting.",
+                  "audit": {
+                    "index": 0,
+                    "verdict": "supported",
+                    "missing": [],
+                    "evidence_ids": [
+                      "description:2",
+                      "description_ko:2"
+                    ],
+                    "reason": "The game allows exploration of locations such as Medieval Europe, indicating a European setting."
+                  }
+                },
+                {
+                  "index": 1,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "evidence": [],
+                  "explanation": "조건 전체의 근거 부족: There is no evidence of truck driving mechanics in the provided sources.",
+                  "audit": {
+                    "index": 1,
+                    "verdict": "insufficient",
+                    "missing": [
+                      "트럭을 운전한다"
+                    ],
+                    "evidence_ids": [],
+                    "reason": "There is no evidence of truck driving mechanics in the provided sources."
+                  },
+                  "model_status": "met"
+                },
+                {
+                  "index": 2,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "evidence": [],
+                  "explanation": "조건 전체의 근거 부족: There is no evidence of cargo delivery mechanics in the provided sources.",
+                  "audit": {
+                    "index": 2,
+                    "verdict": "insufficient",
+                    "missing": [
+                      "화물을 배달한다"
+                    ],
+                    "evidence_ids": [],
+                    "reason": "There is no evidence of cargo delivery mechanics in the provided sources."
+                  },
+                  "model_status": "met"
+                }
+              ],
+              "title_support": [],
+              "features": [],
+              "verification_error": null,
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 423,
+            "title": "Sniper Elite 4",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "europe",
+                  "유럽"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "evidence": [],
+                  "explanation": "조건 전체의 근거 부족: 게임은 이탈리아를 배경으로 하지만, 유럽 전반을 배경으로 한다는 명시적인 근거는 없다.",
+                  "audit": {
+                    "index": 0,
+                    "verdict": "insufficient",
+                    "missing": [
+                      "유럽을 배경으로 한다"
+                    ],
+                    "evidence_ids": [
+                      "description:0",
+                      "description:1",
+                      "description:2",
+                      "description:3"
+                    ],
+                    "reason": "게임은 이탈리아를 배경으로 하지만, 유럽 전반을 배경으로 한다는 명시적인 근거는 없다."
+                  },
+                  "model_status": "met"
+                },
+                {
+                  "index": 1,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "evidence": [],
+                  "explanation": "조건 전체의 근거 부족: 게임은 저격수로서의 활동을 강조하며, 트럭 운전에 대한 언급은 없다.",
+                  "audit": {
+                    "index": 1,
+                    "verdict": "insufficient",
+                    "missing": [
+                      "트럭을 운전한다"
+                    ],
+                    "evidence_ids": [
+                      "description:0",
+                      "description:1",
+                      "description:2",
+                      "description:3"
+                    ],
+                    "reason": "게임은 저격수로서의 활동을 강조하며, 트럭 운전에 대한 언급은 없다."
+                  },
+                  "model_status": "met"
+                },
+                {
+                  "index": 2,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "evidence": [],
+                  "explanation": "조건 전체의 근거 부족: 게임은 전투와 저격을 중심으로 하며, 화물 배달에 대한 언급은 없다.",
+                  "audit": {
+                    "index": 2,
+                    "verdict": "insufficient",
+                    "missing": [
+                      "화물을 배달한다"
+                    ],
+                    "evidence_ids": [
+                      "description:0",
+                      "description:1",
+                      "description:2",
+                      "description:3"
+                    ],
+                    "reason": "게임은 전투와 저격을 중심으로 하며, 화물 배달에 대한 언급은 없다."
+                  },
+                  "model_status": "met"
+                }
+              ],
+              "title_support": [],
+              "features": [],
+              "verification_error": null,
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 572,
+            "title": "The Expendabros",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "europe",
+                  "유럽"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "met",
+                  "evidence_ids": [
+                    "description:7"
+                  ],
+                  "evidence": [
+                    {
+                      "id": "description:7",
+                      "field": "description",
+                      "quote": "The game is set in Eastern Europe forests, so you're to fight among lumber mills and harsh landscapes."
+                    }
+                  ],
+                  "explanation": "The game is set in Eastern Europe forests, which supports the condition of being set in Europe.",
+                  "audit": {
+                    "index": 0,
+                    "verdict": "supported",
+                    "missing": [],
+                    "evidence_ids": [
+                      "description:7"
+                    ],
+                    "reason": "The game is set in Eastern Europe forests, which supports the condition of being set in Europe."
+                  }
+                },
+                {
+                  "index": 1,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "evidence": [],
+                  "explanation": "조건 전체의 근거 부족: There is no evidence in the sources that indicates the player drives a truck.",
+                  "audit": {
+                    "index": 1,
+                    "verdict": "insufficient",
+                    "missing": [
+                      "트럭을 운전한다"
+                    ],
+                    "evidence_ids": [],
+                    "reason": "There is no evidence in the sources that indicates the player drives a truck."
+                  },
+                  "model_status": "met"
+                },
+                {
+                  "index": 2,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "evidence": [],
+                  "explanation": "조건 전체의 근거 부족: There is no evidence in the sources that indicates the player delivers cargo.",
+                  "audit": {
+                    "index": 2,
+                    "verdict": "insufficient",
+                    "missing": [
+                      "화물을 배달한다"
+                    ],
+                    "evidence_ids": [],
+                    "reason": "There is no evidence in the sources that indicates the player delivers cargo."
+                  },
+                  "model_status": "met"
+                }
+              ],
+              "title_support": [],
+              "features": [],
+              "verification_error": null,
+              "description_truncated": false
+            }
+          }
+        ],
+        "pipeline": "general-v6-aspect-evidence",
+        "conditions": [
+          {
+            "text": "유럽을 배경으로 한다",
+            "source_quote": "유럽에서",
+            "strength": "required",
+            "terms": [
+              "유럽",
+              "Europe"
+            ],
+            "aspect": "theme",
+            "db_filter": null
+          },
+          {
+            "text": "트럭을 운전한다",
+            "source_quote": "트럭을 직접 운전해",
+            "strength": "required",
+            "terms": [
+              "트럭",
+              "운전",
+              "truck",
+              "drive"
+            ],
+            "aspect": "mechanic",
+            "db_filter": null
+          },
+          {
+            "text": "화물을 배달한다",
+            "source_quote": "화물을 배달하는",
+            "strength": "required",
+            "terms": [
+              "화물",
+              "배달",
+              "cargo",
+              "delivery"
+            ],
+            "aspect": "mechanic",
+            "db_filter": null
+          }
+        ],
+        "status": "partial"
+      },
+      "returned_ids": [
+        160
+      ],
+      "expected_hits": [
+        160
+      ],
+      "expected_missing": [],
+      "forbidden_hits": [],
+      "constraint_violations": [],
+      "duplicate_results": false,
+      "unjudged_ids": [],
+      "expected_ranks": {
+        "160": 1
+      },
+      "returned_games": [
+        {
+          "game_id": 160,
+          "title": "Euro Truck Simulator 2",
+          "title_ko": "유로 트럭 시뮬레이터 2",
+          "description": "You play as a truck driver, whose primary task throughout the game is to deliver essential goods to Europe.\n\nThe actions of foreign drivers in the game are close to reality. It means that the computer does not only act following the rules of the road but also takes some other techniques taken from real life, for example, gives a sign that passes the driver to the main road.\n\nThe time in the game is slightly different from the real time (1 minute in the set corresponds to five-ten seconds of real time). The driver can drive in total for 11 hours, after that he needs to go to the nearest Parking to make a nine-hour rest. If you do not, the driver gradually begins to struggle with sleep and yawn. The screen becomes dark, and the player, in turn, loses control of the truck, what can quickly lead to an accident.\n\nIn the game, there are temporary and permanent road signs that limit the speed mode. The maximum speed of all trucks in the game is technically limited to 90 km/h by default (but it can be disabled in the game settings).",
+          "description_ko": "당신은 트럭 운전사가 되어, 게임 내내 유럽 곳곳으로 필수 화물을 운송하는 것을 주된 임무로 삼습니다.\n게임 속 다른 운전자들의 행동은 현실에 가깝습니다. 컴퓨터는 단순히 교통 법규만 따르는 것이 아니라, 본선에 진입하는 운전자에게 양보 신호를 보내는 등 실제 생활에서 가져온 여러 운전 방식을 보여 줍니다.\n게임 속 시간은 현실 시간과 조금 다릅니다(게임 내 1분이 실제 5~10초에 해당). 운전사는 총 11시간 동안 운전할 수 있으며, 그 후에는 가장 가까운 주차장으로 가서 9시간 휴식을 취해야 합니다. 그렇지 않으면 운전사는 점점 졸음과 싸우며 하품을 하기 시작합니다. 화면이 어두워지고 플레이어는 트럭에 대한 통제력을 잃어, 자칫 사고로 이어질 수 있습니다.\n게임에는 속도를 제한하는 임시 및 상시 도로 표지판이 있습니다. 모든 트럭의 최고 속도는 기본적으로 기술적으로 시속 90km로 제한되어 있습니다(게임 설정에서 해제 가능).",
+          "final_price": "24800.00",
+          "price_updated_at": null,
+          "is_singleplayer": true,
+          "is_multiplayer": false,
+          "is_coop": false,
+          "is_korean": false
+        }
+      ],
+      "manual_review": {
+        "state": "pending",
+        "note": "CHECKS_PASS는 대표 ID와 명시 필터 검사 통과만 의미한다. 전체 결과의 관련성과 추천 이유의 근거는 별도 검토한다."
+      },
+      "elapsed_seconds": 0.807
+    }
+  ],
+  "counts": {
+    "CHECKS_PASS": 1
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "feature_analysis": {
+    "indexed": 1188,
+    "total": 1188,
+    "empty_features": [
+      1163,
+      1175,
+      1176,
+      1177,
+      1180,
+      1184
+    ],
+    "counts": {
+      "mechanic": 4405,
+      "theme": 2672,
+      "mood": 1182,
+      "quality": 965
+    },
+    "issues": [],
+    "original_tables_changed": []
+  },
+  "search_evaluation": {
+    "report": "evaluation_reports\\20261125T154858_531779Z_service_run.json",
+    "counts": {
+      "CHECKS_PASS": 22,
+      "INCOMPLETE": 1
+    },
+    "code_hash_verified": true,
+    "forbidden_hits": 0,
+    "constraint_violations": 0
+  },
+  "api_verification": {
+    "http": 200,
+    "result_ids": [
+      193,
+      468
+    ],
+    "history_equal": true,
+    "pipeline": "general-v6-aspect-evidence"
+  },
+  "semantic_review_findings": [
+    {
+      "case": 2,
+      "game_id": 604,
+      "issue": "Candidate recall: Factorio ranked 83; current verification budget 30. Expected game omitted."
+    },
+    {
+      "case": 1,
+      "game_id": 140,
+      "issue": "Unsupported relationship inference: characters with stories/problems does not prove building personal relationships."
+    },
+    {
+      "case": 9,
+      "game_id": 382,
+      "issue": "Historical civilization request widened to a fictional galactic empire."
+    },
+    {
+      "case": 21,
+      "game_id": 169,
+      "issue": "Review required: rhythm in occasional combat may not establish a rhythm-game core."
+    }
+  ],
+  "interpretation": "22 representative inclusion/exclusion checks pass, not 22 perfectly relevant result sets. Semantic review findings remain unresolved."
+}

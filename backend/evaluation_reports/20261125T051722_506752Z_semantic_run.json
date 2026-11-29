@@ -1,0 +1,66 @@
+{
+  "caseset_version": "2026-11-25-v1",
+  "caseset_sha256": "3925b306ea225f193d18e757d37a5198cfb36135ad3bfedcbae3f47e5b3f8ffb",
+  "created_at_utc": "20261125T051722_506752Z",
+  "engine": "semantic",
+  "actual_search": true,
+  "limit": 5,
+  "max_candidates": 10,
+  "model": "gpt-4o-mini",
+  "llm_enabled": true,
+  "database_game_count": 1189,
+  "records": [
+    {
+      "case": {
+        "number": 1,
+        "query": "농사를 짓고 마을 주민과 관계를 쌓는 게임",
+        "expected": [
+          48
+        ],
+        "forbidden": [
+          604
+        ],
+        "expected_mode": "all",
+        "constraints": {},
+        "basis": "Stardew Valley 설명에 작물 재배, 가축 사육, 주민 교류와 결혼이 있다."
+      },
+      "status": "ERROR",
+      "baseline_games": [
+        {
+          "game_id": 48,
+          "title": "Stardew Valley",
+          "title_ko": "스타듀 밸리",
+          "description": "The hero (in the beginning you can choose gender, name and appearance) - an office worker who inherited an abandoned farm. The landscape of the farm can also be selected. For example, you can decide whether there will be a river nearby for fishing.\nThe farm area needs to be cleared, and it will take time.\nThe hero has many different activities: plant and care for plants, raise livestock, practice crafts, extract ore, and also enter into relationships with residents of the neighbouring town to earn game money. Relationships with characters include communication, performing tasks for money, exchanging, searching for fossils and even military actions and marrying. The character is limited by the reserve of strength and health - both parameters are visible on the screen, and the game automatically puts the hero to rest if the limit of his capabilities is close. The game does not set any ultimate or primary goal, its many possibilities are designed for an unlimited time.",
+          "description_ko": "주인공(시작할 때 성별, 이름, 외모를 선택할 수 있습니다)은 버려진 농장을 물려받은 회사원입니다. 농장의 지형도 선택할 수 있는데, 예를 들어 근처에 낚시를 할 수 있는 강을 둘지 정할 수 있습니다.\n농장 부지는 정리해야 하며, 여기에는 시간이 걸립니다.\n주인공에게는 다양한 활동거리가 있습니다. 작물을 심고 돌보고, 가축을 기르고, 수공예를 익히고, 광석을 캐며, 이웃 마을 주민들과 관계를 맺어 게임 머니를 벌 수 있습니다. 등장인물과의 관계에는 대화, 돈을 위한 심부름 수행, 물물교환, 화석 찾기, 심지어 전투와 결혼까지 포함됩니다. 캐릭터는 체력과 기력 수치에 제약을 받는데, 두 수치 모두 화면에 표시되며, 한계에 가까워지면 게임이 자동으로 주인공을 쉬게 합니다. 게임은 어떤 최종 목표나 주된 목표도 정해두지 않으며, 그 수많은 가능성은 무한한 시간을 위해 설계되어 있습니다.",
+          "final_price": "16000.00",
+          "price_updated_at": "2026-11-24 16:56:20.442793+00:00",
+          "is_singleplayer": true,
+          "is_multiplayer": true,
+          "is_coop": true,
+          "is_korean": true
+        },
+        {
+          "game_id": 604,
+          "title": "Factorio",
+          "title_ko": "팩토리오",
+          "description": "Factorio is an isometric space real-time strategy developed by Wube Software. \n\n###Story\nAn astronaut is stranded on the surface of a distant unknown planet, that is full with low life forms and fossil fuels. His main objective now is to survive and build a rocket to leave the planet. Luckily, the main character has a scientific background, hence why he can build any machinery from steam engines to exoskeletons, power grids, and oil plants. The planet's inhabitants start to think that they got infected by the astronaut and try to eliminate the threat as soon as possible.\n\n###Gameplay\nThe player controls only one character that can move around the map freely by walking at first and using vehicles later into the game. The unknown planet that the players explore is rich with oil, minerals, water, and other fauna.\n\nThe player controlled character can mine the resources by himself and the tools that can be crafted or by building specific mining equipment. The latter will be much more effective. The same thing goes for resource processing and other stages of item development as from the game's beginning, the players can't keep up with all the things they have to do simultaneously.\n\nThe game features a Tower Defence aspect, as the planet's inhabitants set out to kill the player and eliminate the cause of damage to their planet. The players have to build a sophisticated defense network of turrets and mines to protect themselves.",
+          "description_ko": "팩토리오는 Wube Software에서 개발한 등각 공간 실시간 전략입니다. \n\n###스토리\n우주 비행사는 낮은 생명체와 화석 연료로 가득 찬 머나먼 미지의 행성 표면에 좌초되었습니다. 이제 그의 주요 목표는 살아남아 행성을 떠나기 위한 로켓을 만드는 것입니다. 다행스럽게도 주인공은 과학적 배경을 갖고 있기 때문에 증기 엔진부터 외골격, 전력망, 석유 발전소에 이르기까지 모든 기계를 만들 수 있습니다. 행성의 주민들은 우주 비행사에 의해 감염되었다고 생각하기 시작하고 가능한 한 빨리 위협을 제거하려고 노력합니다.\n\n###게임플레이\n플레이어는 처음에는 걷고 나중에 게임에서 차량을 사용하여 지도를 자유롭게 이동할 수 있는 캐릭터 하나만 제어합니다. 플레이어가 탐험하는 미지의 행성에는 석유, 광물, 물, 기타 동물군이 풍부합니다.\n\n플레이어가 제어하는 ​​캐릭터는 스스로 자원을 채굴하거나 제작할 수 있는 도구를 사용하거나 특정 채굴 장비를 제작하여 채굴할 수 있습니다. 후자가 훨씬 더 효과적입니다. 게임 시작부터 자원 처리 및 기타 아이템 개발 단계에서도 마찬가지입니다. 플레이어는 동시에 수행해야 하는 모든 작업을 따라갈 수 없습니다.\n\n이 게임은 행성의 주민들이 플레이어를 죽이고 행성에 대한 손상 원인을 제거하기 시작하면서 타워 디펜스 측면을 특징으로 합니다. 플레이어는 자신을 보호하기 위해 포탑과 지뢰로 구성된 정교한 방어 네트워크를 구축해야 합니다.",
+          "final_price": "40000.00",
+          "price_updated_at": null,
+          "is_singleplayer": true,
+          "is_multiplayer": true,
+          "is_coop": true,
+          "is_korean": false
+        }
+      ],
+      "error_type": "GMSError",
+      "error": "GMS 연결 실패: ConnectionError",
+      "elapsed_seconds": 0.245
+    }
+  ],
+  "counts": {
+    "ERROR": 1
+  },
+  "stopped_after_error": true,
+  "not_run_cases": []
+}

@@ -1,0 +1,163 @@
+{
+  "snapshot": "backend\\db.before-score-audit.20261126.sqlite3",
+  "changed_tables": [],
+  "all_tables_unchanged": true,
+  "tables": {
+    "account_emailaddress": {
+      "count": 1,
+      "sha256": "a0966b7673549706b47eab5780cef83312ef17839d5ce4facf8bf0a3bb28cd07"
+    },
+    "account_emailconfirmation": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "auth_group": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "auth_group_permissions": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "auth_permission": {
+      "count": 136,
+      "sha256": "962b5a6358732ca20440262caa58299764abdcc814224cc5d6a8cd2904a48a13"
+    },
+    "authtoken_token": {
+      "count": 1,
+      "sha256": "2bc770677cdc655b9b0427352c9387bde5f42b61296edce945884162afe03cb7"
+    },
+    "django_admin_log": {
+      "count": 1,
+      "sha256": "ba8c3378d602e53fa0bf1ab98af2778901a4295bc7f57b7dce2726f58eec9bea"
+    },
+    "django_content_type": {
+      "count": 34,
+      "sha256": "a148b9ed9b659f165365042b6f40287013f8cd3cf663a2c40aa58ebe09371c98"
+    },
+    "django_migrations": {
+      "count": 53,
+      "sha256": "331c672a50fd9091c3231041fc2937a28c4eda109b4cd0ca1f11a9dd349ce4e3"
+    },
+    "django_session": {
+      "count": 2,
+      "sha256": "fbfd9f4c25b727389e0f8322c4e423e5af3bce90ac489eb175961c8f7a9f5dfe"
+    },
+    "django_site": {
+      "count": 1,
+      "sha256": "e1acc641b2ef307074174274b4168a48674fcaa387568f145406a19a728760ea"
+    },
+    "follow": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "game": {
+      "count": 1188,
+      "sha256": "a9fd5bc777341c17be74020280ae4a286e60076fe88558c84baa303878617a76"
+    },
+    "game_mood": {
+      "count": 5551,
+      "sha256": "f71843f9f1e7726f0520f713034779f8da421d529ab2b0abbc6cdbedc6adc87a"
+    },
+    "game_platform": {
+      "count": 4980,
+      "sha256": "7b9588010cacd31edc45afad34926fa6840a882a63f6386130f8167e765c6ed1"
+    },
+    "game_tag": {
+      "count": 3007,
+      "sha256": "45513af68afc2bf4326e1c1987149351e3eb6d1d4a88d1613175df5d38c40339"
+    },
+    "game_video": {
+      "count": 476,
+      "sha256": "d176cb91089f2f000aee49ea4697a0bd920c9c15453bdb0c63a8aef8b96fbde2"
+    },
+    "genre": {
+      "count": 19,
+      "sha256": "f39c54b3c357ff24a8514acf243fe2759df8b882176e328422db3861c0a1b46a"
+    },
+    "medal": {
+      "count": 7,
+      "sha256": "ca5622fcb601d8a0918800de605f0f330806beb36c318deeb4854270662e1a1b"
+    },
+    "mood": {
+      "count": 78,
+      "sha256": "b24265f1c3cc1327eb8da96d739a6728049156f72a13b0c22edb9bc5cfce76b9"
+    },
+    "notification": {
+      "count": 2,
+      "sha256": "282d20b7c95014cc1dbb8ee8754c58531f53e25f67a521ef2c99e1b197473a7e"
+    },
+    "platform": {
+      "count": 38,
+      "sha256": "cd442b18bb01c6d60559badc75fedb1fa4660088ed6826d977fb1515ca34845f"
+    },
+    "post": {
+      "count": 1,
+      "sha256": "4ea52ff2930c63783ac77d817d6450c9b53ec7e335b7a95347fadbe7e95c1cde"
+    },
+    "post_comment": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "post_image": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "recommendation_log": {
+      "count": 3,
+      "sha256": "55bbb5495a79f4b16c4ac2e84127f6d86c5e0bbfb1c89d49c5f58d0efbd90cd4"
+    },
+    "recommendation_result": {
+      "count": 15,
+      "sha256": "66228ed48d9f3e667921f7a337573e6e063eb2634d519271fbe9f129b783b95a"
+    },
+    "screenshot": {
+      "count": 7014,
+      "sha256": "71fe17061e2e4a74f821172c2f06e4758c9ef7d6a961cb7239fad8acdc77851f"
+    },
+    "search_log": {
+      "count": 12,
+      "sha256": "6da1f17129cfabda4fba6cd7a267a9b840c8b14bc4c25071d428f4577a7932bd"
+    },
+    "socialaccount_socialaccount": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "socialaccount_socialapp": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "socialaccount_socialapp_sites": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "socialaccount_socialtoken": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "sqlite_sequence": {
+      "count": 27,
+      "sha256": "f120fe3c709c1fe6e4af670127400feae5415952a48652a150639486ac6c737d"
+    },
+    "user": {
+      "count": 2,
+      "sha256": "9b39ac4b41b3ebaa28cf49eb8f6e166c14a0613c3a425c6cc3d67fa43a3f81fb"
+    },
+    "user_groups": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "user_medal": {
+      "count": 2,
+      "sha256": "bf44dcd78682d4befddba6ebd8665e497057ac5aa4cf9053a43b63af772f3e11"
+    },
+    "user_user_permissions": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "wishlist": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

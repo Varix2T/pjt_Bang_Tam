@@ -1,0 +1,236 @@
+{
+  "date_kst": "2026-11-26",
+  "pipeline": "general-v10-individual-ranking",
+  "changes": [
+    {
+      "file": "recommendations/relevance_ranking.py",
+      "change": "One game per scoring request. Passing is not a score. Exact evidence references, tag-only grade ceilings, explicit required-condition mismatch inspection."
+    },
+    {
+      "file": "recommendations/general_search.py",
+      "change": "Score separately after eligibility inside each candidate budget; exclude explicit required mismatches independently of numeric score; repair malformed/incomplete intents once."
+    },
+    {
+      "file": "recommendations/evidence_review.py",
+      "change": "Repair malformed search-term expansion once; retain the original request and conditions."
+    },
+    {
+      "file": "../frontend/src/views/ExploreView.vue",
+      "change": "Missing/invalid score stays null rather than displaying zero. Existing card layout retained."
+    },
+    {
+      "file": "evaluate_search.py / search_eval_cases.py",
+      "change": "Quality evaluation accepts independently reviewed exact source quotations as well as tags; it does not treat the current model verdict as a gold label."
+    }
+  ],
+  "verification": {
+    "backend_tests": 151,
+    "backend_passed": true,
+    "frontend_build_passed": true,
+    "regression_cases": 23,
+    "regression_counts": {
+      "CHECKS_PASS": 23
+    },
+    "regression_file": "20261126T002853_446479Z_service_run.json",
+    "regression_scope": "Representative expected IDs, forbidden IDs and explicit constraints; not exhaustive precision/recall.",
+    "fixed_evidence_games": 28,
+    "fixed_evidence_queries": 5,
+    "candidate_composition_score_changes_before": 5,
+    "candidate_composition_score_changes_after": 0,
+    "service_limit_variants": 8,
+    "service_score_changes": 0,
+    "service_limit_calls": 0,
+    "api": {
+      "queries": [
+        {
+          "query": "친구와 온라인으로 함께 요리하는 게임",
+          "http": 200,
+          "result_ids": [
+            468
+          ],
+          "scores": [
+            100
+          ],
+          "history_equal": true,
+          "pipeline": "general-v10-individual-ranking"
+        },
+        {
+          "query": "농사를 짓고 마을 주민과 관계를 쌓는 게임",
+          "http": 200,
+          "result_ids": [
+            48
+          ],
+          "scores": [
+            92
+          ],
+          "history_equal": true,
+          "pipeline": "general-v10-individual-ranking"
+        },
+        {
+          "query": "혼자 할 수 있는 공간 이동 포털 퍼즐 게임",
+          "http": 200,
+          "result_ids": [
+            3,
+            6,
+            874,
+            696,
+            1057,
+            398
+          ],
+          "scores": [
+            100,
+            100,
+            100,
+            92,
+            92,
+            75
+          ],
+          "history_equal": true,
+          "pipeline": "general-v10-individual-ranking"
+        }
+      ],
+      "diagnostic_logs_rolled_back": true
+    },
+    "database_tables_compared": 39,
+    "database_changed_tables": [],
+    "backup": "db.before-score-audit.20261126.sqlite3"
+  },
+  "manual_findings": [
+    {
+      "query": "혼자 할 수 있는 공간 이동 포털 퍼즐 게임",
+      "confirmed_examples": [
+        3,
+        6,
+        874
+      ],
+      "excluded_explicit_mismatch": 1092,
+      "reason": "2D/3D shadow transition does not establish the requested portal mechanism."
+    },
+    {
+      "query": "배에서 벌어진 미스터리를 조사하는 게임",
+      "confirmed_example": 754,
+      "excluded_explicit_mismatches": [
+        87,
+        78,
+        654
+      ],
+      "reason": "Spacecraft or an investigation outside the requested ship setting is not the same request."
+    },
+    {
+      "query": "농사를 짓고 마을 주민과 관계를 쌓는 게임",
+      "confirmed_example": 48,
+      "excluded_explicit_mismatch": 847,
+      "reason": "This strict query names village residents; evidence about spirits aboard a boat does not establish that specific setting."
+    },
+    {
+      "quality_evidence_without_tags": [
+        1188,
+        988
+      ],
+      "reason": "Their actual descriptions explicitly praise the soundtrack. Stored exact quotations are independent gold evidence."
+    }
+  ],
+  "performance": {
+    "cold_measurement_file": "20261126T002748_130114Z_individual_score_cost_benchmark.json",
+    "note": "Measured during the final response-shape normalization fix. Same per-game scoring policy; some schema rejections in this earlier process are repaired in final code. Latencies are observations, not controlled speedup claims.",
+    "rows": [
+      {
+        "number": 1,
+        "repeat": 0,
+        "elapsed_seconds": 32.495,
+        "checked_count": 30,
+        "metrics": {
+          "http_calls": 39,
+          "prompt_tokens": 112048,
+          "completion_tokens": 6993,
+          "usage_responses": 39,
+          "http_errors": 0
+        }
+      },
+      {
+        "number": 7,
+        "repeat": 0,
+        "elapsed_seconds": 65.692,
+        "checked_count": 60,
+        "metrics": {
+          "http_calls": 78,
+          "prompt_tokens": 186834,
+          "completion_tokens": 13963,
+          "usage_responses": 78,
+          "http_errors": 0
+        }
+      },
+      {
+        "number": 23,
+        "repeat": 0,
+        "elapsed_seconds": 50.513,
+        "checked_count": 36,
+        "metrics": {
+          "http_calls": 88,
+          "prompt_tokens": 180455,
+          "completion_tokens": 8440,
+          "usage_responses": 88,
+          "http_errors": 0
+        }
+      },
+      {
+        "number": 1,
+        "repeat": 1,
+        "elapsed_seconds": 1.106,
+        "checked_count": 30,
+        "metrics": {
+          "http_calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "usage_responses": 0,
+          "http_errors": 0
+        }
+      },
+      {
+        "number": 7,
+        "repeat": 1,
+        "elapsed_seconds": 0.784,
+        "checked_count": 60,
+        "metrics": {
+          "http_calls": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "usage_responses": 0,
+          "http_errors": 0
+        }
+      },
+      {
+        "number": 23,
+        "repeat": 1,
+        "elapsed_seconds": 42.569,
+        "checked_count": 60,
+        "metrics": {
+          "http_calls": 65,
+          "prompt_tokens": 137375,
+          "completion_tokens": 7276,
+          "usage_responses": 65,
+          "http_errors": 0
+        }
+      }
+    ],
+    "final_music_warm": {
+      "elapsed_seconds": 0.508,
+      "checked_count": 60,
+      "metrics": {
+        "http_calls": 0,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "usage_responses": 0,
+        "http_errors": 0
+      }
+    },
+    "tradeoff": "Previously one batch score call; now at most one score call per eligible uncached game, plus bounded repair. Fixed overall request budgets may leave fewer candidates checked in an initial broad search. Repeated broad searches can still use credits while unverified candidates remain."
+  },
+  "remaining": [
+    "Post-change visual browser verification is blocked: Computer Use could not determine the current browser URL safely after the original window disappeared. API/history verification passed; visual number/bar/history interaction is not claimed complete.",
+    "Paraphrase 104 no longer raises the intent error, but Return Of The Obra Dinn is at retrieval rank 147 in the last test and is outside the candidate pool. Final result recall remains unresolved for this long query.",
+    "Paraphrase 105 successfully retrieves Outer Wilds after expansion repair.",
+    "Scores can be equal when evidence is equivalent. Source/model/policy changes or reevaluation after cache expiry may change scores. Prior saved recommendation logs retain their original scores.",
+    "Human review of every returned game and all 1,188 games is not complete."
+  ]
+}

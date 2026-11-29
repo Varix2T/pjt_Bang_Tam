@@ -1,0 +1,361 @@
+{
+  "search_code_sha256": "8c2413ca7bb18b404c4993e44093a13ac2f3b6fa1eed801342e7ad19cfcf7125",
+  "caseset_version": "2026-11-26-v4",
+  "caseset_sha256": "d584b009487503ed16fbd9f3eaf6583a7d93e8391b5b1683f42b14c69b5d166e",
+  "created_at_utc": "20261125T152313_391378Z",
+  "engine": "semantic",
+  "actual_search": false,
+  "limit": 5,
+  "max_candidates": 10,
+  "model": "gpt-4o-mini",
+  "audit_model": "gpt-4o",
+  "intent_model": "gpt-4o",
+  "llm_enabled": true,
+  "database_game_count": 1188,
+  "records": [
+    {
+      "case": {
+        "number": 21,
+        "query": "박자에 맞춰 조작하는 리듬 게임",
+        "expected": [
+          167,
+          552,
+          947
+        ],
+        "forbidden": [
+          1,
+          2,
+          635,
+          559
+        ],
+        "expected_mode": "all",
+        "constraints": {},
+        "basis": "각 설명에 rhythm game 또는 박자에 맞춘 플레이 근거. 전투의 비유적 리듬은 제외."
+      },
+      "status": "READY",
+      "baseline_games": [
+        {
+          "game_id": 1,
+          "title": "Grand Theft Auto V",
+          "title_ko": "그랜드 테프트 오토 5",
+          "description": "Rockstar Games went bigger, since their previous installment of the series. You get the complicated and realistic world-building from Liberty City of GTA4 in the setting of lively and diverse Los Santos, from an old fan favorite GTA San Andreas. 561 different vehicles (including every transport you can operate) and the amount is rising with every update. \nSimultaneous storytelling from three unique perspectives: \nFollow Michael, ex-criminal living his life of leisure away from the past, Franklin, a kid that seeks the better future, and Trevor, the exact past Michael is trying to run away from. \nGTA Online will provide a lot of additional challenge even for the experienced players, coming fresh from the story mode. Now you will have other players around that can help you just as likely as ruin your mission. Every GTA mechanic up to date can be experienced by players through the unique customizable character, and community content paired with the leveling system tends to keep everyone busy and engaged.\n\nEspañol\nRockstar Games se hizo más grande desde su entrega anterior de la serie. Obtienes la construcción del mundo complicada y realista de Liberty City de GTA4 en el escenario de Los Santos, un viejo favorito de los fans, GTA San Andreas. 561 vehículos diferentes (incluidos todos los transportes que puede operar) y la cantidad aumenta con cada actualización.\nNarración simultánea desde tres perspectivas únicas:\nSigue a Michael, ex-criminal que vive su vida de ocio lejos del pasado, Franklin, un niño que busca un futuro mejor, y Trevor, el pasado exacto del que Michael está tratando de huir.\nGTA Online proporcionará muchos desafíos adicionales incluso para los jugadores experimentados, recién llegados del modo historia. Ahora tendrás otros jugadores cerca que pueden ayudarte con la misma probabilidad que arruinar tu misión. Los jugadores pueden experimentar todas las mecánicas de GTA actualizadas a través del personaje personalizable único, y el contenido de la comunidad combinado con el sistema de nivelación tiende a mantener a todos ocupados y comprometidos.",
+          "description_ko": "록스타 게임즈는 전작보다 한층 더 거대한 규모로 돌아왔다. GTA4의 리버티 시티가 보여준 복잡하고 사실적인 세계 묘사를, 팬들이 사랑한 GTA 산 안드레아스의 무대였던 활기차고 다채로운 로스 산토스에 그대로 녹여냈다. 운전 가능한 모든 탈것을 포함해 561종의 차량이 등장하며, 그 수는 업데이트마다 계속 늘어나고 있다.\n세 명의 개성 있는 인물의 시점이 동시에 교차하며 이야기가 전개된다. 과거에서 벗어나 한가로운 삶을 즐기는 전직 범죄자 마이클, 더 나은 미래를 꿈꾸는 청년 프랭클린, 그리고 마이클이 도망치려 했던 바로 그 과거 그 자체인 트레버를 따라가게 된다.\nGTA 온라인은 스토리 모드를 막 끝낸 노련한 플레이어에게도 만만치 않은 도전을 안겨준다. 이제 주변의 다른 플레이어들은 당신을 도와줄 수도, 임무를 망쳐버릴 수도 있다. 개성 있게 꾸밀 수 있는 캐릭터를 통해 최신 GTA의 모든 시스템을 경험할 수 있으며, 커뮤니티 콘텐츠와 레벨링 시스템이 어우러져 누구나 끊임없이 빠져들게 만든다.",
+          "final_price": "36790.00",
+          "price_updated_at": null,
+          "is_singleplayer": true,
+          "is_multiplayer": true,
+          "is_coop": true,
+          "is_korean": false
+        },
+        {
+          "game_id": 2,
+          "title": "The Witcher 3: Wild Hunt",
+          "title_ko": "더 위쳐 3: 와일드 헌트",
+          "description": "The third game in a series, it holds nothing back from the player. Open world adventures of the renowned monster slayer Geralt of Rivia are now even on a larger scale. Following the source material more accurately, this time Geralt is trying to find the child of the prophecy, Ciri while making a quick coin from various contracts on the side. Great attention to the world building above all creates an immersive story, where your decisions will shape the world around you.\n\nCD Project Red are infamous for the amount of work they put into their games, and it shows, because aside from classic third-person action RPG base game they provided 2 massive DLCs with unique questlines and 16 smaller DLCs, containing extra quests and items.\n\nPlayers praise the game for its atmosphere and a wide open world that finds the balance between fantasy elements and realistic and believable mechanics, and the game deserved numerous awards for every aspect of the game, from music to direction.",
+          "description_ko": "시리즈의 세 번째 작품인 본작은 플레이어에게 모든 것을 아낌없이 쏟아붓는다. 전설적인 몬스터 사냥꾼 리비아의 게롤트가 펼치는 오픈 월드 모험은 이제 더욱 거대한 규모로 펼쳐진다. 원작 소설을 한층 충실히 따르는 이번 이야기에서 게롤트는 예언의 아이 시리를 찾아 나서는 한편, 틈틈이 다양한 의뢰를 받아 손쉽게 돈벌이를 한다. 무엇보다 정교한 세계 구축에 쏟은 공이 몰입감 넘치는 이야기를 만들어내며, 당신의 선택이 주변 세계를 빚어 나간다.\nCD 프로젝트 레드는 자신들의 게임에 쏟아붓는 엄청난 노력으로 정평이 나 있는데, 본작이 그 증거다. 정통 3인칭 액션 RPG 본편 외에도 독자적인 퀘스트 라인을 갖춘 두 개의 대형 DLC와, 추가 퀘스트 및 아이템을 담은 16개의 소형 DLC를 함께 제공했다.\n플레이어들은 판타지 요소와 사실적이고 설득력 있는 시스템 사이에서 절묘한 균형을 잡아낸 광활한 오픈 월드와 그 분위기에 찬사를 보냈으며, 본작은 음악부터 연출에 이르기까지 모든 면에서 수많은 상을 받을 만한 자격이 있었다.",
+          "final_price": "3480.00",
+          "price_updated_at": null,
+          "is_singleplayer": true,
+          "is_multiplayer": false,
+          "is_coop": false,
+          "is_korean": false
+        },
+        {
+          "game_id": 167,
+          "title": "AudioSurf",
+          "title_ko": "오디오서프",
+          "description": "Audiosurf is a puzzle rhythm game developed by Invisible Handlebar. \n\nPlayers control a levitating vehicle and race it down a multi-colored highway. The players have to collect colored blocks known as \"cars\" and form clusters of three or more blocks of the same color. Hot colors such as red or orange get the player more points than cold ones such as blue or purple. The more clusters formed - the more score the player gets. Players are also awarded different bonuses depending on how did they complete the race. Players are also awarded one of the medals: bronze, silver or gold based on the selected difficulty.\n\nPlayers are free to choose one of 14 different vehicles to use. Each vehicle belongs to one of the three difficulty groups and has unique abilities. Using different vehicles may change the gameplay drastically.\n\nThe main feature of Audiosurf is the synchronization of the track, traffic pattern, and color with the song you choose. The song dynamics affect the track elevation (in case of a song build-up for example).\n\nOn launch, the game featured the soundtrack from Valve's The Orange Box and songs from independent artists. Players can also choose any track saved on their PC.",
+          "description_ko": "Audiosurf는 Invisible Handlebar가 개발한 퍼즐 리듬 게임입니다.\n플레이어는 공중에 떠 있는 차량을 조종해 여러 색으로 이루어진 도로를 질주합니다. '카'라고 불리는 색깔 블록을 모아 같은 색 블록을 세 개 이상 묶어야 합니다. 빨강이나 주황 같은 따뜻한 색은 파랑이나 보라 같은 차가운 색보다 더 많은 점수를 줍니다. 더 많은 묶음을 만들수록 더 높은 점수를 얻습니다. 또한 레이스를 어떻게 완주했느냐에 따라 다양한 보너스가 주어집니다. 선택한 난이도에 따라 동, 은, 금 중 하나의 메달도 받게 됩니다.\n플레이어는 14가지 차량 중 하나를 자유롭게 선택할 수 있습니다. 각 차량은 세 가지 난이도 그룹 중 하나에 속하며 고유한 능력을 지닙니다. 다른 차량을 사용하면 게임플레이가 크게 달라질 수 있습니다.\nAudiosurf의 핵심 특징은 선택한 곡에 맞춰 트랙, 교통 패턴, 색이 동기화된다는 점입니다. 곡의 흐름은 트랙의 고저에 영향을 줍니다(예를 들어 곡이 점점 고조될 때처럼).\n출시 당시 게임에는 Valve의 The Orange Box 사운드트랙과 독립 아티스트들의 곡이 수록되어 있었습니다. 플레이어는 자신의 PC에 저장된 어떤 곡이든 선택할 수도 있습니다.",
+          "final_price": "11000.00",
+          "price_updated_at": null,
+          "is_singleplayer": true,
+          "is_multiplayer": true,
+          "is_coop": true,
+          "is_korean": false
+        },
+        {
+          "game_id": 552,
+          "title": "Crypt of the NecroDancer",
+          "title_ko": "크립트 오브 더 네크로댄서",
+          "description": "Crypt of the NecroDancer is an indie roguelike game developed by Brace Yourself Games.\n\nYou control Cadence, who looks for her missing father. During the search, she falls into a crypt, where the NecroDancer steals Cadence's heart. Cadence can't do anything without following the music's beat and has to find both her heart and her father.\n\nCrypt of the NecroDancer can be played with a dance pad, a gamepad or a keyboard. Having the Protagonists able to do anything only as the music beats makes the Crypt of the NecroDancer a rhythm roguelike game. Movement, attacking and using your items has to be planned in advance, as the player can't do anything between the beats. If the player misses the beat, no actual harm to the character is done, yet the scoring multiplier resets. The players set out to explore a procedurally generated underground dungeon. \n\nThe players can find new weapons, items, and equipment during the exploration of the dungeon. Your inventory is managed by the game. As in most roguelike games, your inventory is lost on death, yet any diamonds the players find still persists. On death, the players return to a game lobby, where they can buy permanent upgrades.",
+          "description_ko": "Crypt of the NecroDancer는 Brace Yourself Games에서 개발한 인디 로그라이크 게임입니다.\n\n당신은 실종된 아버지를 찾는 케이던스를 조종합니다. 수색하는 동안 그녀는 NecroDancer가 Cadence의 심장을 훔치는 지하실에 빠집니다. 케이던스는 음악의 비트를 따르지 않고는 아무것도 할 수 없으며 자신의 마음과 아버지를 모두 찾아야 합니다.\n\nCrypt of the NecroDancer는 댄스 패드, 게임 패드 또는 키보드를 사용하여 플레이할 수 있습니다. Crypt of the NecroDancer는 음악이 흐르는 동안에만 주인공이 무엇이든 할 수 있도록 함으로써 리듬 로그라이크 게임이 되었습니다. 플레이어는 비트 사이에 아무것도 할 수 없으므로 이동, 공격 및 아이템 사용을 미리 계획해야 합니다. 플레이어가 비트를 놓치면 캐릭터에게 실제로 해를 끼치지는 않지만 점수 배율은 재설정됩니다. 플레이어는 절차적으로 생성된 지하 던전을 탐험하기 시작했습니다. \n\n플레이어는 던전을 탐험하는 동안 새로운 무기, 아이템, 장비를 찾을 수 있습니다. 귀하의 인벤토리는 게임에 의해 관리됩니다. 대부분의 로그라이크 게임과 마찬가지로 사망 시 인벤토리는 사라지지만 플레이어가 찾은 다이아몬드는 여전히 남아 있습니다. 플레이어가 사망하면 플레이어는 게임 로비로 돌아가 영구 업그레이드를 구매할 수 있습니다.",
+          "final_price": "3300.00",
+          "price_updated_at": null,
+          "is_singleplayer": true,
+          "is_multiplayer": false,
+          "is_coop": true,
+          "is_korean": false
+        },
+        {
+          "game_id": 559,
+          "title": "Superhot: Mind Control Delete",
+          "title_ko": "슈퍼핫: 마인드 컨트롤 딜리트",
+          "description": "MIND CONTROL DELETE is a standalone expansion set in the SUPERHOT universe. It’s designed as a rogue-like twist on the linear nature of the original SUPERHOT. In it’s well proven genre-defining format, SUPERHOT: MIND CONTROL DELETE distills and expands on the same intoxicating rhythm of slow motion combat.\nThe game will force you through dozens of increasingly difficult time-moves-only-when-you-move gameplay challenges. Each challenge will make you more powerful and bring you closer to deciphering the secrets hidden from you by the system. As you unlock powerful abilities and gain access to new playable characters, so will your enemies grow stronger, smarter and more desperate to stop you.\nCome and join the fray. Play in Early Access. Let the system learn from you.SUPERHOT rogue-like expansion early access hype! What to expect now?\nWe’re still a good 9-12 months away from a full release, so please don’t forget that this is nowhere close to a complete, satisfying experience just yet. The current build of MIND CONTROL DELETE is the first time we’re inviting you to check out a few of the brand new gameplay systems that are going to be central to the game:\nFirst 2 playable MINDS, each with it’s own unique ability and gameplay modifiers\nA kaleidoscope of the first dozen new gameplay levels that mix into the first few dozen combat challenges\nNew animation and AI systems to drive new weapons, abilities, and enemy types\nHitpoint system and power-up store to give you that extra oompf needed to crush your enemies and see them driven before you\nProcedural rogue-like run generation baked into the core gameplay loop, enabling us to tell longer, more complex stories and deliver tons more of satisfying skill-based gameplay\nBeware though - this is an extremely early, bleeding-edge version of most of those systems. The limitations for this early access build are not for the faint of heart:\nNo story whatsoever - we don’t want to spoil too much too quickly so this and the next few updates will be all about gameplay features\nNo advanced power-ups or new enemy types enabled yet - we want to establish and test the balance of vanilla gameplay in this build, waiting to sprinkle in gamebreaking modifiers and new foes to beat up until future updates\nNo replay or point system - easy bragging about your insane skills will need to wait\nAbsolutely no hidden menu minigames yet - we have so many new cool ones coming out super soon tho <3\nIf you’re not looking for an incomplete game that’s in constant flux and relies on your feedback and creativity to expand, or if you’d rather just play a finished experience that’s guaranteed to challenge and satisfy you and your deepest power fantasies, then we totally recommend you should wait until MIND CONTROL DELETE is out of early access.\nHowever, if you’re super brave and want to help guide the development in its earliest stages, then go ahead - join us, and get your name in the credits!Why are you putting MIND CONTROL DELETE in early access in the first place tho?\nWe released the original SUPERHOT in February 2016 after nearly two years of intense creative crunch. The amazing support during the development from our Kickstarter backers and the exhilarating reaction we got from you once the game released was simply mind blowing.\nWith morale at an all-time high, we immediately jumped into a flurry of prototyping and refining gameplay and story concepts that we weren’t able to fit into the original game. We tested and put a bunch of them to work in virtual reality, and after releasing SUPERHOT VR to even more outstanding support from you guys, we finally had a road map for the first non-VR expansion ironed out in December 2016. In our usual no-compromise approach to design, we made that roadmap way more ambitious than originally anticipated and we decided to make the expansion a fully standalone game, allowing us to rewrite and reimagine all of our major gameplay systems.\nThe single most important strength of the original SUPERHOT was the amazing involvement of tens of thousands of creative alpha and beta testers that helped us shape and balance the game and drove us to pursue zero compromises in design. After over a year of work on MIND CONTROL DELETE, we’re now ready to start this adventure together again. We’re inviting you to jump in and co-create the game with us. Talk to us, work with us, and let’s build the build the biggest SUPERHOT yet together.What’s the price tag on this? Is this that free DLC you were talking about?\nYup! Way bigger than the usual free DLC though, so it'll take a bit longer to release. If you own the original SUPERHOT on Steam now or buy it while MIND CONTROL DELETE is still in Early Access, you’ll get the full expansion for free once it’s finished and released.\nHowever if you can’t wait to work with us, and you feel like bravely facing rough edges and helping shape the game as it develops, then we’ll be thrilled to have you sign your name to a piece of SUPERHOT history and join us in Early Access right now.\nOnce MIND CONTROL DELETE releases in earnest, it will be priced same as the other SUPERHOT games for everyone who’s still new to the franchise.FAQ\nShould I buy MIND CONTROL DELETE if I haven’t played the original SUPERHOT?\nNot right now. The game will be a totally standalone experience in a few updates, but the lack of clear structure and story right now would be confusing for newcomers. Definitely get the original SUPERHOT though. It’s lots of fun.\nWhat’s the update roadmap?\nWe’re new to Early Access, but we’re hoping to use your feedback and collaboration to drive and guide the development. We have a bunch of large features already in the pipeline that we’ll be dropping on livestream updates every few weeks, starting with the first major content update dropping in January, and following with balance and feature updates released on a monthly / bi-monthly schedule.\nI really want X in the game, how do I make you want to do X too?\nThe discussions around the game are taking place on Steam Community, Discord and Reddit groups. Join us, make yourself heard, and rally up your fellow players. We’ll tap into your creative hivemind. We’ll put your ideas into life.\nYour mind will make the system stronger. You will be ONE OF US.",
+          "description_ko": "MIND Control DELETE는 SUPERHOT 세계의 독립형 확장 세트입니다. 이는 원래 SUPERHOT의 선형 특성을 로그라이크 방식으로 비틀어 디자인했습니다. 장르를 정의하는 형식으로 잘 입증된 SUPERHOT: MIND Control DELETE는 슬로우 모션 전투의 중독성 있는 리듬을 정제하고 확장합니다.\n이 게임은 점점 더 어려워지는 수십 가지의 시간 이동-이동할 때만 이동하는 게임플레이 과제를 통해 여러분을 강제할 것입니다. 각각의 도전은 당신을 더욱 강력하게 만들고 시스템에 의해 당신에게 숨겨진 비밀을 해독하는 데 더 가까이 다가갈 수 있게 해줄 것입니다. 강력한 능력을 잠금 해제하고 새로운 플레이 가능한 캐릭터에 접근할 수 있게 되면 적들도 더욱 강해지고 똑똑해지며 필사적으로 당신을 막으려 할 것입니다.\n와서 전투에 참여하세요. 앞서 해보기로 플레이하세요. 시스템이 당신에게서 배우게 하세요. SUPERHOT 로그라이크 확장팩 조기 액세스 대박! 이제 무엇을 기대해야 할까요?\n정식 출시까지는 아직 9~12개월 정도 남았으므로 아직은 완전하고 만족스러운 경험에 가깝지 않다는 점을 잊지 마세요. MIND Control DELETE의 현재 빌드는 게임의 중심이 될 몇 가지 새로운 게임 플레이 시스템을 확인하도록 여러분을 초대하는 첫 번째 빌드입니다.\n처음 2개의 플레이 가능한 MINDS는 각각 고유한 능력과 게임플레이 수정자를 가지고 있습니다.\n처음 수십 개의 전투 챌린지에 혼합된 처음 12개의 새로운 게임플레이 레벨을 보여주는 만화경\n새로운 무기, 능력, 적 유형을 구동하는 새로운 애니메이션 및 AI 시스템\n적을 분쇄하고 그들이 당신보다 먼저 몰리는 것을 보는 데 필요한 추가 능력을 제공하는 히트 포인트 시스템과 파워업 스토어\n핵심 게임플레이 루프에 포함된 절차적 로그라이크 실행 생성을 통해 더 길고 복잡한 스토리를 전달하고 훨씬 더 만족스러운 기술 기반 게임플레이를 제공할 수 있습니다.\n하지만 주의하세요. 이는 대부분의 시스템에 대한 극히 초기의 최첨단 버전입니다. 이 초기 액세스 빌드의 제한 사항은 마음이 약한 사람들을 위한 것이 아닙니다.\n어떤 이야기도 없습니다. 너무 빨리 스포일러를 하고 싶지 않으므로 이번 업데이트와 다음 몇 가지 업데이트는 게임플레이 기능에 관한 것입니다.\n아직 고급 파워업이나 새로운 적 유형이 활성화되지 않았습니다. 우리는 이 빌드에서 바닐라 게임플레이의 균형을 확립하고 테스트하고, 향후 업데이트까지 게임을 깨뜨릴 수 있는 수정자와 새로운 적들을 뿌리기를 기다리고 있습니다.\n리플레이나 포인트 시스템이 없습니다. 당신의 미친 기술을 쉽게 자랑하려면 기다려야 합니다.\n아직 숨겨진 메뉴 미니게임은 전혀 없습니다. 곧 새롭고 멋진 미니게임이 많이 나올 예정입니다. <3\n끊임없이 변화하고 피드백과 창의성에 의존하여 확장하는 불완전한 게임을 찾고 있지 않거나, 도전과 만족이 보장되고 가장 깊은 파워 판타지를 만족시킬 수 있는 완성된 경험을 플레이하고 싶다면 MIND Control DELETE의 조기 액세스가 종료될 때까지 기다리는 것이 좋습니다.\n하지만, 당신이 매우 용감하고 초기 단계에서 개발을 안내하는 데 도움을 주고 싶다면 계속해서 진행하십시오. 우리와 함께하여 크레딧에 이름을 올리십시오! 애초에 MIND Control DELETE를 조기 액세스에 포함시키는 이유는 무엇입니까?\n우리는 거의 2년 동안의 강렬한 크리에이티브 크런치 끝에 2016년 2월에 원본 SUPERHOT을 출시했습니다. 개발 과정에서 Kickstarter 후원자들이 보여준 놀라운 지원과 게임이 출시된 후 여러분으로부터 받은 짜릿한 반응은 정말 놀라웠습니다.\n사상 최고 수준의 사기를 갖고 우리는 즉시 프로토타입을 제작하고 원래 게임에 맞출 수 없었던 게임플레이와 스토리 컨셉을 다듬는 작업에 뛰어들었습니다. 우리는 여러 가지를 가상 현실에서 테스트하고 적용했으며 여러분의 더욱 뛰어난 지원을 받아 SUPERHOT VR을 출시한 후 마침내 2016년 12월에 첫 번째 비 VR 확장팩에 대한 로드맵을 마련했습니다. 타협하지 않는 디자인 접근 방식으로 우리는 로드맵을 원래 예상보다 훨씬 더 야심차게 만들었고 확장팩을 완전히 독립형 게임으로 만들기로 결정하여 모든 주요 게임 플레이 시스템을 다시 작성하고 재구성할 수 있었습니다.\n오리지널 SUPERHOT의 가장 중요한 강점은 수만 명의 창의적인 알파 및 베타 테스터가 참여했다는 것입니다. 이는 우리가 게임을 형성하고 균형을 맞추는 데 도움을 주었으며 디자인에서 타협 없는 방향을 추구하도록 이끌었습니다. MIND Control DELETE에 대한 1년 이상의 작업 끝에 이제 우리는 이 모험을 다시 함께 시작할 준비가 되었습니다. 우리와 함께 게임을 공동 제작할 수 있도록 여러분을 초대합니다. 우리와 대화하고 협력하여 역대 최대 규모의 SUPERHOT 빌드를 함께 만들어 봅시다. 가격표는 얼마입니까? 이게 당신이 말하던 무료 DLC인가요?\n예! 하지만 일반적인 무료 DLC보다 훨씬 크기 때문에 출시하는 데 시간이 조금 더 걸립니다. 지금 Steam에서 오리지널 SUPERHOT을 소유하고 있거나 MIND Control DELETE가 아직 앞서 해보기 단계에 있는 동안 구매한 경우, 확장팩이 완성되어 출시되면 전체 확장팩을 무료로 받을 수 있습니다.\n그러나 우리와 함께 일하고 싶고, 어려운 상황에 용감하게 맞서고 게임이 발전하는 과정에 도움을 주고 싶다면 지금 바로 SUPERHOT 역사의 한 부분에 이름을 서명하고 앞서 해보기에 참여하게 되어 기쁩니다.\nMIND Control DELETE가 본격적으로 출시되면 아직 프랜차이즈를 처음 접하는 모든 사람들을 위해 다른 SUPERHOT 게임과 동일한 가격이 책정될 것입니다.FAQ\n오리지널 SUPERHOT을 플레이해 본 적이 없다면 MIND Control DELETE를 구매해야 합니까?\n지금은 아닙니다. 이 게임은 몇 번의 업데이트를 통해 완전히 독립형 경험이 될 것이지만 현재 명확한 구조와 스토리가 부족하여 신규 사용자에게는 혼란스러울 것입니다. 그래도 원본 SUPERHOT을 꼭 구입하세요. 정말 재미있어요.\n업데이트 로드맵은 무엇입니까?\n저희는 Early Access를 처음 접하지만 여러분의 피드백과 협력을 통해 개발을 추진하고 안내할 수 있기를 바랍니다. 우리는 이미 1월에 출시되는 첫 번째 주요 콘텐츠 업데이트를 시작으로 월간/격월 일정으로 출시되는 밸런스 및 기능 업데이트를 포함하여 몇 주마다 실시간 스트리밍 업데이트를 통해 출시할 대규모 기능을 이미 파이프라인에 보유하고 있습니다.\n나는 게임에서 X를 정말 원합니다. 어떻게 하면 당신도 X를 하고 싶게 만들 수 있나요?\n게임에 대한 토론은 Steam Community, Discord 및 Reddit 그룹에서 진행됩니다. 우리와 함께 자신의 목소리를 내고 동료 플레이어를 모으십시오. 우리는 당신의 창의적인 하이브마인드를 활용할 것입니다. 여러분의 아이디어를 현실로 만들어드리겠습니다.\n당신의 마음은 시스템을 더욱 강하게 만들 것입니다. 당신은 우리 중 하나가 될 것입니다..",
+          "final_price": "25000.00",
+          "price_updated_at": null,
+          "is_singleplayer": true,
+          "is_multiplayer": false,
+          "is_coop": false,
+          "is_korean": false
+        },
+        {
+          "game_id": 635,
+          "title": "Kane & Lynch 2: Dog Days",
+          "title_ko": "케인 & 린치 2: 도그 데이즈",
+          "description": "One could call Kane & Lynch 2: Dog Days a modern art project and be correct. Dog Days is the continuation of infamous Kane & Lynch: Dead Men. This time the player controls Lynch - a psychopath who now lives in Hong-Kong with his love Xiu. Kane, the protagonist of the first game, comes to Hong-Kong in hopes to get some money by smuggling guns to Africa together with Lynch, but at the very beginning of the game Lynch decides to do a little job with local mafia and Kane accidentally shoots a girlfriend of influential mafia person and everyone, starting with local hooligans, police and then military turns against the two. \nKane & Lynch: Dog Days differs from all the other third person shooters by its original visual style and presentation. Everything what player sees is filtered by lo-fi visual effects and so everything looks like filmed with an old and cheap digital photo camera. The screen is shaking all the time, censuring wounds of shot enemies, colors of screen drastically changes when Lynch is wounded. The rhythm of the game is insanely quick to the point where it gets surreal.",
+          "description_ko": "Kane & Lynch 2: Dog Days를 현대 미술 프로젝트라고 부를 수도 있고 정확할 수도 있습니다. Dog Days는 악명 높은 Kane & Lynch: Dead Men의 연속입니다. 이번에는 플레이어가 사랑하는 Xiu와 함께 홍콩에 살고 있는 정신병자 Lynch를 제어합니다. 첫 번째 게임의 주인공 케인은 린치와 함께 아프리카에 총을 밀수해 돈을 벌기 위해 홍콩으로 왔지만, 게임 초반 린치는 지역 마피아와 작은 일을 하기로 결심하고 케인은 우연히 영향력 있는 마피아 인물의 여자친구에게 총을 쏜다. \nKane & Lynch: Dog Days는 독창적인 시각적 스타일과 표현 면에서 다른 모든 3인칭 슈팅 게임과 다릅니다. 플레이어가 보는 모든 것은 lo-fi 시각 효과로 필터링되므로 모든 것이 오래되고 값싼 디지털 사진 카메라로 촬영한 것처럼 보입니다. 화면은 계속 흔들리고, 총에 맞은 적의 상처를 확인하며, 린치가 부상당하면 화면의 색이 급격하게 변합니다. 게임의 리듬은 초현실적일 정도로 빠릅니다.",
+          "final_price": "10500.00",
+          "price_updated_at": null,
+          "is_singleplayer": true,
+          "is_multiplayer": true,
+          "is_coop": true,
+          "is_korean": false
+        },
+        {
+          "game_id": 947,
+          "title": "Beat Saber",
+          "title_ko": "비트 세이버",
+          "description": "Beat Saber is a unique VR rhythm game where your goal is to slash the beats (represented by small cubes) as they are coming at you. Every beat indicates which saber you need to use and also the direction you need to match.  All the music is composed to perfectly fit the hand made levels. Our goal is to make players almost dance while cutting the cubes and avoiding obstacles. Each cut is strongly supported by great sound and visual effects to emphasise the rhythm. It features unique gameplay with a great feel - Beat Saber combines the satisfying feeling of cutting with emergent perception of rhythm.\nHandcrafted levels & music - All the basic levels and music in the game will be handcrafted to emphasise the music rhythm. The results are incomparable to similar games with generated content.\nGame accessibility - Anyone can understand basic game principles and play the game in just a few seconds.",
+          "description_ko": "Beat Saber는 비트(작은 큐브로 표시됨)가 다가오는 것을 쳐부수는 것이 목표인 독특한 VR 리듬 게임입니다. 모든 비트는 어떤 세이버를 사용해야 하는지, 그리고 일치시켜야 하는 방향을 나타냅니다.  모든 음악은 손으로 만든 레벨에 완벽하게 맞도록 구성되었습니다. 우리의 목표는 플레이어가 큐브를 자르고 장애물을 피하면서 거의 춤을 추게 만드는 것입니다. 각 컷은 리듬을 강조하기 위해 훌륭한 사운드와 시각적 효과로 강력하게 지원됩니다. 뛰어난 느낌을 지닌 독특한 게임 플레이가 특징입니다. Beat Saber는 만족스러운 커팅 느낌과 리듬에 대한 새로운 인식을 결합합니다.\n손으로 제작한 레벨 및 음악 - 게임의 모든 기본 레벨과 음악은 음악 리듬을 강조하기 위해 손으로 제작됩니다. 결과는 생성된 콘텐츠가 있는 유사한 게임과 비교할 수 없습니다.\n게임 접근성 - 누구나 단 몇 초만에 기본적인 게임 원리를 이해하고 게임을 플레이할 수 있습니다.",
+          "final_price": "32000.00",
+          "price_updated_at": null,
+          "is_singleplayer": true,
+          "is_multiplayer": false,
+          "is_coop": false,
+          "is_korean": false
+        }
+      ]
+    },
+    {
+      "case": {
+        "number": 22,
+        "query": "음악이 핵심 플레이인 게임",
+        "expected": [
+          167,
+          552,
+          947
+        ],
+        "forbidden": [
+          1,
+          2,
+          635,
+          559
+        ],
+        "expected_mode": "all",
+        "constraints": {},
+        "basis": "음악과 입력 또는 트랙 생성이 연결된 게임. OST 존재나 명성만으로는 핵심 플레이가 아니다."
+      },
+      "status": "READY",
+      "baseline_games": [
+        {
+          "game_id": 1,
+          "title": "Grand Theft Auto V",
+          "title_ko": "그랜드 테프트 오토 5",
+          "description": "Rockstar Games went bigger, since their previous installment of the series. You get the complicated and realistic world-building from Liberty City of GTA4 in the setting of lively and diverse Los Santos, from an old fan favorite GTA San Andreas. 561 different vehicles (including every transport you can operate) and the amount is rising with every update. \nSimultaneous storytelling from three unique perspectives: \nFollow Michael, ex-criminal living his life of leisure away from the past, Franklin, a kid that seeks the better future, and Trevor, the exact past Michael is trying to run away from. \nGTA Online will provide a lot of additional challenge even for the experienced players, coming fresh from the story mode. Now you will have other players around that can help you just as likely as ruin your mission. Every GTA mechanic up to date can be experienced by players through the unique customizable character, and community content paired with the leveling system tends to keep everyone busy and engaged.\n\nEspañol\nRockstar Games se hizo más grande desde su entrega anterior de la serie. Obtienes la construcción del mundo complicada y realista de Liberty City de GTA4 en el escenario de Los Santos, un viejo favorito de los fans, GTA San Andreas. 561 vehículos diferentes (incluidos todos los transportes que puede operar) y la cantidad aumenta con cada actualización.\nNarración simultánea desde tres perspectivas únicas:\nSigue a Michael, ex-criminal que vive su vida de ocio lejos del pasado, Franklin, un niño que busca un futuro mejor, y Trevor, el pasado exacto del que Michael está tratando de huir.\nGTA Online proporcionará muchos desafíos adicionales incluso para los jugadores experimentados, recién llegados del modo historia. Ahora tendrás otros jugadores cerca que pueden ayudarte con la misma probabilidad que arruinar tu misión. Los jugadores pueden experimentar todas las mecánicas de GTA actualizadas a través del personaje personalizable único, y el contenido de la comunidad combinado con el sistema de nivelación tiende a mantener a todos ocupados y comprometidos.",
+          "description_ko": "록스타 게임즈는 전작보다 한층 더 거대한 규모로 돌아왔다. GTA4의 리버티 시티가 보여준 복잡하고 사실적인 세계 묘사를, 팬들이 사랑한 GTA 산 안드레아스의 무대였던 활기차고 다채로운 로스 산토스에 그대로 녹여냈다. 운전 가능한 모든 탈것을 포함해 561종의 차량이 등장하며, 그 수는 업데이트마다 계속 늘어나고 있다.\n세 명의 개성 있는 인물의 시점이 동시에 교차하며 이야기가 전개된다. 과거에서 벗어나 한가로운 삶을 즐기는 전직 범죄자 마이클, 더 나은 미래를 꿈꾸는 청년 프랭클린, 그리고 마이클이 도망치려 했던 바로 그 과거 그 자체인 트레버를 따라가게 된다.\nGTA 온라인은 스토리 모드를 막 끝낸 노련한 플레이어에게도 만만치 않은 도전을 안겨준다. 이제 주변의 다른 플레이어들은 당신을 도와줄 수도, 임무를 망쳐버릴 수도 있다. 개성 있게 꾸밀 수 있는 캐릭터를 통해 최신 GTA의 모든 시스템을 경험할 수 있으며, 커뮤니티 콘텐츠와 레벨링 시스템이 어우러져 누구나 끊임없이 빠져들게 만든다.",
+          "final_price": "36790.00",
+          "price_updated_at": null,
+          "is_singleplayer": true,
+          "is_multiplayer": true,
+          "is_coop": true,
+          "is_korean": false
+        },
+        {
+          "game_id": 2,
+          "title": "The Witcher 3: Wild Hunt",
+          "title_ko": "더 위쳐 3: 와일드 헌트",
+          "description": "The third game in a series, it holds nothing back from the player. Open world adventures of the renowned monster slayer Geralt of Rivia are now even on a larger scale. Following the source material more accurately, this time Geralt is trying to find the child of the prophecy, Ciri while making a quick coin from various contracts on the side. Great attention to the world building above all creates an immersive story, where your decisions will shape the world around you.\n\nCD Project Red are infamous for the amount of work they put into their games, and it shows, because aside from classic third-person action RPG base game they provided 2 massive DLCs with unique questlines and 16 smaller DLCs, containing extra quests and items.\n\nPlayers praise the game for its atmosphere and a wide open world that finds the balance between fantasy elements and realistic and believable mechanics, and the game deserved numerous awards for every aspect of the game, from music to direction.",
+          "description_ko": "시리즈의 세 번째 작품인 본작은 플레이어에게 모든 것을 아낌없이 쏟아붓는다. 전설적인 몬스터 사냥꾼 리비아의 게롤트가 펼치는 오픈 월드 모험은 이제 더욱 거대한 규모로 펼쳐진다. 원작 소설을 한층 충실히 따르는 이번 이야기에서 게롤트는 예언의 아이 시리를 찾아 나서는 한편, 틈틈이 다양한 의뢰를 받아 손쉽게 돈벌이를 한다. 무엇보다 정교한 세계 구축에 쏟은 공이 몰입감 넘치는 이야기를 만들어내며, 당신의 선택이 주변 세계를 빚어 나간다.\nCD 프로젝트 레드는 자신들의 게임에 쏟아붓는 엄청난 노력으로 정평이 나 있는데, 본작이 그 증거다. 정통 3인칭 액션 RPG 본편 외에도 독자적인 퀘스트 라인을 갖춘 두 개의 대형 DLC와, 추가 퀘스트 및 아이템을 담은 16개의 소형 DLC를 함께 제공했다.\n플레이어들은 판타지 요소와 사실적이고 설득력 있는 시스템 사이에서 절묘한 균형을 잡아낸 광활한 오픈 월드와 그 분위기에 찬사를 보냈으며, 본작은 음악부터 연출에 이르기까지 모든 면에서 수많은 상을 받을 만한 자격이 있었다.",
+          "final_price": "3480.00",
+          "price_updated_at": null,
+          "is_singleplayer": true,
+          "is_multiplayer": false,
+          "is_coop": false,
+          "is_korean": false
+        },
+        {
+          "game_id": 167,
+          "title": "AudioSurf",
+          "title_ko": "오디오서프",
+          "description": "Audiosurf is a puzzle rhythm game developed by Invisible Handlebar. \n\nPlayers control a levitating vehicle and race it down a multi-colored highway. The players have to collect colored blocks known as \"cars\" and form clusters of three or more blocks of the same color. Hot colors such as red or orange get the player more points than cold ones such as blue or purple. The more clusters formed - the more score the player gets. Players are also awarded different bonuses depending on how did they complete the race. Players are also awarded one of the medals: bronze, silver or gold based on the selected difficulty.\n\nPlayers are free to choose one of 14 different vehicles to use. Each vehicle belongs to one of the three difficulty groups and has unique abilities. Using different vehicles may change the gameplay drastically.\n\nThe main feature of Audiosurf is the synchronization of the track, traffic pattern, and color with the song you choose. The song dynamics affect the track elevation (in case of a song build-up for example).\n\nOn launch, the game featured the soundtrack from Valve's The Orange Box and songs from independent artists. Players can also choose any track saved on their PC.",
+          "description_ko": "Audiosurf는 Invisible Handlebar가 개발한 퍼즐 리듬 게임입니다.\n플레이어는 공중에 떠 있는 차량을 조종해 여러 색으로 이루어진 도로를 질주합니다. '카'라고 불리는 색깔 블록을 모아 같은 색 블록을 세 개 이상 묶어야 합니다. 빨강이나 주황 같은 따뜻한 색은 파랑이나 보라 같은 차가운 색보다 더 많은 점수를 줍니다. 더 많은 묶음을 만들수록 더 높은 점수를 얻습니다. 또한 레이스를 어떻게 완주했느냐에 따라 다양한 보너스가 주어집니다. 선택한 난이도에 따라 동, 은, 금 중 하나의 메달도 받게 됩니다.\n플레이어는 14가지 차량 중 하나를 자유롭게 선택할 수 있습니다. 각 차량은 세 가지 난이도 그룹 중 하나에 속하며 고유한 능력을 지닙니다. 다른 차량을 사용하면 게임플레이가 크게 달라질 수 있습니다.\nAudiosurf의 핵심 특징은 선택한 곡에 맞춰 트랙, 교통 패턴, 색이 동기화된다는 점입니다. 곡의 흐름은 트랙의 고저에 영향을 줍니다(예를 들어 곡이 점점 고조될 때처럼).\n출시 당시 게임에는 Valve의 The Orange Box 사운드트랙과 독립 아티스트들의 곡이 수록되어 있었습니다. 플레이어는 자신의 PC에 저장된 어떤 곡이든 선택할 수도 있습니다.",
+          "final_price": "11000.00",
+          "price_updated_at": null,
+          "is_singleplayer": true,
+          "is_multiplayer": true,
+          "is_coop": true,
+          "is_korean": false
+        },
+        {
+          "game_id": 552,
+          "title": "Crypt of the NecroDancer",
+          "title_ko": "크립트 오브 더 네크로댄서",
+          "description": "Crypt of the NecroDancer is an indie roguelike game developed by Brace Yourself Games.\n\nYou control Cadence, who looks for her missing father. During the search, she falls into a crypt, where the NecroDancer steals Cadence's heart. Cadence can't do anything without following the music's beat and has to find both her heart and her father.\n\nCrypt of the NecroDancer can be played with a dance pad, a gamepad or a keyboard. Having the Protagonists able to do anything only as the music beats makes the Crypt of the NecroDancer a rhythm roguelike game. Movement, attacking and using your items has to be planned in advance, as the player can't do anything between the beats. If the player misses the beat, no actual harm to the character is done, yet the scoring multiplier resets. The players set out to explore a procedurally generated underground dungeon. \n\nThe players can find new weapons, items, and equipment during the exploration of the dungeon. Your inventory is managed by the game. As in most roguelike games, your inventory is lost on death, yet any diamonds the players find still persists. On death, the players return to a game lobby, where they can buy permanent upgrades.",
+          "description_ko": "Crypt of the NecroDancer는 Brace Yourself Games에서 개발한 인디 로그라이크 게임입니다.\n\n당신은 실종된 아버지를 찾는 케이던스를 조종합니다. 수색하는 동안 그녀는 NecroDancer가 Cadence의 심장을 훔치는 지하실에 빠집니다. 케이던스는 음악의 비트를 따르지 않고는 아무것도 할 수 없으며 자신의 마음과 아버지를 모두 찾아야 합니다.\n\nCrypt of the NecroDancer는 댄스 패드, 게임 패드 또는 키보드를 사용하여 플레이할 수 있습니다. Crypt of the NecroDancer는 음악이 흐르는 동안에만 주인공이 무엇이든 할 수 있도록 함으로써 리듬 로그라이크 게임이 되었습니다. 플레이어는 비트 사이에 아무것도 할 수 없으므로 이동, 공격 및 아이템 사용을 미리 계획해야 합니다. 플레이어가 비트를 놓치면 캐릭터에게 실제로 해를 끼치지는 않지만 점수 배율은 재설정됩니다. 플레이어는 절차적으로 생성된 지하 던전을 탐험하기 시작했습니다. \n\n플레이어는 던전을 탐험하는 동안 새로운 무기, 아이템, 장비를 찾을 수 있습니다. 귀하의 인벤토리는 게임에 의해 관리됩니다. 대부분의 로그라이크 게임과 마찬가지로 사망 시 인벤토리는 사라지지만 플레이어가 찾은 다이아몬드는 여전히 남아 있습니다. 플레이어가 사망하면 플레이어는 게임 로비로 돌아가 영구 업그레이드를 구매할 수 있습니다.",
+          "final_price": "3300.00",
+          "price_updated_at": null,
+          "is_singleplayer": true,
+          "is_multiplayer": false,
+          "is_coop": true,
+          "is_korean": false
+        },
+        {
+          "game_id": 559,
+          "title": "Superhot: Mind Control Delete",
+          "title_ko": "슈퍼핫: 마인드 컨트롤 딜리트",
+          "description": "MIND CONTROL DELETE is a standalone expansion set in the SUPERHOT universe. It’s designed as a rogue-like twist on the linear nature of the original SUPERHOT. In it’s well proven genre-defining format, SUPERHOT: MIND CONTROL DELETE distills and expands on the same intoxicating rhythm of slow motion combat.\nThe game will force you through dozens of increasingly difficult time-moves-only-when-you-move gameplay challenges. Each challenge will make you more powerful and bring you closer to deciphering the secrets hidden from you by the system. As you unlock powerful abilities and gain access to new playable characters, so will your enemies grow stronger, smarter and more desperate to stop you.\nCome and join the fray. Play in Early Access. Let the system learn from you.SUPERHOT rogue-like expansion early access hype! What to expect now?\nWe’re still a good 9-12 months away from a full release, so please don’t forget that this is nowhere close to a complete, satisfying experience just yet. The current build of MIND CONTROL DELETE is the first time we’re inviting you to check out a few of the brand new gameplay systems that are going to be central to the game:\nFirst 2 playable MINDS, each with it’s own unique ability and gameplay modifiers\nA kaleidoscope of the first dozen new gameplay levels that mix into the first few dozen combat challenges\nNew animation and AI systems to drive new weapons, abilities, and enemy types\nHitpoint system and power-up store to give you that extra oompf needed to crush your enemies and see them driven before you\nProcedural rogue-like run generation baked into the core gameplay loop, enabling us to tell longer, more complex stories and deliver tons more of satisfying skill-based gameplay\nBeware though - this is an extremely early, bleeding-edge version of most of those systems. The limitations for this early access build are not for the faint of heart:\nNo story whatsoever - we don’t want to spoil too much too quickly so this and the next few updates will be all about gameplay features\nNo advanced power-ups or new enemy types enabled yet - we want to establish and test the balance of vanilla gameplay in this build, waiting to sprinkle in gamebreaking modifiers and new foes to beat up until future updates\nNo replay or point system - easy bragging about your insane skills will need to wait\nAbsolutely no hidden menu minigames yet - we have so many new cool ones coming out super soon tho <3\nIf you’re not looking for an incomplete game that’s in constant flux and relies on your feedback and creativity to expand, or if you’d rather just play a finished experience that’s guaranteed to challenge and satisfy you and your deepest power fantasies, then we totally recommend you should wait until MIND CONTROL DELETE is out of early access.\nHowever, if you’re super brave and want to help guide the development in its earliest stages, then go ahead - join us, and get your name in the credits!Why are you putting MIND CONTROL DELETE in early access in the first place tho?\nWe released the original SUPERHOT in February 2016 after nearly two years of intense creative crunch. The amazing support during the development from our Kickstarter backers and the exhilarating reaction we got from you once the game released was simply mind blowing.\nWith morale at an all-time high, we immediately jumped into a flurry of prototyping and refining gameplay and story concepts that we weren’t able to fit into the original game. We tested and put a bunch of them to work in virtual reality, and after releasing SUPERHOT VR to even more outstanding support from you guys, we finally had a road map for the first non-VR expansion ironed out in December 2016. In our usual no-compromise approach to design, we made that roadmap way more ambitious than originally anticipated and we decided to make the expansion a fully standalone game, allowing us to rewrite and reimagine all of our major gameplay systems.\nThe single most important strength of the original SUPERHOT was the amazing involvement of tens of thousands of creative alpha and beta testers that helped us shape and balance the game and drove us to pursue zero compromises in design. After over a year of work on MIND CONTROL DELETE, we’re now ready to start this adventure together again. We’re inviting you to jump in and co-create the game with us. Talk to us, work with us, and let’s build the build the biggest SUPERHOT yet together.What’s the price tag on this? Is this that free DLC you were talking about?\nYup! Way bigger than the usual free DLC though, so it'll take a bit longer to release. If you own the original SUPERHOT on Steam now or buy it while MIND CONTROL DELETE is still in Early Access, you’ll get the full expansion for free once it’s finished and released.\nHowever if you can’t wait to work with us, and you feel like bravely facing rough edges and helping shape the game as it develops, then we’ll be thrilled to have you sign your name to a piece of SUPERHOT history and join us in Early Access right now.\nOnce MIND CONTROL DELETE releases in earnest, it will be priced same as the other SUPERHOT games for everyone who’s still new to the franchise.FAQ\nShould I buy MIND CONTROL DELETE if I haven’t played the original SUPERHOT?\nNot right now. The game will be a totally standalone experience in a few updates, but the lack of clear structure and story right now would be confusing for newcomers. Definitely get the original SUPERHOT though. It’s lots of fun.\nWhat’s the update roadmap?\nWe’re new to Early Access, but we’re hoping to use your feedback and collaboration to drive and guide the development. We have a bunch of large features already in the pipeline that we’ll be dropping on livestream updates every few weeks, starting with the first major content update dropping in January, and following with balance and feature updates released on a monthly / bi-monthly schedule.\nI really want X in the game, how do I make you want to do X too?\nThe discussions around the game are taking place on Steam Community, Discord and Reddit groups. Join us, make yourself heard, and rally up your fellow players. We’ll tap into your creative hivemind. We’ll put your ideas into life.\nYour mind will make the system stronger. You will be ONE OF US.",
+          "description_ko": "MIND Control DELETE는 SUPERHOT 세계의 독립형 확장 세트입니다. 이는 원래 SUPERHOT의 선형 특성을 로그라이크 방식으로 비틀어 디자인했습니다. 장르를 정의하는 형식으로 잘 입증된 SUPERHOT: MIND Control DELETE는 슬로우 모션 전투의 중독성 있는 리듬을 정제하고 확장합니다.\n이 게임은 점점 더 어려워지는 수십 가지의 시간 이동-이동할 때만 이동하는 게임플레이 과제를 통해 여러분을 강제할 것입니다. 각각의 도전은 당신을 더욱 강력하게 만들고 시스템에 의해 당신에게 숨겨진 비밀을 해독하는 데 더 가까이 다가갈 수 있게 해줄 것입니다. 강력한 능력을 잠금 해제하고 새로운 플레이 가능한 캐릭터에 접근할 수 있게 되면 적들도 더욱 강해지고 똑똑해지며 필사적으로 당신을 막으려 할 것입니다.\n와서 전투에 참여하세요. 앞서 해보기로 플레이하세요. 시스템이 당신에게서 배우게 하세요. SUPERHOT 로그라이크 확장팩 조기 액세스 대박! 이제 무엇을 기대해야 할까요?\n정식 출시까지는 아직 9~12개월 정도 남았으므로 아직은 완전하고 만족스러운 경험에 가깝지 않다는 점을 잊지 마세요. MIND Control DELETE의 현재 빌드는 게임의 중심이 될 몇 가지 새로운 게임 플레이 시스템을 확인하도록 여러분을 초대하는 첫 번째 빌드입니다.\n처음 2개의 플레이 가능한 MINDS는 각각 고유한 능력과 게임플레이 수정자를 가지고 있습니다.\n처음 수십 개의 전투 챌린지에 혼합된 처음 12개의 새로운 게임플레이 레벨을 보여주는 만화경\n새로운 무기, 능력, 적 유형을 구동하는 새로운 애니메이션 및 AI 시스템\n적을 분쇄하고 그들이 당신보다 먼저 몰리는 것을 보는 데 필요한 추가 능력을 제공하는 히트 포인트 시스템과 파워업 스토어\n핵심 게임플레이 루프에 포함된 절차적 로그라이크 실행 생성을 통해 더 길고 복잡한 스토리를 전달하고 훨씬 더 만족스러운 기술 기반 게임플레이를 제공할 수 있습니다.\n하지만 주의하세요. 이는 대부분의 시스템에 대한 극히 초기의 최첨단 버전입니다. 이 초기 액세스 빌드의 제한 사항은 마음이 약한 사람들을 위한 것이 아닙니다.\n어떤 이야기도 없습니다. 너무 빨리 스포일러를 하고 싶지 않으므로 이번 업데이트와 다음 몇 가지 업데이트는 게임플레이 기능에 관한 것입니다.\n아직 고급 파워업이나 새로운 적 유형이 활성화되지 않았습니다. 우리는 이 빌드에서 바닐라 게임플레이의 균형을 확립하고 테스트하고, 향후 업데이트까지 게임을 깨뜨릴 수 있는 수정자와 새로운 적들을 뿌리기를 기다리고 있습니다.\n리플레이나 포인트 시스템이 없습니다. 당신의 미친 기술을 쉽게 자랑하려면 기다려야 합니다.\n아직 숨겨진 메뉴 미니게임은 전혀 없습니다. 곧 새롭고 멋진 미니게임이 많이 나올 예정입니다. <3\n끊임없이 변화하고 피드백과 창의성에 의존하여 확장하는 불완전한 게임을 찾고 있지 않거나, 도전과 만족이 보장되고 가장 깊은 파워 판타지를 만족시킬 수 있는 완성된 경험을 플레이하고 싶다면 MIND Control DELETE의 조기 액세스가 종료될 때까지 기다리는 것이 좋습니다.\n하지만, 당신이 매우 용감하고 초기 단계에서 개발을 안내하는 데 도움을 주고 싶다면 계속해서 진행하십시오. 우리와 함께하여 크레딧에 이름을 올리십시오! 애초에 MIND Control DELETE를 조기 액세스에 포함시키는 이유는 무엇입니까?\n우리는 거의 2년 동안의 강렬한 크리에이티브 크런치 끝에 2016년 2월에 원본 SUPERHOT을 출시했습니다. 개발 과정에서 Kickstarter 후원자들이 보여준 놀라운 지원과 게임이 출시된 후 여러분으로부터 받은 짜릿한 반응은 정말 놀라웠습니다.\n사상 최고 수준의 사기를 갖고 우리는 즉시 프로토타입을 제작하고 원래 게임에 맞출 수 없었던 게임플레이와 스토리 컨셉을 다듬는 작업에 뛰어들었습니다. 우리는 여러 가지를 가상 현실에서 테스트하고 적용했으며 여러분의 더욱 뛰어난 지원을 받아 SUPERHOT VR을 출시한 후 마침내 2016년 12월에 첫 번째 비 VR 확장팩에 대한 로드맵을 마련했습니다. 타협하지 않는 디자인 접근 방식으로 우리는 로드맵을 원래 예상보다 훨씬 더 야심차게 만들었고 확장팩을 완전히 독립형 게임으로 만들기로 결정하여 모든 주요 게임 플레이 시스템을 다시 작성하고 재구성할 수 있었습니다.\n오리지널 SUPERHOT의 가장 중요한 강점은 수만 명의 창의적인 알파 및 베타 테스터가 참여했다는 것입니다. 이는 우리가 게임을 형성하고 균형을 맞추는 데 도움을 주었으며 디자인에서 타협 없는 방향을 추구하도록 이끌었습니다. MIND Control DELETE에 대한 1년 이상의 작업 끝에 이제 우리는 이 모험을 다시 함께 시작할 준비가 되었습니다. 우리와 함께 게임을 공동 제작할 수 있도록 여러분을 초대합니다. 우리와 대화하고 협력하여 역대 최대 규모의 SUPERHOT 빌드를 함께 만들어 봅시다. 가격표는 얼마입니까? 이게 당신이 말하던 무료 DLC인가요?\n예! 하지만 일반적인 무료 DLC보다 훨씬 크기 때문에 출시하는 데 시간이 조금 더 걸립니다. 지금 Steam에서 오리지널 SUPERHOT을 소유하고 있거나 MIND Control DELETE가 아직 앞서 해보기 단계에 있는 동안 구매한 경우, 확장팩이 완성되어 출시되면 전체 확장팩을 무료로 받을 수 있습니다.\n그러나 우리와 함께 일하고 싶고, 어려운 상황에 용감하게 맞서고 게임이 발전하는 과정에 도움을 주고 싶다면 지금 바로 SUPERHOT 역사의 한 부분에 이름을 서명하고 앞서 해보기에 참여하게 되어 기쁩니다.\nMIND Control DELETE가 본격적으로 출시되면 아직 프랜차이즈를 처음 접하는 모든 사람들을 위해 다른 SUPERHOT 게임과 동일한 가격이 책정될 것입니다.FAQ\n오리지널 SUPERHOT을 플레이해 본 적이 없다면 MIND Control DELETE를 구매해야 합니까?\n지금은 아닙니다. 이 게임은 몇 번의 업데이트를 통해 완전히 독립형 경험이 될 것이지만 현재 명확한 구조와 스토리가 부족하여 신규 사용자에게는 혼란스러울 것입니다. 그래도 원본 SUPERHOT을 꼭 구입하세요. 정말 재미있어요.\n업데이트 로드맵은 무엇입니까?\n저희는 Early Access를 처음 접하지만 여러분의 피드백과 협력을 통해 개발을 추진하고 안내할 수 있기를 바랍니다. 우리는 이미 1월에 출시되는 첫 번째 주요 콘텐츠 업데이트를 시작으로 월간/격월 일정으로 출시되는 밸런스 및 기능 업데이트를 포함하여 몇 주마다 실시간 스트리밍 업데이트를 통해 출시할 대규모 기능을 이미 파이프라인에 보유하고 있습니다.\n나는 게임에서 X를 정말 원합니다. 어떻게 하면 당신도 X를 하고 싶게 만들 수 있나요?\n게임에 대한 토론은 Steam Community, Discord 및 Reddit 그룹에서 진행됩니다. 우리와 함께 자신의 목소리를 내고 동료 플레이어를 모으십시오. 우리는 당신의 창의적인 하이브마인드를 활용할 것입니다. 여러분의 아이디어를 현실로 만들어드리겠습니다.\n당신의 마음은 시스템을 더욱 강하게 만들 것입니다. 당신은 우리 중 하나가 될 것입니다..",
+          "final_price": "25000.00",
+          "price_updated_at": null,
+          "is_singleplayer": true,
+          "is_multiplayer": false,
+          "is_coop": false,
+          "is_korean": false
+        },
+        {
+          "game_id": 635,
+          "title": "Kane & Lynch 2: Dog Days",
+          "title_ko": "케인 & 린치 2: 도그 데이즈",
+          "description": "One could call Kane & Lynch 2: Dog Days a modern art project and be correct. Dog Days is the continuation of infamous Kane & Lynch: Dead Men. This time the player controls Lynch - a psychopath who now lives in Hong-Kong with his love Xiu. Kane, the protagonist of the first game, comes to Hong-Kong in hopes to get some money by smuggling guns to Africa together with Lynch, but at the very beginning of the game Lynch decides to do a little job with local mafia and Kane accidentally shoots a girlfriend of influential mafia person and everyone, starting with local hooligans, police and then military turns against the two. \nKane & Lynch: Dog Days differs from all the other third person shooters by its original visual style and presentation. Everything what player sees is filtered by lo-fi visual effects and so everything looks like filmed with an old and cheap digital photo camera. The screen is shaking all the time, censuring wounds of shot enemies, colors of screen drastically changes when Lynch is wounded. The rhythm of the game is insanely quick to the point where it gets surreal.",
+          "description_ko": "Kane & Lynch 2: Dog Days를 현대 미술 프로젝트라고 부를 수도 있고 정확할 수도 있습니다. Dog Days는 악명 높은 Kane & Lynch: Dead Men의 연속입니다. 이번에는 플레이어가 사랑하는 Xiu와 함께 홍콩에 살고 있는 정신병자 Lynch를 제어합니다. 첫 번째 게임의 주인공 케인은 린치와 함께 아프리카에 총을 밀수해 돈을 벌기 위해 홍콩으로 왔지만, 게임 초반 린치는 지역 마피아와 작은 일을 하기로 결심하고 케인은 우연히 영향력 있는 마피아 인물의 여자친구에게 총을 쏜다. \nKane & Lynch: Dog Days는 독창적인 시각적 스타일과 표현 면에서 다른 모든 3인칭 슈팅 게임과 다릅니다. 플레이어가 보는 모든 것은 lo-fi 시각 효과로 필터링되므로 모든 것이 오래되고 값싼 디지털 사진 카메라로 촬영한 것처럼 보입니다. 화면은 계속 흔들리고, 총에 맞은 적의 상처를 확인하며, 린치가 부상당하면 화면의 색이 급격하게 변합니다. 게임의 리듬은 초현실적일 정도로 빠릅니다.",
+          "final_price": "10500.00",
+          "price_updated_at": null,
+          "is_singleplayer": true,
+          "is_multiplayer": true,
+          "is_coop": true,
+          "is_korean": false
+        },
+        {
+          "game_id": 947,
+          "title": "Beat Saber",
+          "title_ko": "비트 세이버",
+          "description": "Beat Saber is a unique VR rhythm game where your goal is to slash the beats (represented by small cubes) as they are coming at you. Every beat indicates which saber you need to use and also the direction you need to match.  All the music is composed to perfectly fit the hand made levels. Our goal is to make players almost dance while cutting the cubes and avoiding obstacles. Each cut is strongly supported by great sound and visual effects to emphasise the rhythm. It features unique gameplay with a great feel - Beat Saber combines the satisfying feeling of cutting with emergent perception of rhythm.\nHandcrafted levels & music - All the basic levels and music in the game will be handcrafted to emphasise the music rhythm. The results are incomparable to similar games with generated content.\nGame accessibility - Anyone can understand basic game principles and play the game in just a few seconds.",
+          "description_ko": "Beat Saber는 비트(작은 큐브로 표시됨)가 다가오는 것을 쳐부수는 것이 목표인 독특한 VR 리듬 게임입니다. 모든 비트는 어떤 세이버를 사용해야 하는지, 그리고 일치시켜야 하는 방향을 나타냅니다.  모든 음악은 손으로 만든 레벨에 완벽하게 맞도록 구성되었습니다. 우리의 목표는 플레이어가 큐브를 자르고 장애물을 피하면서 거의 춤을 추게 만드는 것입니다. 각 컷은 리듬을 강조하기 위해 훌륭한 사운드와 시각적 효과로 강력하게 지원됩니다. 뛰어난 느낌을 지닌 독특한 게임 플레이가 특징입니다. Beat Saber는 만족스러운 커팅 느낌과 리듬에 대한 새로운 인식을 결합합니다.\n손으로 제작한 레벨 및 음악 - 게임의 모든 기본 레벨과 음악은 음악 리듬을 강조하기 위해 손으로 제작됩니다. 결과는 생성된 콘텐츠가 있는 유사한 게임과 비교할 수 없습니다.\n게임 접근성 - 누구나 단 몇 초만에 기본적인 게임 원리를 이해하고 게임을 플레이할 수 있습니다.",
+          "final_price": "32000.00",
+          "price_updated_at": null,
+          "is_singleplayer": true,
+          "is_multiplayer": false,
+          "is_coop": false,
+          "is_korean": false
+        }
+      ]
+    },
+    {
+      "case": {
+        "number": 23,
+        "query": "음악이 좋은 게임",
+        "expected": [
+          1,
+          2,
+          48,
+          167,
+          552,
+          947,
+          981
+        ],
+        "forbidden": [],
+        "expected_mode": "any",
+        "constraints": {},
+        "basis": "기존 Great Soundtrack 계열 태그의 긍정 평가. 특정 음악 장르일 필요 없음."
+      },
+      "status": "READY",
+      "baseline_games": [
+        {
+          "game_id": 1,
+          "title": "Grand Theft Auto V",
+          "title_ko": "그랜드 테프트 오토 5",
+          "description": "Rockstar Games went bigger, since their previous installment of the series. You get the complicated and realistic world-building from Liberty City of GTA4 in the setting of lively and diverse Los Santos, from an old fan favorite GTA San Andreas. 561 different vehicles (including every transport you can operate) and the amount is rising with every update. \nSimultaneous storytelling from three unique perspectives: \nFollow Michael, ex-criminal living his life of leisure away from the past, Franklin, a kid that seeks the better future, and Trevor, the exact past Michael is trying to run away from. \nGTA Online will provide a lot of additional challenge even for the experienced players, coming fresh from the story mode. Now you will have other players around that can help you just as likely as ruin your mission. Every GTA mechanic up to date can be experienced by players through the unique customizable character, and community content paired with the leveling system tends to keep everyone busy and engaged.\n\nEspañol\nRockstar Games se hizo más grande desde su entrega anterior de la serie. Obtienes la construcción del mundo complicada y realista de Liberty City de GTA4 en el escenario de Los Santos, un viejo favorito de los fans, GTA San Andreas. 561 vehículos diferentes (incluidos todos los transportes que puede operar) y la cantidad aumenta con cada actualización.\nNarración simultánea desde tres perspectivas únicas:\nSigue a Michael, ex-criminal que vive su vida de ocio lejos del pasado, Franklin, un niño que busca un futuro mejor, y Trevor, el pasado exacto del que Michael está tratando de huir.\nGTA Online proporcionará muchos desafíos adicionales incluso para los jugadores experimentados, recién llegados del modo historia. Ahora tendrás otros jugadores cerca que pueden ayudarte con la misma probabilidad que arruinar tu misión. Los jugadores pueden experimentar todas las mecánicas de GTA actualizadas a través del personaje personalizable único, y el contenido de la comunidad combinado con el sistema de nivelación tiende a mantener a todos ocupados y comprometidos.",
+          "description_ko": "록스타 게임즈는 전작보다 한층 더 거대한 규모로 돌아왔다. GTA4의 리버티 시티가 보여준 복잡하고 사실적인 세계 묘사를, 팬들이 사랑한 GTA 산 안드레아스의 무대였던 활기차고 다채로운 로스 산토스에 그대로 녹여냈다. 운전 가능한 모든 탈것을 포함해 561종의 차량이 등장하며, 그 수는 업데이트마다 계속 늘어나고 있다.\n세 명의 개성 있는 인물의 시점이 동시에 교차하며 이야기가 전개된다. 과거에서 벗어나 한가로운 삶을 즐기는 전직 범죄자 마이클, 더 나은 미래를 꿈꾸는 청년 프랭클린, 그리고 마이클이 도망치려 했던 바로 그 과거 그 자체인 트레버를 따라가게 된다.\nGTA 온라인은 스토리 모드를 막 끝낸 노련한 플레이어에게도 만만치 않은 도전을 안겨준다. 이제 주변의 다른 플레이어들은 당신을 도와줄 수도, 임무를 망쳐버릴 수도 있다. 개성 있게 꾸밀 수 있는 캐릭터를 통해 최신 GTA의 모든 시스템을 경험할 수 있으며, 커뮤니티 콘텐츠와 레벨링 시스템이 어우러져 누구나 끊임없이 빠져들게 만든다.",
+          "final_price": "36790.00",
+          "price_updated_at": null,
+          "is_singleplayer": true,
+          "is_multiplayer": true,
+          "is_coop": true,
+          "is_korean": false
+        },
+        {
+          "game_id": 2,
+          "title": "The Witcher 3: Wild Hunt",
+          "title_ko": "더 위쳐 3: 와일드 헌트",
+          "description": "The third game in a series, it holds nothing back from the player. Open world adventures of the renowned monster slayer Geralt of Rivia are now even on a larger scale. Following the source material more accurately, this time Geralt is trying to find the child of the prophecy, Ciri while making a quick coin from various contracts on the side. Great attention to the world building above all creates an immersive story, where your decisions will shape the world around you.\n\nCD Project Red are infamous for the amount of work they put into their games, and it shows, because aside from classic third-person action RPG base game they provided 2 massive DLCs with unique questlines and 16 smaller DLCs, containing extra quests and items.\n\nPlayers praise the game for its atmosphere and a wide open world that finds the balance between fantasy elements and realistic and believable mechanics, and the game deserved numerous awards for every aspect of the game, from music to direction.",
+          "description_ko": "시리즈의 세 번째 작품인 본작은 플레이어에게 모든 것을 아낌없이 쏟아붓는다. 전설적인 몬스터 사냥꾼 리비아의 게롤트가 펼치는 오픈 월드 모험은 이제 더욱 거대한 규모로 펼쳐진다. 원작 소설을 한층 충실히 따르는 이번 이야기에서 게롤트는 예언의 아이 시리를 찾아 나서는 한편, 틈틈이 다양한 의뢰를 받아 손쉽게 돈벌이를 한다. 무엇보다 정교한 세계 구축에 쏟은 공이 몰입감 넘치는 이야기를 만들어내며, 당신의 선택이 주변 세계를 빚어 나간다.\nCD 프로젝트 레드는 자신들의 게임에 쏟아붓는 엄청난 노력으로 정평이 나 있는데, 본작이 그 증거다. 정통 3인칭 액션 RPG 본편 외에도 독자적인 퀘스트 라인을 갖춘 두 개의 대형 DLC와, 추가 퀘스트 및 아이템을 담은 16개의 소형 DLC를 함께 제공했다.\n플레이어들은 판타지 요소와 사실적이고 설득력 있는 시스템 사이에서 절묘한 균형을 잡아낸 광활한 오픈 월드와 그 분위기에 찬사를 보냈으며, 본작은 음악부터 연출에 이르기까지 모든 면에서 수많은 상을 받을 만한 자격이 있었다.",
+          "final_price": "3480.00",
+          "price_updated_at": null,
+          "is_singleplayer": true,
+          "is_multiplayer": false,
+          "is_coop": false,
+          "is_korean": false
+        },
+        {
+          "game_id": 48,
+          "title": "Stardew Valley",
+          "title_ko": "스타듀 밸리",
+          "description": "The hero (in the beginning you can choose gender, name and appearance) - an office worker who inherited an abandoned farm. The landscape of the farm can also be selected. For example, you can decide whether there will be a river nearby for fishing.\nThe farm area needs to be cleared, and it will take time.\nThe hero has many different activities: plant and care for plants, raise livestock, practice crafts, extract ore, and also enter into relationships with residents of the neighbouring town to earn game money. Relationships with characters include communication, performing tasks for money, exchanging, searching for fossils and even military actions and marrying. The character is limited by the reserve of strength and health - both parameters are visible on the screen, and the game automatically puts the hero to rest if the limit of his capabilities is close. The game does not set any ultimate or primary goal, its many possibilities are designed for an unlimited time.",
+          "description_ko": "주인공(시작할 때 성별, 이름, 외모를 선택할 수 있습니다)은 버려진 농장을 물려받은 회사원입니다. 농장의 지형도 선택할 수 있는데, 예를 들어 근처에 낚시를 할 수 있는 강을 둘지 정할 수 있습니다.\n농장 부지는 정리해야 하며, 여기에는 시간이 걸립니다.\n주인공에게는 다양한 활동거리가 있습니다. 작물을 심고 돌보고, 가축을 기르고, 수공예를 익히고, 광석을 캐며, 이웃 마을 주민들과 관계를 맺어 게임 머니를 벌 수 있습니다. 등장인물과의 관계에는 대화, 돈을 위한 심부름 수행, 물물교환, 화석 찾기, 심지어 전투와 결혼까지 포함됩니다. 캐릭터는 체력과 기력 수치에 제약을 받는데, 두 수치 모두 화면에 표시되며, 한계에 가까워지면 게임이 자동으로 주인공을 쉬게 합니다. 게임은 어떤 최종 목표나 주된 목표도 정해두지 않으며, 그 수많은 가능성은 무한한 시간을 위해 설계되어 있습니다.",
+          "final_price": "16000.00",
+          "price_updated_at": "2026-11-24 16:56:20.442793+00:00",
+          "is_singleplayer": true,
+          "is_multiplayer": true,
+          "is_coop": true,
+          "is_korean": true
+        },
+        {
+          "game_id": 167,
+          "title": "AudioSurf",
+          "title_ko": "오디오서프",
+          "description": "Audiosurf is a puzzle rhythm game developed by Invisible Handlebar. \n\nPlayers control a levitating vehicle and race it down a multi-colored highway. The players have to collect colored blocks known as \"cars\" and form clusters of three or more blocks of the same color. Hot colors such as red or orange get the player more points than cold ones such as blue or purple. The more clusters formed - the more score the player gets. Players are also awarded different bonuses depending on how did they complete the race. Players are also awarded one of the medals: bronze, silver or gold based on the selected difficulty.\n\nPlayers are free to choose one of 14 different vehicles to use. Each vehicle belongs to one of the three difficulty groups and has unique abilities. Using different vehicles may change the gameplay drastically.\n\nThe main feature of Audiosurf is the synchronization of the track, traffic pattern, and color with the song you choose. The song dynamics affect the track elevation (in case of a song build-up for example).\n\nOn launch, the game featured the soundtrack from Valve's The Orange Box and songs from independent artists. Players can also choose any track saved on their PC.",
+          "description_ko": "Audiosurf는 Invisible Handlebar가 개발한 퍼즐 리듬 게임입니다.\n플레이어는 공중에 떠 있는 차량을 조종해 여러 색으로 이루어진 도로를 질주합니다. '카'라고 불리는 색깔 블록을 모아 같은 색 블록을 세 개 이상 묶어야 합니다. 빨강이나 주황 같은 따뜻한 색은 파랑이나 보라 같은 차가운 색보다 더 많은 점수를 줍니다. 더 많은 묶음을 만들수록 더 높은 점수를 얻습니다. 또한 레이스를 어떻게 완주했느냐에 따라 다양한 보너스가 주어집니다. 선택한 난이도에 따라 동, 은, 금 중 하나의 메달도 받게 됩니다.\n플레이어는 14가지 차량 중 하나를 자유롭게 선택할 수 있습니다. 각 차량은 세 가지 난이도 그룹 중 하나에 속하며 고유한 능력을 지닙니다. 다른 차량을 사용하면 게임플레이가 크게 달라질 수 있습니다.\nAudiosurf의 핵심 특징은 선택한 곡에 맞춰 트랙, 교통 패턴, 색이 동기화된다는 점입니다. 곡의 흐름은 트랙의 고저에 영향을 줍니다(예를 들어 곡이 점점 고조될 때처럼).\n출시 당시 게임에는 Valve의 The Orange Box 사운드트랙과 독립 아티스트들의 곡이 수록되어 있었습니다. 플레이어는 자신의 PC에 저장된 어떤 곡이든 선택할 수도 있습니다.",
+          "final_price": "11000.00",
+          "price_updated_at": null,
+          "is_singleplayer": true,
+          "is_multiplayer": true,
+          "is_coop": true,
+          "is_korean": false
+        },
+        {
+          "game_id": 552,
+          "title": "Crypt of the NecroDancer",
+          "title_ko": "크립트 오브 더 네크로댄서",
+          "description": "Crypt of the NecroDancer is an indie roguelike game developed by Brace Yourself Games.\n\nYou control Cadence, who looks for her missing father. During the search, she falls into a crypt, where the NecroDancer steals Cadence's heart. Cadence can't do anything without following the music's beat and has to find both her heart and her father.\n\nCrypt of the NecroDancer can be played with a dance pad, a gamepad or a keyboard. Having the Protagonists able to do anything only as the music beats makes the Crypt of the NecroDancer a rhythm roguelike game. Movement, attacking and using your items has to be planned in advance, as the player can't do anything between the beats. If the player misses the beat, no actual harm to the character is done, yet the scoring multiplier resets. The players set out to explore a procedurally generated underground dungeon. \n\nThe players can find new weapons, items, and equipment during the exploration of the dungeon. Your inventory is managed by the game. As in most roguelike games, your inventory is lost on death, yet any diamonds the players find still persists. On death, the players return to a game lobby, where they can buy permanent upgrades.",
+          "description_ko": "Crypt of the NecroDancer는 Brace Yourself Games에서 개발한 인디 로그라이크 게임입니다.\n\n당신은 실종된 아버지를 찾는 케이던스를 조종합니다. 수색하는 동안 그녀는 NecroDancer가 Cadence의 심장을 훔치는 지하실에 빠집니다. 케이던스는 음악의 비트를 따르지 않고는 아무것도 할 수 없으며 자신의 마음과 아버지를 모두 찾아야 합니다.\n\nCrypt of the NecroDancer는 댄스 패드, 게임 패드 또는 키보드를 사용하여 플레이할 수 있습니다. Crypt of the NecroDancer는 음악이 흐르는 동안에만 주인공이 무엇이든 할 수 있도록 함으로써 리듬 로그라이크 게임이 되었습니다. 플레이어는 비트 사이에 아무것도 할 수 없으므로 이동, 공격 및 아이템 사용을 미리 계획해야 합니다. 플레이어가 비트를 놓치면 캐릭터에게 실제로 해를 끼치지는 않지만 점수 배율은 재설정됩니다. 플레이어는 절차적으로 생성된 지하 던전을 탐험하기 시작했습니다. \n\n플레이어는 던전을 탐험하는 동안 새로운 무기, 아이템, 장비를 찾을 수 있습니다. 귀하의 인벤토리는 게임에 의해 관리됩니다. 대부분의 로그라이크 게임과 마찬가지로 사망 시 인벤토리는 사라지지만 플레이어가 찾은 다이아몬드는 여전히 남아 있습니다. 플레이어가 사망하면 플레이어는 게임 로비로 돌아가 영구 업그레이드를 구매할 수 있습니다.",
+          "final_price": "3300.00",
+          "price_updated_at": null,
+          "is_singleplayer": true,
+          "is_multiplayer": false,
+          "is_coop": true,
+          "is_korean": false
+        },
+        {
+          "game_id": 947,
+          "title": "Beat Saber",
+          "title_ko": "비트 세이버",
+          "description": "Beat Saber is a unique VR rhythm game where your goal is to slash the beats (represented by small cubes) as they are coming at you. Every beat indicates which saber you need to use and also the direction you need to match.  All the music is composed to perfectly fit the hand made levels. Our goal is to make players almost dance while cutting the cubes and avoiding obstacles. Each cut is strongly supported by great sound and visual effects to emphasise the rhythm. It features unique gameplay with a great feel - Beat Saber combines the satisfying feeling of cutting with emergent perception of rhythm.\nHandcrafted levels & music - All the basic levels and music in the game will be handcrafted to emphasise the music rhythm. The results are incomparable to similar games with generated content.\nGame accessibility - Anyone can understand basic game principles and play the game in just a few seconds.",
+          "description_ko": "Beat Saber는 비트(작은 큐브로 표시됨)가 다가오는 것을 쳐부수는 것이 목표인 독특한 VR 리듬 게임입니다. 모든 비트는 어떤 세이버를 사용해야 하는지, 그리고 일치시켜야 하는 방향을 나타냅니다.  모든 음악은 손으로 만든 레벨에 완벽하게 맞도록 구성되었습니다. 우리의 목표는 플레이어가 큐브를 자르고 장애물을 피하면서 거의 춤을 추게 만드는 것입니다. 각 컷은 리듬을 강조하기 위해 훌륭한 사운드와 시각적 효과로 강력하게 지원됩니다. 뛰어난 느낌을 지닌 독특한 게임 플레이가 특징입니다. Beat Saber는 만족스러운 커팅 느낌과 리듬에 대한 새로운 인식을 결합합니다.\n손으로 제작한 레벨 및 음악 - 게임의 모든 기본 레벨과 음악은 음악 리듬을 강조하기 위해 손으로 제작됩니다. 결과는 생성된 콘텐츠가 있는 유사한 게임과 비교할 수 없습니다.\n게임 접근성 - 누구나 단 몇 초만에 기본적인 게임 원리를 이해하고 게임을 플레이할 수 있습니다.",
+          "final_price": "32000.00",
+          "price_updated_at": null,
+          "is_singleplayer": true,
+          "is_multiplayer": false,
+          "is_coop": false,
+          "is_korean": false
+        },
+        {
+          "game_id": 981,
+          "title": "Figment",
+          "title_ko": "피그먼트",
+          "description": "A musical action-adventure set in the recesses of the human mind... Welcome to the world of Figment. A strange and surreal world; a place filled with our deepest thoughts, urges and memories, populated by the many voices we hear in our heads.\nThis mind has been quiet and calm for many years. But something has changed. New thoughts have started to emerge - taking the shape of nightmarish creatures who spread fear wherever they go. The only hope is for the grumpy Dusty, the mind's former voice of courage, to get back to his old self and help the mind to face its fears.\nJoin Dusty and his ever-optimistic friend, Piper, on an adventure through the different sides of the mind, solving puzzles to set things straight, beating back the nightmares and seeking to restore the courage that's been lost.\nExperience how traditionally hand-painted brushstrokes come to life in a world filled with surreal art, colorful illustrations and charming characters. Experience the unique artstyles of the joyful Freedom Isles, the radiant Clockwork Town and the ominous Pathways.\nMusic is an integral part of Figment. Explore a rhythmic environment full of trumpet trees, piano houses and singing enemies and discover how your actions influence this musical universe and its dynamic soundtrack.\nTake an emotional journey to face universal human fears and help Dusty bring peace to the mind again. Overcome the Nightmares by using their dirty tricks to your advantage.\nFigment offers various challenges for all kind of players. Swing your sword skillfully at the enemies, rack your brain to solve puzzles and combine the two in epic musical boss battles.",
+          "description_ko": "인간 마음의 깊은 곳을 배경으로 한 음악적 액션 어드벤처... Figment의 세계에 오신 것을 환영합니다. 이상하고 초현실적인 세계; 우리의 가장 깊은 생각, 충동, 기억으로 가득 찬 곳이며, 우리 머리 속에서 들리는 수많은 목소리로 가득 차 있습니다.\n이 마음은 수년 동안 조용하고 차분했습니다. 그러나 뭔가가 바뀌었습니다. 새로운 생각이 나타나기 시작했습니다. 가는 곳마다 공포를 퍼뜨리는 악몽 같은 생물의 모습을 취하기 시작했습니다. 유일한 희망은 이전에 마음의 용기 있는 목소리였던 심술궂은 더스티가 옛 모습으로 돌아가 마음이 두려움에 맞서도록 돕는 것입니다.\nDusty와 그의 언제나 낙관적인 친구 Piper와 함께 마음의 다양한 측면을 탐험하며 퍼즐을 풀어 상황을 바로잡고 악몽을 물리치고 잃어버린 용기를 회복하려고 노력하세요.\n초현실적인 예술, 다채로운 일러스트레이션, 매력적인 캐릭터로 가득한 세계에서 전통적으로 손으로 그린 ​​붓놀림이 어떻게 생생하게 살아나는지 경험해 보세요. 즐거운 Freedom Isles, 빛나는 Clockwork Town 및 불길한 Pathways의 독특한 아트 스타일을 경험해 보세요.\n음악은 Figment의 필수적인 부분입니다. 트럼펫 나무, 피아노 하우스, 노래하는 적들로 가득한 리드미컬한 환경을 탐색하고 여러분의 행동이 이 음악 세계와 역동적인 사운드트랙에 어떤 영향을 미치는지 알아보세요.\n보편적인 인간의 두려움에 맞서고 Dusty가 다시 마음에 평화를 가져올 수 있도록 감정적인 여행을 떠나세요. 그들의 더러운 속임수를 유리하게 활용하여 악몽을 극복하세요.\nFigment는 모든 종류의 플레이어에게 다양한 도전 과제를 제공합니다. 검을 능숙하게 휘두르며 적을 향해 머리를 쥐어짜며 퍼즐을 풀고 두 가지를 결합하여 장대한 음악적 보스 전투를 벌이세요.",
+          "final_price": "20000.00",
+          "price_updated_at": null,
+          "is_singleplayer": true,
+          "is_multiplayer": false,
+          "is_coop": false,
+          "is_korean": false
+        }
+      ]
+    }
+  ],
+  "counts": {
+    "READY": 3
+  }
+}

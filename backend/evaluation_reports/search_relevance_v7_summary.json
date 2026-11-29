@@ -1,0 +1,242 @@
+{
+  "pipeline": "general-v7-independent-review",
+  "tests_passed": 112,
+  "report": "evaluation_reports\\20261125T163456_598898Z_service_run.json",
+  "counts": {
+    "CHECKS_PASS": 23
+  },
+  "forbidden_hits": 0,
+  "constraint_violations": 0,
+  "current_profiles": 1188,
+  "original_tables_changed": [],
+  "code_hash_verified": true,
+  "api": {
+    "http": 200,
+    "result_ids": [
+      468
+    ],
+    "history_equal": true,
+    "pipeline": "general-v7-independent-review"
+  },
+  "cases": [
+    {
+      "number": 1,
+      "query": "농사를 짓고 마을 주민과 관계를 쌓는 게임",
+      "status": "CHECKS_PASS",
+      "result_ids": [
+        48,
+        847
+      ]
+    },
+    {
+      "number": 2,
+      "query": "공장을 만들고 자원 생산을 자동화하는 게임",
+      "status": "CHECKS_PASS",
+      "result_ids": [
+        604,
+        792
+      ]
+    },
+    {
+      "number": 3,
+      "query": "컨베이어 벨트와 기차로 공장 물류를 연결하는 게임",
+      "status": "CHECKS_PASS",
+      "result_ids": [
+        792
+      ]
+    },
+    {
+      "number": 4,
+      "query": "친구와 온라인으로 함께 요리하는 게임",
+      "status": "CHECKS_PASS",
+      "result_ids": [
+        468
+      ]
+    },
+    {
+      "number": 5,
+      "query": "같은 화면에서 친구와 협동으로 요리하는 게임",
+      "status": "CHECKS_PASS",
+      "result_ids": [
+        304,
+        468
+      ]
+    },
+    {
+      "number": 6,
+      "query": "둘이 협동해서 공간 이동 포털 퍼즐을 푸는 게임",
+      "status": "CHECKS_PASS",
+      "result_ids": [
+        3
+      ]
+    },
+    {
+      "number": 7,
+      "query": "혼자 할 수 있는 공간 이동 포털 퍼즐 게임",
+      "status": "CHECKS_PASS",
+      "result_ids": [
+        3,
+        6,
+        398,
+        696,
+        709
+      ]
+    },
+    {
+      "number": 8,
+      "query": "카드를 조합해 덱을 만들고 매번 다른 경로에 도전하는 싱글 게임",
+      "status": "CHECKS_PASS",
+      "result_ids": [
+        375,
+        856,
+        1148
+      ]
+    },
+    {
+      "number": 9,
+      "query": "역사 속 문명을 이끌며 도시·기술·외교를 발전시키는 게임",
+      "status": "CHECKS_PASS",
+      "result_ids": [
+        80,
+        197,
+        576,
+        1096
+      ]
+    },
+    {
+      "number": 10,
+      "query": "혹한에서 도시를 운영하고 시민 생존을 위해 법과 자원을 관리하는 게임",
+      "status": "CHECKS_PASS",
+      "result_ids": [
+        290
+      ]
+    },
+    {
+      "number": 11,
+      "query": "유럽에서 트럭을 직접 운전해 화물을 배달하는 게임",
+      "status": "CHECKS_PASS",
+      "result_ids": [
+        160
+      ]
+    },
+    {
+      "number": 12,
+      "query": "반복되는 시간 속에서 우주를 탐험하고 미스터리를 푸는 게임",
+      "status": "CHECKS_PASS",
+      "result_ids": [
+        404
+      ]
+    },
+    {
+      "number": 13,
+      "query": "바닷속을 탐험하면서 산소와 식량을 관리하는 생존 게임",
+      "status": "CHECKS_PASS",
+      "result_ids": [
+        221
+      ]
+    },
+    {
+      "number": 14,
+      "query": "블록을 움직여 게임 규칙 자체를 바꾸는 퍼즐 게임",
+      "status": "CHECKS_PASS",
+      "result_ids": [
+        996
+      ]
+    },
+    {
+      "number": 15,
+      "query": "공중 대시와 벽 타기로 어려운 구간을 반복 도전하는 플랫폼 게임",
+      "status": "CHECKS_PASS",
+      "result_ids": [
+        287
+      ]
+    },
+    {
+      "number": 16,
+      "query": "입국 심사관이 되어 서류를 검사하고 입국 여부를 판단하는 게임",
+      "status": "CHECKS_PASS",
+      "result_ids": [
+        211
+      ]
+    },
+    {
+      "number": 17,
+      "query": "배에서 벌어진 미스터리를 조사하는 게임",
+      "status": "CHECKS_PASS",
+      "result_ids": [
+        654,
+        754
+      ]
+    },
+    {
+      "number": 18,
+      "query": "혼자 플레이할 수 있는 게임으로만 추천해줘. 협동 전용은 제외해줘",
+      "status": "CHECKS_PASS",
+      "result_ids": [
+        2,
+        5,
+        6,
+        9,
+        10
+      ]
+    },
+    {
+      "number": 19,
+      "query": "1만 원 이하이고 온라인으로 친구와 요리할 수 있는 게임",
+      "status": "CHECKS_PASS",
+      "result_ids": [
+        468
+      ]
+    },
+    {
+      "number": 20,
+      "query": "농사와 주민 교류가 핵심이고, 협동도 되면 좋겠어",
+      "status": "CHECKS_PASS",
+      "result_ids": [
+        48,
+        847
+      ]
+    },
+    {
+      "number": 21,
+      "query": "박자에 맞춰 조작하는 리듬 게임",
+      "status": "CHECKS_PASS",
+      "result_ids": [
+        150,
+        167,
+        552,
+        914,
+        947
+      ]
+    },
+    {
+      "number": 22,
+      "query": "음악이 핵심 플레이인 게임",
+      "status": "CHECKS_PASS",
+      "result_ids": [
+        150,
+        167,
+        552,
+        914,
+        947
+      ]
+    },
+    {
+      "number": 23,
+      "query": "음악이 좋은 게임",
+      "status": "CHECKS_PASS",
+      "result_ids": [
+        46,
+        98,
+        123,
+        138,
+        171
+      ]
+    }
+  ],
+  "limits": [
+    "Representative inclusion/exclusion checks, not universal precision certification.",
+    "Music quality case verifies existing source quality tags rather than a short list of example games.",
+    "Candidate verification budget remains 30; not an exhaustive semantic scan of all games."
+  ]
+}

@@ -1,0 +1,209 @@
+[
+  {
+    "case": {
+      "number": 1,
+      "query": "농사를 짓고 마을 주민과 관계를 쌓는 게임",
+      "expected": [
+        48
+      ],
+      "forbidden": [
+        140,
+        280,
+        604,
+        625
+      ],
+      "expected_mode": "all",
+      "constraints": {},
+      "basis": "Stardew Valley 설명에 작물 재배, 가축 사육, 주민 교류와 결혼이 있다."
+    },
+    "runs": [
+      {
+        "limit": 10,
+        "max_candidates": 60,
+        "seconds": 1.035,
+        "scores": {
+          "48": 92,
+          "847": 92
+        },
+        "checked_count": 30,
+        "metrics": {
+          "calls": 0,
+          "estimated_input_tokens": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "raw_cache_hits": 9,
+          "verification_cache_hits": 30,
+          "exhausted": null
+        }
+      },
+      {
+        "limit": 1,
+        "max_candidates": 30,
+        "seconds": 1.028,
+        "scores": {
+          "48": 92
+        },
+        "checked_count": 30,
+        "metrics": {
+          "calls": 0,
+          "estimated_input_tokens": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "raw_cache_hits": 9,
+          "verification_cache_hits": 30,
+          "exhausted": null
+        }
+      },
+      {
+        "limit": 10,
+        "max_candidates": 30,
+        "seconds": 1.123,
+        "scores": {
+          "48": 92,
+          "847": 92
+        },
+        "checked_count": 30,
+        "metrics": {
+          "calls": 0,
+          "estimated_input_tokens": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "raw_cache_hits": 9,
+          "verification_cache_hits": 30,
+          "exhausted": null
+        }
+      },
+      {
+        "limit": 10,
+        "max_candidates": 60,
+        "seconds": 1.52,
+        "scores": {
+          "48": 92,
+          "847": 92
+        },
+        "checked_count": 30,
+        "metrics": {
+          "calls": 0,
+          "estimated_input_tokens": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "raw_cache_hits": 9,
+          "verification_cache_hits": 30,
+          "exhausted": null
+        }
+      }
+    ],
+    "score_changes": []
+  },
+  {
+    "case": {
+      "number": 7,
+      "query": "혼자 할 수 있는 공간 이동 포털 퍼즐 게임",
+      "expected": [
+        6,
+        3
+      ],
+      "forbidden": [
+        135
+      ],
+      "expected_mode": "all",
+      "constraints": {
+        "is_singleplayer": true
+      },
+      "basis": "Portal 두 작품은 포털 퍼즐이며 DB상 싱글플레이를 지원한다."
+    },
+    "runs": [
+      {
+        "limit": 10,
+        "max_candidates": 60,
+        "seconds": 1.191,
+        "scores": {
+          "3": 100,
+          "6": 100,
+          "874": 100,
+          "1057": 100,
+          "696": 92,
+          "398": 75,
+          "1092": 62
+        },
+        "checked_count": 60,
+        "metrics": {
+          "calls": 0,
+          "estimated_input_tokens": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "raw_cache_hits": 19,
+          "verification_cache_hits": 60,
+          "exhausted": null
+        }
+      },
+      {
+        "limit": 1,
+        "max_candidates": 30,
+        "seconds": 0.958,
+        "scores": {
+          "3": 100
+        },
+        "checked_count": 30,
+        "metrics": {
+          "calls": 0,
+          "estimated_input_tokens": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "raw_cache_hits": 19,
+          "verification_cache_hits": 30,
+          "exhausted": null
+        }
+      },
+      {
+        "limit": 10,
+        "max_candidates": 30,
+        "seconds": 1.157,
+        "scores": {
+          "3": 100,
+          "6": 100,
+          "874": 100,
+          "1057": 100,
+          "696": 92,
+          "398": 75,
+          "1092": 62
+        },
+        "checked_count": 30,
+        "metrics": {
+          "calls": 0,
+          "estimated_input_tokens": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "raw_cache_hits": 19,
+          "verification_cache_hits": 30,
+          "exhausted": null
+        }
+      },
+      {
+        "limit": 10,
+        "max_candidates": 60,
+        "seconds": 0.83,
+        "scores": {
+          "3": 100,
+          "6": 100,
+          "874": 100,
+          "1057": 100,
+          "696": 92,
+          "398": 75,
+          "1092": 62
+        },
+        "checked_count": 60,
+        "metrics": {
+          "calls": 0,
+          "estimated_input_tokens": 0,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "raw_cache_hits": 19,
+          "verification_cache_hits": 60,
+          "exhausted": null
+        }
+      }
+    ],
+    "score_changes": []
+  }
+]

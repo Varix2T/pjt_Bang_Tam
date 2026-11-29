@@ -1,0 +1,2240 @@
+{
+  "caseset_version": "2026-11-25-v1",
+  "caseset_sha256": "3925b306ea225f193d18e757d37a5198cfb36135ad3bfedcbae3f47e5b3f8ffb",
+  "created_at_utc": "20261125T054048_960575Z",
+  "engine": "semantic",
+  "actual_search": true,
+  "limit": 5,
+  "max_candidates": 10,
+  "model": "gpt-4o-mini",
+  "llm_enabled": true,
+  "database_game_count": 1189,
+  "records": [
+    {
+      "case": {
+        "number": 14,
+        "query": "블록을 움직여 게임 규칙 자체를 바꾸는 퍼즐 게임",
+        "expected": [
+          996
+        ],
+        "forbidden": [
+          6
+        ],
+        "expected_mode": "all",
+        "constraints": {},
+        "basis": "Baba Is You는 규칙 블록을 움직여 동작과 목표를 바꾼다고 설명한다."
+      },
+      "status": "CHECKS_PASS",
+      "baseline_games": [
+        {
+          "game_id": 6,
+          "title": "Portal",
+          "title_ko": "포탈",
+          "description": "Every single time you click your mouse while holding a gun, you expect bullets to fly and enemies to fall. But here you will try out the FPS game filled with environmental puzzles and engaging story. \r\nSilent template for your adventures, Chell, wakes up in a testing facility. She’s a subject of experiments on instant travel device, supervised by snarky and hostile GLaDOS.\r\nPlayers will have to complete the tests, room by room, expecting either reward, freedom or more tests. By using the gun, that shoots portals (Portal-Gun™), players will move blocks, travel great distance quickly and learn about your current situation, which is unraveled through environmental storytelling. What you will be told might be different from what you will see.\r\nWhite environments will guide the player’s portal placement, forcing them to pay attention to the surroundings.  Portal creates tension, allowing either solving puzzles at your own leisure or moving quickly, due to the time limit or threats.",
+          "description_ko": "총을 든 채 마우스를 클릭할 때마다 당신은 으레 총알이 날아가고 적이 쓰러지기를 기대한다. 하지만 여기서는 환경을 활용한 퍼즐과 흥미진진한 이야기로 가득 찬 FPS 게임을 만나게 된다.\n당신의 모험을 위한 말 없는 분신인 첼은 한 실험 시설에서 깨어난다. 그녀는 빈정대고 적대적인 글라도스(GLaDOS)의 감독 아래, 순간 이동 장치 실험의 피험자가 된다.\n플레이어는 보상이나 자유, 혹은 또 다른 실험을 기대하며 방을 하나씩 거쳐 시험을 완수해 나가야 한다. 포탈을 발사하는 총(포탈 건™)을 사용해 블록을 옮기고, 먼 거리를 순식간에 이동하며, 환경을 통한 서사로 조금씩 드러나는 자신의 현재 상황을 알아가게 된다. 당신이 듣게 되는 이야기는 당신이 목격하는 것과 다를 수도 있다.\n흰색 환경은 플레이어가 포탈을 어디에 배치할지 안내하며, 주변을 주의 깊게 살피도록 유도한다. 포탈은 긴장감을 자아내, 여유롭게 퍼즐을 풀거나 제한 시간 혹은 위협 때문에 신속히 움직이게 만든다.",
+          "final_price": "11000.00",
+          "price_updated_at": null,
+          "is_singleplayer": true,
+          "is_multiplayer": false,
+          "is_coop": false,
+          "is_korean": false
+        },
+        {
+          "game_id": 996,
+          "title": "Baba Is You",
+          "title_ko": "바바 이즈 유",
+          "description": "Baba Is You is a puzzle game where you can change the rules by which you play. In every level, the rules themselves are lying as blocks you can interact with; by manipulating them, you can change how the level works and cause surprising, unexpected interactions! With some simple block-pushing you can turn yourself into a rock, turn patches of grass into dangerously hot obstacles, and even change the goal you need to reach to something entirely different.\nThe game has over 100 levels that experiment with the game's mechanics in a multitude of ways, requiring the player to understand and manipulate the rules of the game and figure out devious ways to make the objects in the game world interact. The game will also feater a level editor for making your own levels and campaigns.\nThe game was originally created for & won the Nordic Game Jam 2017. The event had 142 entries in total. The game was made using Multimedia Fusion 2 by Clickteam.",
+          "description_ko": "Baba Is You는 플레이 규칙을 변경할 수 있는 퍼즐 게임입니다. 모든 레벨에서 규칙 자체는 상호 작용할 수 있는 블록으로 존재합니다. 이를 조작하면 레벨 작동 방식을 변경하고 놀랍고 예상치 못한 상호 작용을 일으킬 수 있습니다! 간단한 블록 밀기 동작으로 자신을 바위로 만들고, 잔디밭을 위험할 정도로 뜨거운 장애물로 만들 수 있으며, 도달하기 위해 필요한 목표를 완전히 다른 것으로 변경할 수도 있습니다.\n이 게임에는 게임의 메커니즘을 다양한 방법으로 실험하는 100개가 넘는 레벨이 있으며, 플레이어는 게임의 규칙을 이해하고 조작하며 게임 세계의 개체가 상호 작용하도록 하는 기만적인 방법을 알아내야 합니다. 이 게임에는 자신만의 레벨과 캠페인을 만들 수 있는 레벨 편집기도 제공됩니다.\n이 게임은 원래 Nordic Game Jam 2017을 위해 제작되었으며 우승을 차지했습니다. 이 이벤트에는 총 142개의 항목이 있었습니다. 이 게임은 Clickteam의 Multimedia Fusion 2를 사용하여 제작되었습니다.",
+          "final_price": "15500.00",
+          "price_updated_at": null,
+          "is_singleplayer": true,
+          "is_multiplayer": false,
+          "is_coop": false,
+          "is_korean": false
+        }
+      ],
+      "intent": {
+        "schema_version": 2,
+        "query": "블록을 움직여 게임 규칙 자체를 바꾸는 퍼즐 게임",
+        "conditions": [
+          {
+            "text": "블록을 움직인다",
+            "source_quote": "블록을 움직여",
+            "strength": "required",
+            "terms": [
+              "블록",
+              "움직임",
+              "block",
+              "move"
+            ]
+          },
+          {
+            "text": "게임 규칙을 바꾼다",
+            "source_quote": "게임 규칙 자체를 바꾸는",
+            "strength": "required",
+            "terms": [
+              "게임 규칙",
+              "변경",
+              "game rules",
+              "change"
+            ]
+          },
+          {
+            "text": "퍼즐 게임이다",
+            "source_quote": "퍼즐 게임",
+            "strength": "required",
+            "terms": [
+              "퍼즐",
+              "게임",
+              "puzzle",
+              "game"
+            ]
+          }
+        ]
+      },
+      "raw_result": {
+        "results": [
+          {
+            "game_id": 996,
+            "match_score": 70,
+            "preference_hits": 0,
+            "title_hits": 0,
+            "reason": "게임 내에서 블록을 조작하여 레벨의 작동 방식을 변경할 수 있다는 설명이 있어 블록을 움직이는 활동이 포함되어 있음을 확인할 수 있다. / 게임 규칙을 변경할 수 있다는 설명이 명시되어 있어 이 조건이 충족된다. / 게임이 퍼즐 게임이라고 명시되어 있으며, 퍼즐 요소가 포함되어 있음을 확인할 수 있다.",
+            "semantic_evidence": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "met",
+                  "evidence_ids": [
+                    "description:1",
+                    "description:3"
+                  ],
+                  "explanation": "게임 내에서 블록을 조작하여 레벨의 작동 방식을 변경할 수 있다는 설명이 있어 블록을 움직이는 활동이 포함되어 있음을 확인할 수 있다.",
+                  "evidence": [
+                    {
+                      "id": "description:1",
+                      "field": "description",
+                      "quote": "In every level, the rules themselves are lying as blocks you can interact with; by manipulating them, you can change how the level works and cause surprising, unexpected interactions!"
+                    },
+                    {
+                      "id": "description:3",
+                      "field": "description",
+                      "quote": "The game has over 100 levels that experiment with the game's mechanics in a multitude of ways, requiring the player to understand and manipulate the rules of the game and figure out devious ways to make the objects in the game world interact."
+                    }
+                  ],
+                  "audit": {
+                    "index": 0,
+                    "verdict": "supported",
+                    "missing": [],
+                    "reason": "블록을 움직이는 것은 게임 내에서 규칙을 조작하는 방법으로 설명되며, 인용된 증거에서 블록을 조작하여 레벨의 작동 방식을 변경할 수 있다는 내용이 명확히 언급되어 있어 조건이 입증된다."
+                  }
+                },
+                {
+                  "index": 1,
+                  "status": "met",
+                  "evidence_ids": [
+                    "description:0",
+                    "description:1"
+                  ],
+                  "explanation": "게임 규칙을 변경할 수 있다는 설명이 명시되어 있어 이 조건이 충족된다.",
+                  "evidence": [
+                    {
+                      "id": "description:0",
+                      "field": "description",
+                      "quote": "Baba Is You is a puzzle game where you can change the rules by which you play."
+                    },
+                    {
+                      "id": "description:1",
+                      "field": "description",
+                      "quote": "In every level, the rules themselves are lying as blocks you can interact with; by manipulating them, you can change how the level works and cause surprising, unexpected interactions!"
+                    }
+                  ],
+                  "audit": {
+                    "index": 1,
+                    "verdict": "supported",
+                    "missing": [],
+                    "reason": "게임 규칙을 바꾼다는 조건은 게임의 기본 개념인 규칙 변경 가능성에 대한 설명과 블록을 조작하여 레벨의 작동 방식을 변경할 수 있다는 증거로 충분히 입증된다."
+                  }
+                },
+                {
+                  "index": 2,
+                  "status": "met",
+                  "evidence_ids": [
+                    "description:0",
+                    "description:2"
+                  ],
+                  "explanation": "게임이 퍼즐 게임이라고 명시되어 있으며, 퍼즐 요소가 포함되어 있음을 확인할 수 있다.",
+                  "evidence": [
+                    {
+                      "id": "description:0",
+                      "field": "description",
+                      "quote": "Baba Is You is a puzzle game where you can change the rules by which you play."
+                    },
+                    {
+                      "id": "description:2",
+                      "field": "description",
+                      "quote": "With some simple block-pushing you can turn yourself into a rock, turn patches of grass into dangerously hot obstacles, and even change the goal you need to reach to something entirely different."
+                    }
+                  ],
+                  "audit": {
+                    "index": 2,
+                    "verdict": "supported",
+                    "missing": [],
+                    "reason": "퍼즐 게임이라는 조건은 게임의 설명에서 'Baba Is You is a puzzle game'이라는 명확한 언급이 있어 입증된다."
+                  }
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 1020,
+            "match_score": 70,
+            "preference_hits": 0,
+            "title_hits": 0,
+            "reason": "게임 내에서 Kara는 물체를 이동시키는 능력을 사용하여 경로를 막는 물체와 플랫폼을 이동할 수 있다고 명시되어 있습니다. / Kara는 물리 법칙을 바꿀 수 있는 총을 가지고 있으며, 이는 게임 규칙을 변경하는 기능을 포함합니다. / 게임은 '퍼즐 해결' 요소가 포함된 '액션 플랫폼 게임'으로 설명되어 있어 퍼즐 게임으로 분류됩니다.",
+            "semantic_evidence": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "met",
+                  "evidence_ids": [
+                    "description:4"
+                  ],
+                  "explanation": "게임 내에서 Kara는 물체를 이동시키는 능력을 사용하여 경로를 막는 물체와 플랫폼을 이동할 수 있다고 명시되어 있습니다.",
+                  "evidence": [
+                    {
+                      "id": "description:4",
+                      "field": "description",
+                      "quote": "These powers can also be utilized to move objects that block her path and platforms that Kara stands on in order to traverse the levels."
+                    }
+                  ],
+                  "audit": {
+                    "index": 0,
+                    "verdict": "supported",
+                    "missing": [],
+                    "reason": "인용에서 블록을 움직이는 능력이 명시되어 있으며, 이는 조건을 충족한다."
+                  }
+                },
+                {
+                  "index": 1,
+                  "status": "met",
+                  "evidence_ids": [
+                    "description:2"
+                  ],
+                  "explanation": "Kara는 물리 법칙을 바꿀 수 있는 총을 가지고 있으며, 이는 게임 규칙을 변경하는 기능을 포함합니다.",
+                  "evidence": [
+                    {
+                      "id": "description:2",
+                      "field": "description",
+                      "quote": "She has a gun that is able to alter the laws of physics through the creation of pockets of gravity and anti-gravity."
+                    }
+                  ],
+                  "audit": {
+                    "index": 1,
+                    "verdict": "supported",
+                    "missing": [],
+                    "reason": "인용에서 물리 법칙을 변경할 수 있는 능력이 언급되어 있어 게임 규칙을 바꾼다는 조건을 충족한다."
+                  }
+                },
+                {
+                  "index": 2,
+                  "status": "met",
+                  "evidence_ids": [
+                    "description:0"
+                  ],
+                  "explanation": "게임은 '퍼즐 해결' 요소가 포함된 '액션 플랫폼 게임'으로 설명되어 있어 퍼즐 게임으로 분류됩니다.",
+                  "evidence": [
+                    {
+                      "id": "description:0",
+                      "field": "description",
+                      "quote": "Defy Gravity is an action platformer that is a mix between classic platforming and gravity based puzzle solving."
+                    }
+                  ],
+                  "audit": {
+                    "index": 2,
+                    "verdict": "supported",
+                    "missing": [],
+                    "reason": "인용에서 퍼즐 해결 요소가 포함된 게임임을 명시하고 있어 퍼즐 게임이라는 조건을 충족한다."
+                  }
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          }
+        ],
+        "candidate_count": 1189,
+        "checked_count": 10,
+        "unchecked_count": 1179,
+        "partial": true,
+        "diagnostics": [
+          {
+            "game_id": 996,
+            "title": "Baba Is You",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "block",
+                  "블록"
+                ]
+              },
+              {
+                "index": 1,
+                "terms": [
+                  "change",
+                  "rules",
+                  "변경"
+                ]
+              },
+              {
+                "index": 2,
+                "terms": [
+                  "puzzle",
+                  "게임",
+                  "퍼즐"
+                ]
+              }
+            ],
+            "admitted": true,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "met",
+                  "evidence_ids": [
+                    "description:1",
+                    "description:3"
+                  ],
+                  "explanation": "게임 내에서 블록을 조작하여 레벨의 작동 방식을 변경할 수 있다는 설명이 있어 블록을 움직이는 활동이 포함되어 있음을 확인할 수 있다.",
+                  "evidence": [
+                    {
+                      "id": "description:1",
+                      "field": "description",
+                      "quote": "In every level, the rules themselves are lying as blocks you can interact with; by manipulating them, you can change how the level works and cause surprising, unexpected interactions!"
+                    },
+                    {
+                      "id": "description:3",
+                      "field": "description",
+                      "quote": "The game has over 100 levels that experiment with the game's mechanics in a multitude of ways, requiring the player to understand and manipulate the rules of the game and figure out devious ways to make the objects in the game world interact."
+                    }
+                  ],
+                  "audit": {
+                    "index": 0,
+                    "verdict": "supported",
+                    "missing": [],
+                    "reason": "블록을 움직이는 것은 게임 내에서 규칙을 조작하는 방법으로 설명되며, 인용된 증거에서 블록을 조작하여 레벨의 작동 방식을 변경할 수 있다는 내용이 명확히 언급되어 있어 조건이 입증된다."
+                  }
+                },
+                {
+                  "index": 1,
+                  "status": "met",
+                  "evidence_ids": [
+                    "description:0",
+                    "description:1"
+                  ],
+                  "explanation": "게임 규칙을 변경할 수 있다는 설명이 명시되어 있어 이 조건이 충족된다.",
+                  "evidence": [
+                    {
+                      "id": "description:0",
+                      "field": "description",
+                      "quote": "Baba Is You is a puzzle game where you can change the rules by which you play."
+                    },
+                    {
+                      "id": "description:1",
+                      "field": "description",
+                      "quote": "In every level, the rules themselves are lying as blocks you can interact with; by manipulating them, you can change how the level works and cause surprising, unexpected interactions!"
+                    }
+                  ],
+                  "audit": {
+                    "index": 1,
+                    "verdict": "supported",
+                    "missing": [],
+                    "reason": "게임 규칙을 바꾼다는 조건은 게임의 기본 개념인 규칙 변경 가능성에 대한 설명과 블록을 조작하여 레벨의 작동 방식을 변경할 수 있다는 증거로 충분히 입증된다."
+                  }
+                },
+                {
+                  "index": 2,
+                  "status": "met",
+                  "evidence_ids": [
+                    "description:0",
+                    "description:2"
+                  ],
+                  "explanation": "게임이 퍼즐 게임이라고 명시되어 있으며, 퍼즐 요소가 포함되어 있음을 확인할 수 있다.",
+                  "evidence": [
+                    {
+                      "id": "description:0",
+                      "field": "description",
+                      "quote": "Baba Is You is a puzzle game where you can change the rules by which you play."
+                    },
+                    {
+                      "id": "description:2",
+                      "field": "description",
+                      "quote": "With some simple block-pushing you can turn yourself into a rock, turn patches of grass into dangerously hot obstacles, and even change the goal you need to reach to something entirely different."
+                    }
+                  ],
+                  "audit": {
+                    "index": 2,
+                    "verdict": "supported",
+                    "missing": [],
+                    "reason": "퍼즐 게임이라는 조건은 게임의 설명에서 'Baba Is You is a puzzle game'이라는 명확한 언급이 있어 입증된다."
+                  }
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 339,
+            "title": "Resident Evil 2",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "move",
+                  "움직임"
+                ]
+              },
+              {
+                "index": 1,
+                "terms": [
+                  "change",
+                  "변경"
+                ]
+              },
+              {
+                "index": 2,
+                "terms": [
+                  "puzzle",
+                  "게임",
+                  "퍼즐"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "not_met",
+                  "evidence_ids": [
+                    "description:10"
+                  ],
+                  "explanation": "게임에서 블록을 움직인다는 직접적인 언급이 없으며, 퍼즐 해결이 포함되어 있지만 블록을 움직이는 활동은 확인되지 않음.",
+                  "evidence": [
+                    {
+                      "id": "description:10",
+                      "field": "description",
+                      "quote": "The game combines puzzle solving with zombie fights."
+                    }
+                  ]
+                },
+                {
+                  "index": 1,
+                  "status": "not_met",
+                  "evidence_ids": [
+                    "description:12"
+                  ],
+                  "explanation": "게임 규칙을 바꾼다는 내용이 있지만, 구체적으로 어떤 규칙이 변경되는지에 대한 정보가 부족하여 충족되지 않음.",
+                  "evidence": [
+                    {
+                      "id": "description:12",
+                      "field": "description",
+                      "quote": "###Changes from the original Besides the updated graphics, the remake features a new camera and controls."
+                    }
+                  ]
+                },
+                {
+                  "index": 2,
+                  "status": "met",
+                  "evidence_ids": [
+                    "description:10"
+                  ],
+                  "explanation": "게임이 퍼즐 해결과 좀비 싸움을 결합한 퍼즐 게임이라는 언급이 있어 조건을 충족함.",
+                  "evidence": [
+                    {
+                      "id": "description:10",
+                      "field": "description",
+                      "quote": "The game combines puzzle solving with zombie fights."
+                    }
+                  ],
+                  "audit": {
+                    "index": 2,
+                    "verdict": "supported",
+                    "missing": [],
+                    "reason": "퍼즐 해결이 게임의 주요 요소로 언급되어 있으므로 퍼즐 게임이라는 조건을 입증한다."
+                  }
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 167,
+            "title": "AudioSurf",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "block",
+                  "블록"
+                ]
+              },
+              {
+                "index": 1,
+                "terms": [
+                  "change"
+                ]
+              },
+              {
+                "index": 2,
+                "terms": [
+                  "puzzle",
+                  "게임",
+                  "퍼즐"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "met",
+                  "evidence_ids": [
+                    "description:2"
+                  ],
+                  "explanation": "플레이어는 '카'라고 불리는 색깔 블록을 모아 같은 색 블록을 세 개 이상 묶어야 하므로 블록을 움직이는 활동이 포함된다.",
+                  "evidence": [
+                    {
+                      "id": "description:2",
+                      "field": "description",
+                      "quote": "The players have to collect colored blocks known as \"cars\" and form clusters of three or more blocks of the same color."
+                    }
+                  ],
+                  "audit": {
+                    "index": 0,
+                    "verdict": "supported",
+                    "missing": [],
+                    "reason": "블록을 움직인다는 조건은 색깔 블록을 수집하고 같은 색 블록으로 클러스터를 형성하는 활동을 통해 입증된다."
+                  }
+                },
+                {
+                  "index": 1,
+                  "status": "unknown",
+                  "evidence_ids": [
+                    "description:10"
+                  ],
+                  "explanation": "조건 전체의 근거 부족: 게임 규칙을 바꾼다는 조건을 입증할 수 있는 직접적인 근거가 없다.",
+                  "evidence": [
+                    {
+                      "id": "description:10",
+                      "field": "description",
+                      "quote": "The main feature of Audiosurf is the synchronization of the track, traffic pattern, and color with the song you choose."
+                    }
+                  ],
+                  "audit": {
+                    "index": 1,
+                    "verdict": "insufficient",
+                    "missing": [
+                      "게임 규칙을 바꾼다"
+                    ],
+                    "reason": "게임 규칙을 바꾼다는 조건을 입증할 수 있는 직접적인 근거가 없다."
+                  },
+                  "model_status": "met"
+                },
+                {
+                  "index": 2,
+                  "status": "met",
+                  "evidence_ids": [
+                    "description:0"
+                  ],
+                  "explanation": "Audiosurf는 퍼즐 리듬 게임으로 명시되어 있어 퍼즐 게임의 조건을 충족한다.",
+                  "evidence": [
+                    {
+                      "id": "description:0",
+                      "field": "description",
+                      "quote": "Audiosurf is a puzzle rhythm game developed by Invisible Handlebar."
+                    }
+                  ],
+                  "audit": {
+                    "index": 2,
+                    "verdict": "supported",
+                    "missing": [],
+                    "reason": "퍼즐 게임이라는 조건은 Audiosurf가 퍼즐 리듬 게임으로 개발되었다는 설명을 통해 입증된다."
+                  }
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 636,
+            "title": "Aegis Defenders",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "block",
+                  "블록"
+                ]
+              },
+              {
+                "index": 1,
+                "terms": [
+                  "change",
+                  "변경"
+                ]
+              },
+              {
+                "index": 2,
+                "terms": [
+                  "게임"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "met",
+                  "evidence_ids": [
+                    "description:14"
+                  ],
+                  "explanation": "게임 내에서 '블록, 포탑, 함정을 만들어' 방어하는 요소가 명시되어 있어 블록을 움직이는 활동이 포함됨을 확인할 수 있다.",
+                  "evidence": [
+                    {
+                      "id": "description:14",
+                      "field": "description",
+                      "quote": "Build blocks, turrets, and traps to defend an area from hordes of enemies in our Tower-Defense inspired combat."
+                    }
+                  ],
+                  "audit": {
+                    "index": 0,
+                    "verdict": "supported",
+                    "missing": [],
+                    "reason": "블록을 움직인다라는 조건은 'Build blocks'라는 인용에서 직접적으로 지지받고 있다."
+                  }
+                },
+                {
+                  "index": 1,
+                  "status": "met",
+                  "evidence_ids": [
+                    "description:8"
+                  ],
+                  "explanation": "'다양한 아이템 조합을 결합하여 방어 설정을 변경해 보세요'라는 문구에서 게임 규칙을 바꾸는 요소가 존재함을 알 수 있다.",
+                  "evidence": [
+                    {
+                      "id": "description:8",
+                      "field": "description",
+                      "quote": "Try fusing different combinations of items together to change your defensive setup."
+                    }
+                  ],
+                  "audit": {
+                    "index": 1,
+                    "verdict": "supported",
+                    "missing": [],
+                    "reason": "게임 규칙을 바꾼다라는 조건은 'change your defensive setup'이라는 인용에서 직접적으로 지지받고 있다."
+                  }
+                },
+                {
+                  "index": 2,
+                  "status": "unknown",
+                  "evidence_ids": [
+                    "description:3"
+                  ],
+                  "explanation": "조건 전체의 근거 부족: 퍼즐 게임이라는 조건은 제공된 인용에서 직접적으로 지지받지 못하고 있다.",
+                  "evidence": [
+                    {
+                      "id": "description:3",
+                      "field": "description",
+                      "quote": "Explore, build, & defend in this 2D platformer that blends Metroidvania style combat with Tower Defense strategy."
+                    }
+                  ],
+                  "audit": {
+                    "index": 2,
+                    "verdict": "insufficient",
+                    "missing": [
+                      "퍼즐 게임이다"
+                    ],
+                    "reason": "퍼즐 게임이라는 조건은 제공된 인용에서 직접적으로 지지받지 못하고 있다."
+                  },
+                  "model_status": "met"
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 1020,
+            "title": "Defy Gravity Extended",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "block",
+                  "move"
+                ]
+              },
+              {
+                "index": 1,
+                "terms": [
+                  "change"
+                ]
+              },
+              {
+                "index": 2,
+                "terms": [
+                  "puzzle",
+                  "게임",
+                  "퍼즐"
+                ]
+              }
+            ],
+            "admitted": true,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "met",
+                  "evidence_ids": [
+                    "description:4"
+                  ],
+                  "explanation": "게임 내에서 Kara는 물체를 이동시키는 능력을 사용하여 경로를 막는 물체와 플랫폼을 이동할 수 있다고 명시되어 있습니다.",
+                  "evidence": [
+                    {
+                      "id": "description:4",
+                      "field": "description",
+                      "quote": "These powers can also be utilized to move objects that block her path and platforms that Kara stands on in order to traverse the levels."
+                    }
+                  ],
+                  "audit": {
+                    "index": 0,
+                    "verdict": "supported",
+                    "missing": [],
+                    "reason": "인용에서 블록을 움직이는 능력이 명시되어 있으며, 이는 조건을 충족한다."
+                  }
+                },
+                {
+                  "index": 1,
+                  "status": "met",
+                  "evidence_ids": [
+                    "description:2"
+                  ],
+                  "explanation": "Kara는 물리 법칙을 바꿀 수 있는 총을 가지고 있으며, 이는 게임 규칙을 변경하는 기능을 포함합니다.",
+                  "evidence": [
+                    {
+                      "id": "description:2",
+                      "field": "description",
+                      "quote": "She has a gun that is able to alter the laws of physics through the creation of pockets of gravity and anti-gravity."
+                    }
+                  ],
+                  "audit": {
+                    "index": 1,
+                    "verdict": "supported",
+                    "missing": [],
+                    "reason": "인용에서 물리 법칙을 변경할 수 있는 능력이 언급되어 있어 게임 규칙을 바꾼다는 조건을 충족한다."
+                  }
+                },
+                {
+                  "index": 2,
+                  "status": "met",
+                  "evidence_ids": [
+                    "description:0"
+                  ],
+                  "explanation": "게임은 '퍼즐 해결' 요소가 포함된 '액션 플랫폼 게임'으로 설명되어 있어 퍼즐 게임으로 분류됩니다.",
+                  "evidence": [
+                    {
+                      "id": "description:0",
+                      "field": "description",
+                      "quote": "Defy Gravity is an action platformer that is a mix between classic platforming and gravity based puzzle solving."
+                    }
+                  ],
+                  "audit": {
+                    "index": 2,
+                    "verdict": "supported",
+                    "missing": [],
+                    "reason": "인용에서 퍼즐 해결 요소가 포함된 게임임을 명시하고 있어 퍼즐 게임이라는 조건을 충족한다."
+                  }
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 598,
+            "title": "South Park: The Fractured But Whole",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "block",
+                  "move",
+                  "블록"
+                ]
+              },
+              {
+                "index": 1,
+                "terms": [
+                  "change"
+                ]
+              },
+              {
+                "index": 2,
+                "terms": [
+                  "게임"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "unknown",
+                  "evidence_ids": [
+                    "description:12"
+                  ],
+                  "explanation": "유효한 원문 문장 ID가 없습니다.",
+                  "evidence": [],
+                  "model_status": "met"
+                },
+                {
+                  "index": 1,
+                  "status": "met",
+                  "evidence_ids": [
+                    "description:10"
+                  ],
+                  "explanation": "전투 시스템의 주요 변화로 게임 규칙이 변경된다고 언급되어 있어 '게임 규칙을 바꾼다'는 조건이 충족된다.",
+                  "evidence": [
+                    {
+                      "id": "description:10",
+                      "field": "description",
+                      "quote": "The main change in the combat system is visual: now instead of a static battlefield, players and NPCs can move freely along the battlefield divided into blocks and use its features to create a tactical advantage."
+                    }
+                  ],
+                  "audit": {
+                    "index": 1,
+                    "verdict": "supported",
+                    "missing": [],
+                    "reason": "인용이 게임 규칙의 변경을 명확히 설명하고 있음."
+                  }
+                },
+                {
+                  "index": 2,
+                  "status": "unknown",
+                  "evidence_ids": [
+                    "description:7"
+                  ],
+                  "explanation": "조건 전체의 근거 부족: 제공된 인용이 퍼즐 게임이라는 조건을 입증하지 못함.",
+                  "evidence": [
+                    {
+                      "id": "description:7",
+                      "field": "description",
+                      "quote": "###Key features Gameplay-wise the game has not changed much: it's still a game similar to jRPG with step-by-step battles and a pseudo-open world, which is divided into story locations."
+                    }
+                  ],
+                  "audit": {
+                    "index": 2,
+                    "verdict": "insufficient",
+                    "missing": [
+                      "퍼즐 게임이다"
+                    ],
+                    "reason": "제공된 인용이 퍼즐 게임이라는 조건을 입증하지 못함."
+                  },
+                  "model_status": "met"
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 832,
+            "title": "Shank 2",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "block",
+                  "move",
+                  "움직임"
+                ]
+              },
+              {
+                "index": 1,
+                "terms": [
+                  "변경"
+                ]
+              },
+              {
+                "index": 2,
+                "terms": [
+                  "게임"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "explanation": "유효한 원문 문장 ID가 없습니다.",
+                  "evidence": [],
+                  "model_status": "not_met"
+                },
+                {
+                  "index": 1,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "explanation": "유효한 원문 문장 ID가 없습니다.",
+                  "evidence": [],
+                  "model_status": "not_met"
+                },
+                {
+                  "index": 2,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "explanation": "유효한 원문 문장 ID가 없습니다.",
+                  "evidence": [],
+                  "model_status": "not_met"
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 421,
+            "title": "Burnout Paradise: The Ultimate Box",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "move",
+                  "움직임"
+                ]
+              },
+              {
+                "index": 1,
+                "terms": [
+                  "change",
+                  "변경"
+                ]
+              },
+              {
+                "index": 2,
+                "terms": [
+                  "게임"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "explanation": "유효한 원문 문장 ID가 없습니다.",
+                  "evidence": [],
+                  "model_status": "not_met"
+                },
+                {
+                  "index": 1,
+                  "status": "met",
+                  "evidence_ids": [
+                    "description:4"
+                  ],
+                  "explanation": "게임 설명에서 '변경 사항은 게임 플레이에도 영향을 미쳤습니다'라는 문구가 있어 게임 규칙을 바꾼다는 조건을 충족함.",
+                  "evidence": [
+                    {
+                      "id": "description:4",
+                      "field": "description",
+                      "quote": "Changes also affected the gameplay."
+                    }
+                  ],
+                  "audit": {
+                    "index": 1,
+                    "verdict": "supported",
+                    "missing": [],
+                    "reason": "'게임 규칙을 바꾼다'는 'Changes also affected the gameplay.'라는 근거로 입증된다."
+                  }
+                },
+                {
+                  "index": 2,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "explanation": "유효한 원문 문장 ID가 없습니다.",
+                  "evidence": [],
+                  "model_status": "not_met"
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 1063,
+            "title": "Frozen Synapse",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "move",
+                  "움직임"
+                ]
+              },
+              {
+                "index": 1,
+                "terms": [
+                  "change",
+                  "변경"
+                ]
+              },
+              {
+                "index": 2,
+                "terms": [
+                  "게임"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "not_met",
+                  "evidence_ids": [
+                    "description:0",
+                    "description:1",
+                    "description:2"
+                  ],
+                  "explanation": "게임에서 블록을 움직인다는 직접적인 언급이 없으며, 대신 턴 기반 전략 게임으로서 병사들을 제어하는 내용이 포함되어 있다.",
+                  "evidence": [
+                    {
+                      "id": "description:0",
+                      "field": "description",
+                      "quote": "Frozen Synapse is a turn-based strategy in which all participants make a move simultaneously."
+                    },
+                    {
+                      "id": "description:1",
+                      "field": "description",
+                      "quote": "The player controls a small squad of soldiers who need to achieve the mission's goal - the destruction of all enemy forces."
+                    },
+                    {
+                      "id": "description:2",
+                      "field": "description",
+                      "quote": "All movement is planned in advance, one move is limited to 5 seconds."
+                    }
+                  ]
+                },
+                {
+                  "index": 1,
+                  "status": "not_met",
+                  "evidence_ids": [
+                    "description:0",
+                    "description:1",
+                    "description:2"
+                  ],
+                  "explanation": "게임 규칙을 바꾼다는 내용이 명시적으로 언급되지 않으며, 주어진 정보는 턴 기반 전략의 규칙을 따르는 것으로 보인다.",
+                  "evidence": [
+                    {
+                      "id": "description:0",
+                      "field": "description",
+                      "quote": "Frozen Synapse is a turn-based strategy in which all participants make a move simultaneously."
+                    },
+                    {
+                      "id": "description:1",
+                      "field": "description",
+                      "quote": "The player controls a small squad of soldiers who need to achieve the mission's goal - the destruction of all enemy forces."
+                    },
+                    {
+                      "id": "description:2",
+                      "field": "description",
+                      "quote": "All movement is planned in advance, one move is limited to 5 seconds."
+                    }
+                  ]
+                },
+                {
+                  "index": 2,
+                  "status": "not_met",
+                  "evidence_ids": [
+                    "description:0",
+                    "description:1",
+                    "description:2"
+                  ],
+                  "explanation": "퍼즐 게임이라는 언급이 없으며, 게임은 턴 기반 전략으로 병사들을 조작하는 내용이다.",
+                  "evidence": [
+                    {
+                      "id": "description:0",
+                      "field": "description",
+                      "quote": "Frozen Synapse is a turn-based strategy in which all participants make a move simultaneously."
+                    },
+                    {
+                      "id": "description:1",
+                      "field": "description",
+                      "quote": "The player controls a small squad of soldiers who need to achieve the mission's goal - the destruction of all enemy forces."
+                    },
+                    {
+                      "id": "description:2",
+                      "field": "description",
+                      "quote": "All movement is planned in advance, one move is limited to 5 seconds."
+                    }
+                  ]
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 1110,
+            "title": "We Happy Few",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "block"
+                ]
+              },
+              {
+                "index": 1,
+                "terms": [
+                  "rules"
+                ]
+              },
+              {
+                "index": 2,
+                "terms": [
+                  "puzzle",
+                  "게임",
+                  "퍼즐"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "explanation": "유효한 원문 문장 ID가 없습니다.",
+                  "evidence": [],
+                  "model_status": "not_met"
+                },
+                {
+                  "index": 1,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "explanation": "유효한 원문 문장 ID가 없습니다.",
+                  "evidence": [],
+                  "model_status": "not_met"
+                },
+                {
+                  "index": 2,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "explanation": "유효한 원문 문장 ID가 없습니다.",
+                  "evidence": [],
+                  "model_status": "not_met"
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          }
+        ],
+        "pipeline": "general-v3-retrieval-audit"
+      },
+      "returned_ids": [
+        996,
+        1020
+      ],
+      "expected_hits": [
+        996
+      ],
+      "expected_missing": [],
+      "forbidden_hits": [],
+      "constraint_violations": [],
+      "duplicate_results": false,
+      "unjudged_ids": [
+        1020
+      ],
+      "expected_ranks": {
+        "996": 1
+      },
+      "returned_games": [
+        {
+          "game_id": 996,
+          "title": "Baba Is You",
+          "title_ko": "바바 이즈 유",
+          "description": "Baba Is You is a puzzle game where you can change the rules by which you play. In every level, the rules themselves are lying as blocks you can interact with; by manipulating them, you can change how the level works and cause surprising, unexpected interactions! With some simple block-pushing you can turn yourself into a rock, turn patches of grass into dangerously hot obstacles, and even change the goal you need to reach to something entirely different.\nThe game has over 100 levels that experiment with the game's mechanics in a multitude of ways, requiring the player to understand and manipulate the rules of the game and figure out devious ways to make the objects in the game world interact. The game will also feater a level editor for making your own levels and campaigns.\nThe game was originally created for & won the Nordic Game Jam 2017. The event had 142 entries in total. The game was made using Multimedia Fusion 2 by Clickteam.",
+          "description_ko": "Baba Is You는 플레이 규칙을 변경할 수 있는 퍼즐 게임입니다. 모든 레벨에서 규칙 자체는 상호 작용할 수 있는 블록으로 존재합니다. 이를 조작하면 레벨 작동 방식을 변경하고 놀랍고 예상치 못한 상호 작용을 일으킬 수 있습니다! 간단한 블록 밀기 동작으로 자신을 바위로 만들고, 잔디밭을 위험할 정도로 뜨거운 장애물로 만들 수 있으며, 도달하기 위해 필요한 목표를 완전히 다른 것으로 변경할 수도 있습니다.\n이 게임에는 게임의 메커니즘을 다양한 방법으로 실험하는 100개가 넘는 레벨이 있으며, 플레이어는 게임의 규칙을 이해하고 조작하며 게임 세계의 개체가 상호 작용하도록 하는 기만적인 방법을 알아내야 합니다. 이 게임에는 자신만의 레벨과 캠페인을 만들 수 있는 레벨 편집기도 제공됩니다.\n이 게임은 원래 Nordic Game Jam 2017을 위해 제작되었으며 우승을 차지했습니다. 이 이벤트에는 총 142개의 항목이 있었습니다. 이 게임은 Clickteam의 Multimedia Fusion 2를 사용하여 제작되었습니다.",
+          "final_price": "15500.00",
+          "price_updated_at": null,
+          "is_singleplayer": true,
+          "is_multiplayer": false,
+          "is_coop": false,
+          "is_korean": false
+        },
+        {
+          "game_id": 1020,
+          "title": "Defy Gravity Extended",
+          "title_ko": "디파이 그래비티 익스텐디드",
+          "description": "Defy Gravity is an action platformer that is a mix between classic platforming and gravity based puzzle solving.  Kara, our heroine, has access to a unique gameplay mechanic that she uses to manipulate the world around her.  She has a gun that is able to alter the laws of physics through the creation of pockets of gravity and anti-gravity. By mastering the use of these abilities Kara is able to augment her jump in order to almost fly past obstacles. These powers can also be utilized to move objects that block her path and platforms that Kara stands on in order to traverse the levels.\nKey Features:\t\t\t\t\t\t\tUnique physics engine that provides a never before experienced gameplay experience.\nXbox controller and keyboard/mouse support\n24 unique levels\nA second quest mode that radically changes the game and adds an additional 24 levels\nCustom Soundtrack\n8 Steam Achievements\n",
+          "description_ko": "Defy Gravity는 클래식 플랫폼과 중력 기반 퍼즐 해결이 혼합된 액션 플랫폼 게임입니다.  우리의 주인공인 Kara는 주변 세계를 조작하는 데 사용하는 독특한 게임플레이 메커니즘을 이용할 수 있습니다.  그녀는 중력 주머니와 반중력 주머니를 만들어 물리 법칙을 바꿀 수 있는 총을 가지고 있습니다. 이러한 능력의 사용을 숙달함으로써 Kara는 장애물을 거의 지나갈 수 있도록 점프를 강화할 수 있습니다. 이러한 힘은 레벨을 횡단하기 위해 Kara가 서있는 플랫폼과 경로를 막는 물체를 이동하는 데에도 활용될 수 있습니다.\n주요 특징: 이전에 경험하지 못한 게임 플레이 경험을 제공하는 독특한 물리 엔진.\nXbox 컨트롤러 및 키보드/마우스 지원\n24개의 독특한 레벨\n게임을 근본적으로 바꾸고 24개의 레벨을 추가하는 두 번째 퀘스트 모드\n맞춤형 사운드트랙\n8개의 Steam 업적",
+          "final_price": "2300.00",
+          "price_updated_at": null,
+          "is_singleplayer": true,
+          "is_multiplayer": true,
+          "is_coop": false,
+          "is_korean": false
+        }
+      ],
+      "manual_review": {
+        "state": "pending",
+        "note": "CHECKS_PASS는 대표 ID와 명시 필터 검사 통과만 의미한다. 전체 결과의 관련성과 추천 이유의 근거는 별도 검토한다."
+      },
+      "elapsed_seconds": 61.451
+    },
+    {
+      "case": {
+        "number": 20,
+        "query": "농사와 주민 교류가 핵심이고, 협동도 되면 좋겠어",
+        "expected": [
+          48
+        ],
+        "forbidden": [
+          468,
+          604
+        ],
+        "expected_mode": "all",
+        "constraints": {},
+        "basis": "농사·주민 교류가 필수이고 협동은 선호다. Stardew는 모두 충족한다."
+      },
+      "status": "CHECKS_PASS",
+      "baseline_games": [
+        {
+          "game_id": 48,
+          "title": "Stardew Valley",
+          "title_ko": "스타듀 밸리",
+          "description": "The hero (in the beginning you can choose gender, name and appearance) - an office worker who inherited an abandoned farm. The landscape of the farm can also be selected. For example, you can decide whether there will be a river nearby for fishing.\nThe farm area needs to be cleared, and it will take time.\nThe hero has many different activities: plant and care for plants, raise livestock, practice crafts, extract ore, and also enter into relationships with residents of the neighbouring town to earn game money. Relationships with characters include communication, performing tasks for money, exchanging, searching for fossils and even military actions and marrying. The character is limited by the reserve of strength and health - both parameters are visible on the screen, and the game automatically puts the hero to rest if the limit of his capabilities is close. The game does not set any ultimate or primary goal, its many possibilities are designed for an unlimited time.",
+          "description_ko": "주인공(시작할 때 성별, 이름, 외모를 선택할 수 있습니다)은 버려진 농장을 물려받은 회사원입니다. 농장의 지형도 선택할 수 있는데, 예를 들어 근처에 낚시를 할 수 있는 강을 둘지 정할 수 있습니다.\n농장 부지는 정리해야 하며, 여기에는 시간이 걸립니다.\n주인공에게는 다양한 활동거리가 있습니다. 작물을 심고 돌보고, 가축을 기르고, 수공예를 익히고, 광석을 캐며, 이웃 마을 주민들과 관계를 맺어 게임 머니를 벌 수 있습니다. 등장인물과의 관계에는 대화, 돈을 위한 심부름 수행, 물물교환, 화석 찾기, 심지어 전투와 결혼까지 포함됩니다. 캐릭터는 체력과 기력 수치에 제약을 받는데, 두 수치 모두 화면에 표시되며, 한계에 가까워지면 게임이 자동으로 주인공을 쉬게 합니다. 게임은 어떤 최종 목표나 주된 목표도 정해두지 않으며, 그 수많은 가능성은 무한한 시간을 위해 설계되어 있습니다.",
+          "final_price": "16000.00",
+          "price_updated_at": "2026-11-24 16:56:20.442793+00:00",
+          "is_singleplayer": true,
+          "is_multiplayer": true,
+          "is_coop": true,
+          "is_korean": true
+        },
+        {
+          "game_id": 468,
+          "title": "Overcooked! 2",
+          "title_ko": "오버쿡드! 2",
+          "description": "Just UpdatedNEW GAME PLUS\nIt's time for a new challenge! There's a 4th star to be collected, but it's not going to be easy.\nNew Game Plus unlocks once all the story mode levels have been completed in Campaign, so get cooking.\nReview Scores\nBest Family/Social Game\nAbout the GameOvercooked returns with a brand-new helping of chaotic cooking action! Journey back to the Onion Kingdom and assemble your team of chefs in classic couch co-op or online play for up to four players. Hold onto your aprons … it’s time to save the world (again!)\nOut of the frying pan, into the fire…\nYou’ve saved the world from the Ever Peckish. Now a new threat has arisen and it’s time to get back in the kitchen to stave off the hunger of The Unbread!\nONLINE/LOCAL MULTIPLAYER MADNESS You’ll knead to work together (or against each other) to get the highest score in chaotic local and online multiplayer.\nFEAST YOUR EYES ON THIS Journey across a brand new overworld map by land, sea and air. Get cooking in new themes ranging from sushi restaurants, magic schools, mines and even alien planets!\nWHET YOUR APPETITE!  Travel the land cooking up a range of new recipes that are sure to cater to any tastes, including sushi, cakes, burgers and pizzas.\nROMAINE CALM! Travel through teleporters, across moving platforms and save time by throwing ingredients across dynamic kitchens that shift and evolve. Some kitchens even whisk your chefs away to new locations.",
+          "description_ko": "방금 업데이트됨NEW GAME PLUS\n새로운 도전이 필요한 때입니다! 4번째 별을 모아야 하는데 쉽지 않을 것 같아요.\n캠페인에서 모든 스토리 모드 레벨이 완료되면 New Game Plus가 잠금 해제되므로 요리를 즐겨보세요.\n리뷰 점수\n최고의 가족/소셜 게임\nGameOvercooked가 새로운 혼란스러운 요리 액션으로 돌아왔습니다! 양파 왕국으로 돌아가 클래식 소파 협동 플레이나 최대 4명의 플레이어가 함께 즐길 수 있는 온라인 플레이에서 셰프 팀을 구성하세요. 앞치마를 꽉 쥐세요... 이제 세상을 구할 시간입니다(다시 한번!)\n프라이팬에서 불 속으로…\n당신은 Ever Peckish로부터 세상을 구했습니다. 이제 새로운 위협이 나타났습니다. 이제 The Unbread의 배고픔을 막기 위해 부엌으로 돌아갈 시간입니다!\n온라인/로컬 멀티플레이어 혼돈의 로컬 및 온라인 멀티플레이어에서 함께(또는 서로 대항하여) 노력하여 최고 점수를 얻으세요.\n육로, 바다, 공중을 통해 완전히 새로운 오버월드 지도를 가로질러 여행하세요. 스시 레스토랑, 마법 학교, 광산, 외계 행성까지 새로운 테마로 요리를 즐겨보세요!\n식욕을 돋우세요!  스시, 케이크, 버거, 피자 등 모든 입맛에 맞는 다양한 새로운 요리법을 요리하며 땅을 여행하세요.\n로메인 진정! 이동하고 진화하는 역동적인 주방에 재료를 던져 시간을 절약하고 텔레포터를 통해 이동하며 시간을 절약하세요. 일부 주방에서는 요리사를 새로운 장소로 데려가기도 합니다.",
+          "final_price": "6500.00",
+          "price_updated_at": null,
+          "is_singleplayer": true,
+          "is_multiplayer": true,
+          "is_coop": true,
+          "is_korean": false
+        },
+        {
+          "game_id": 604,
+          "title": "Factorio",
+          "title_ko": "팩토리오",
+          "description": "Factorio is an isometric space real-time strategy developed by Wube Software. \n\n###Story\nAn astronaut is stranded on the surface of a distant unknown planet, that is full with low life forms and fossil fuels. His main objective now is to survive and build a rocket to leave the planet. Luckily, the main character has a scientific background, hence why he can build any machinery from steam engines to exoskeletons, power grids, and oil plants. The planet's inhabitants start to think that they got infected by the astronaut and try to eliminate the threat as soon as possible.\n\n###Gameplay\nThe player controls only one character that can move around the map freely by walking at first and using vehicles later into the game. The unknown planet that the players explore is rich with oil, minerals, water, and other fauna.\n\nThe player controlled character can mine the resources by himself and the tools that can be crafted or by building specific mining equipment. The latter will be much more effective. The same thing goes for resource processing and other stages of item development as from the game's beginning, the players can't keep up with all the things they have to do simultaneously.\n\nThe game features a Tower Defence aspect, as the planet's inhabitants set out to kill the player and eliminate the cause of damage to their planet. The players have to build a sophisticated defense network of turrets and mines to protect themselves.",
+          "description_ko": "팩토리오는 Wube Software에서 개발한 등각 공간 실시간 전략입니다. \n\n###스토리\n우주 비행사는 낮은 생명체와 화석 연료로 가득 찬 머나먼 미지의 행성 표면에 좌초되었습니다. 이제 그의 주요 목표는 살아남아 행성을 떠나기 위한 로켓을 만드는 것입니다. 다행스럽게도 주인공은 과학적 배경을 갖고 있기 때문에 증기 엔진부터 외골격, 전력망, 석유 발전소에 이르기까지 모든 기계를 만들 수 있습니다. 행성의 주민들은 우주 비행사에 의해 감염되었다고 생각하기 시작하고 가능한 한 빨리 위협을 제거하려고 노력합니다.\n\n###게임플레이\n플레이어는 처음에는 걷고 나중에 게임에서 차량을 사용하여 지도를 자유롭게 이동할 수 있는 캐릭터 하나만 제어합니다. 플레이어가 탐험하는 미지의 행성에는 석유, 광물, 물, 기타 동물군이 풍부합니다.\n\n플레이어가 제어하는 ​​캐릭터는 스스로 자원을 채굴하거나 제작할 수 있는 도구를 사용하거나 특정 채굴 장비를 제작하여 채굴할 수 있습니다. 후자가 훨씬 더 효과적입니다. 게임 시작부터 자원 처리 및 기타 아이템 개발 단계에서도 마찬가지입니다. 플레이어는 동시에 수행해야 하는 모든 작업을 따라갈 수 없습니다.\n\n이 게임은 행성의 주민들이 플레이어를 죽이고 행성에 대한 손상 원인을 제거하기 시작하면서 타워 디펜스 측면을 특징으로 합니다. 플레이어는 자신을 보호하기 위해 포탑과 지뢰로 구성된 정교한 방어 네트워크를 구축해야 합니다.",
+          "final_price": "40000.00",
+          "price_updated_at": null,
+          "is_singleplayer": true,
+          "is_multiplayer": true,
+          "is_coop": true,
+          "is_korean": false
+        }
+      ],
+      "intent": {
+        "schema_version": 2,
+        "query": "농사와 주민 교류가 핵심이고, 협동도 되면 좋겠어",
+        "conditions": [
+          {
+            "text": "농사를 짓는다",
+            "source_quote": "농사와",
+            "strength": "required",
+            "terms": [
+              "농사",
+              "농업",
+              "작물",
+              "재배",
+              "farming",
+              "crops",
+              "agriculture"
+            ]
+          },
+          {
+            "text": "주민과 교류한다",
+            "source_quote": "주민 교류가 핵심이고",
+            "strength": "required",
+            "terms": [
+              "주민",
+              "교류",
+              "소통",
+              "interaction",
+              "community",
+              "communication"
+            ]
+          },
+          {
+            "text": "협동 플레이를 지원한다",
+            "source_quote": "협동도 되면 좋겠어",
+            "strength": "preferred",
+            "terms": [
+              "협동",
+              "cooperative",
+              "coop"
+            ]
+          }
+        ]
+      },
+      "raw_result": {
+        "results": [
+          {
+            "game_id": 48,
+            "match_score": 70,
+            "preference_hits": 0,
+            "title_hits": 0,
+            "reason": "게임 내에서 작물을 심고 돌보는 활동이 명시되어 있어 농사를 짓는 조건이 충족된다. / 주민들과의 관계를 맺고 소통하는 활동이 포함되어 있어 주민과 교류하는 조건이 충족된다.",
+            "semantic_evidence": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "met",
+                  "evidence_ids": [
+                    "description:4"
+                  ],
+                  "explanation": "게임 내에서 작물을 심고 돌보는 활동이 명시되어 있어 농사를 짓는 조건이 충족된다.",
+                  "evidence": [
+                    {
+                      "id": "description:4",
+                      "field": "description",
+                      "quote": "The hero has many different activities: plant and care for plants, raise livestock, practice crafts, extract ore, and also enter into relationships with residents of the neighbouring town to earn game money."
+                    }
+                  ],
+                  "audit": {
+                    "index": 0,
+                    "verdict": "supported",
+                    "missing": [],
+                    "reason": "농사를 짓는다는 조건은 식물 재배와 관련된 활동이 포함되어 있어 인용에서 직접적으로 지원된다."
+                  }
+                },
+                {
+                  "index": 1,
+                  "status": "met",
+                  "evidence_ids": [
+                    "description:4",
+                    "description:5"
+                  ],
+                  "explanation": "주민들과의 관계를 맺고 소통하는 활동이 포함되어 있어 주민과 교류하는 조건이 충족된다.",
+                  "evidence": [
+                    {
+                      "id": "description:4",
+                      "field": "description",
+                      "quote": "The hero has many different activities: plant and care for plants, raise livestock, practice crafts, extract ore, and also enter into relationships with residents of the neighbouring town to earn game money."
+                    },
+                    {
+                      "id": "description:5",
+                      "field": "description",
+                      "quote": "Relationships with characters include communication, performing tasks for money, exchanging, searching for fossils and even military actions and marrying."
+                    }
+                  ],
+                  "audit": {
+                    "index": 1,
+                    "verdict": "supported",
+                    "missing": [],
+                    "reason": "주민과 교류한다는 조건은 인용에서 주민과의 관계 형성을 포함한 여러 활동이 언급되어 있어 지원된다."
+                  }
+                },
+                {
+                  "index": 2,
+                  "status": "unknown",
+                  "evidence_ids": [
+                    "metadata:0"
+                  ],
+                  "explanation": "조건 전체의 근거 부족: 협동 플레이를 지원한다는 조건은 제공된 인용에서 직접적으로 언급되지 않아 입증되지 않았다.",
+                  "evidence": [
+                    {
+                      "id": "metadata:0",
+                      "field": "metadata",
+                      "quote": "{\"final_price_krw\": \"16000.00\", \"is_singleplayer\": true, \"is_multiplayer\": true, \"is_coop\": true, \"is_korean\": true}"
+                    }
+                  ],
+                  "audit": {
+                    "index": 2,
+                    "verdict": "insufficient",
+                    "missing": [
+                      "협동 플레이를 지원한다"
+                    ],
+                    "reason": "협동 플레이를 지원한다는 조건은 제공된 인용에서 직접적으로 언급되지 않아 입증되지 않았다."
+                  },
+                  "model_status": "met"
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          }
+        ],
+        "candidate_count": 1189,
+        "checked_count": 10,
+        "unchecked_count": 1179,
+        "partial": true,
+        "diagnostics": [
+          {
+            "game_id": 470,
+            "title": "Trove",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "farming",
+                  "농업",
+                  "작물"
+                ]
+              },
+              {
+                "index": 1,
+                "terms": [
+                  "community"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "unknown",
+                  "evidence_ids": [
+                    "description:30"
+                  ],
+                  "explanation": "유효한 원문 문장 ID가 없습니다.",
+                  "evidence": [],
+                  "model_status": "not_met"
+                },
+                {
+                  "index": 1,
+                  "status": "unknown",
+                  "evidence_ids": [
+                    "description:3"
+                  ],
+                  "explanation": "조건 전체의 근거 부족: 제공된 인용이 주민과 교류하는 것과 관련된 근거를 제공하지 않음.",
+                  "evidence": [
+                    {
+                      "id": "description:3",
+                      "field": "description",
+                      "quote": "About the GameGrab your friends, hone your blades, and set off for adventure in Trove, the ultimate action MMO!"
+                    }
+                  ],
+                  "audit": {
+                    "index": 1,
+                    "verdict": "insufficient",
+                    "missing": [
+                      "주민과 교류한다"
+                    ],
+                    "reason": "제공된 인용이 주민과 교류하는 것과 관련된 근거를 제공하지 않음."
+                  },
+                  "model_status": "met"
+                },
+                {
+                  "index": 2,
+                  "status": "met",
+                  "evidence_ids": [
+                    "metadata:0"
+                  ],
+                  "explanation": "게임이 협동 플레이를 지원한다고 명시되어 있어 협동 플레이 조건이 충족됨.",
+                  "evidence": [
+                    {
+                      "id": "metadata:0",
+                      "field": "metadata",
+                      "quote": "{\"final_price_krw\": \"0.00\", \"is_singleplayer\": false, \"is_multiplayer\": true, \"is_coop\": true, \"is_korean\": false}"
+                    }
+                  ],
+                  "audit": {
+                    "index": 2,
+                    "verdict": "supported",
+                    "missing": [],
+                    "reason": "협동 플레이를 지원한다는 조건은 제공된 메타데이터에서 협동(coop) 지원을 명시적으로 언급하고 있어 입증됨."
+                  }
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 1029,
+            "title": "Everybody's Gone to the Rapture",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "crops",
+                  "farming",
+                  "작물"
+                ]
+              },
+              {
+                "index": 1,
+                "terms": [
+                  "community"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "unknown",
+                  "evidence_ids": [
+                    "description:4"
+                  ],
+                  "explanation": "조건 전체의 근거 부족: 주어진 인용은 농사를 짓는 활동을 직접적으로 입증하지 않는다.",
+                  "evidence": [
+                    {
+                      "id": "description:4",
+                      "field": "description",
+                      "quote": "Down on Appleton’s farm, crops rustle untended."
+                    }
+                  ],
+                  "audit": {
+                    "index": 0,
+                    "verdict": "insufficient",
+                    "missing": [
+                      "농사를 짓는다"
+                    ],
+                    "reason": "주어진 인용은 농사를 짓는 활동을 직접적으로 입증하지 않는다."
+                  },
+                  "model_status": "met"
+                },
+                {
+                  "index": 1,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "explanation": "유효한 원문 문장 ID가 없습니다.",
+                  "evidence": [],
+                  "model_status": "not_met"
+                },
+                {
+                  "index": 2,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "explanation": "유효한 원문 문장 ID가 없습니다.",
+                  "evidence": [],
+                  "model_status": "not_met"
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 48,
+            "title": "Stardew Valley",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "farming",
+                  "작물"
+                ]
+              },
+              {
+                "index": 1,
+                "terms": [
+                  "communication",
+                  "주민"
+                ]
+              }
+            ],
+            "admitted": true,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "met",
+                  "evidence_ids": [
+                    "description:4"
+                  ],
+                  "explanation": "게임 내에서 작물을 심고 돌보는 활동이 명시되어 있어 농사를 짓는 조건이 충족된다.",
+                  "evidence": [
+                    {
+                      "id": "description:4",
+                      "field": "description",
+                      "quote": "The hero has many different activities: plant and care for plants, raise livestock, practice crafts, extract ore, and also enter into relationships with residents of the neighbouring town to earn game money."
+                    }
+                  ],
+                  "audit": {
+                    "index": 0,
+                    "verdict": "supported",
+                    "missing": [],
+                    "reason": "농사를 짓는다는 조건은 식물 재배와 관련된 활동이 포함되어 있어 인용에서 직접적으로 지원된다."
+                  }
+                },
+                {
+                  "index": 1,
+                  "status": "met",
+                  "evidence_ids": [
+                    "description:4",
+                    "description:5"
+                  ],
+                  "explanation": "주민들과의 관계를 맺고 소통하는 활동이 포함되어 있어 주민과 교류하는 조건이 충족된다.",
+                  "evidence": [
+                    {
+                      "id": "description:4",
+                      "field": "description",
+                      "quote": "The hero has many different activities: plant and care for plants, raise livestock, practice crafts, extract ore, and also enter into relationships with residents of the neighbouring town to earn game money."
+                    },
+                    {
+                      "id": "description:5",
+                      "field": "description",
+                      "quote": "Relationships with characters include communication, performing tasks for money, exchanging, searching for fossils and even military actions and marrying."
+                    }
+                  ],
+                  "audit": {
+                    "index": 1,
+                    "verdict": "supported",
+                    "missing": [],
+                    "reason": "주민과 교류한다는 조건은 인용에서 주민과의 관계 형성을 포함한 여러 활동이 언급되어 있어 지원된다."
+                  }
+                },
+                {
+                  "index": 2,
+                  "status": "unknown",
+                  "evidence_ids": [
+                    "metadata:0"
+                  ],
+                  "explanation": "조건 전체의 근거 부족: 협동 플레이를 지원한다는 조건은 제공된 인용에서 직접적으로 언급되지 않아 입증되지 않았다.",
+                  "evidence": [
+                    {
+                      "id": "metadata:0",
+                      "field": "metadata",
+                      "quote": "{\"final_price_krw\": \"16000.00\", \"is_singleplayer\": true, \"is_multiplayer\": true, \"is_coop\": true, \"is_korean\": true}"
+                    }
+                  ],
+                  "audit": {
+                    "index": 2,
+                    "verdict": "insufficient",
+                    "missing": [
+                      "협동 플레이를 지원한다"
+                    ],
+                    "reason": "협동 플레이를 지원한다는 조건은 제공된 인용에서 직접적으로 언급되지 않아 입증되지 않았다."
+                  },
+                  "model_status": "met"
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 280,
+            "title": "Surviving Mars",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "작물",
+                  "재배"
+                ]
+              },
+              {
+                "index": 1,
+                "terms": [
+                  "community",
+                  "주민"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "met",
+                  "evidence_ids": [
+                    "description:8"
+                  ],
+                  "explanation": "게임 내에서 '자신만의 음식을 재배'하는 내용이 있어 농사를 짓는 활동이 포함되어 있다.",
+                  "evidence": [
+                    {
+                      "id": "description:8",
+                      "field": "description",
+                      "quote": "Cultivate your own food, mine minerals or just relax by the bar after a hard day’s work."
+                    }
+                  ],
+                  "audit": {
+                    "index": 0,
+                    "verdict": "supported",
+                    "missing": [],
+                    "reason": "농사를 짓는다는 조건은 'Cultivate your own food'라는 인용으로 입증된다."
+                  }
+                },
+                {
+                  "index": 1,
+                  "status": "not_met",
+                  "evidence_ids": [
+                    "description:5"
+                  ],
+                  "explanation": "주민과의 교류에 대한 명확한 언급이 없으며, 주민 교류가 핵심이라는 내용이 확인되지 않는다.",
+                  "evidence": [
+                    {
+                      "id": "description:5",
+                      "field": "description",
+                      "quote": "Surviving Mars is a sci-fi city builder all about colonizing Mars and surviving the process."
+                    }
+                  ]
+                },
+                {
+                  "index": 2,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "explanation": "유효한 원문 문장 ID가 없습니다.",
+                  "evidence": [],
+                  "model_status": "not_met"
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 775,
+            "title": "RimWorld",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "farming",
+                  "재배"
+                ]
+              },
+              {
+                "index": 1,
+                "terms": [
+                  "community",
+                  "주민"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "unknown",
+                  "evidence_ids": [
+                    "description:5"
+                  ],
+                  "explanation": "조건 전체의 근거 부족: 농사를 짓는다는 조건을 입증할 수 있는 근거가 제공되지 않았다.",
+                  "evidence": [
+                    {
+                      "id": "description:5",
+                      "field": "description",
+                      "quote": "Tame and train cute pets, productive farm animals, and deadly attack beasts."
+                    }
+                  ],
+                  "audit": {
+                    "index": 0,
+                    "verdict": "insufficient",
+                    "missing": [
+                      "농사를 짓는다"
+                    ],
+                    "reason": "농사를 짓는다는 조건을 입증할 수 있는 근거가 제공되지 않았다."
+                  },
+                  "model_status": "met"
+                },
+                {
+                  "index": 1,
+                  "status": "unknown",
+                  "evidence_ids": [
+                    "description:6"
+                  ],
+                  "explanation": "조건 전체의 근거 부족: 주민과 교류한다는 조건을 입증할 수 있는 근거가 제공되지 않았다.",
+                  "evidence": [
+                    {
+                      "id": "description:6",
+                      "field": "description",
+                      "quote": "Watch colonists develop and break relationships with family members, lovers, and spouses."
+                    }
+                  ],
+                  "audit": {
+                    "index": 1,
+                    "verdict": "insufficient",
+                    "missing": [
+                      "주민과 교류한다"
+                    ],
+                    "reason": "주민과 교류한다는 조건을 입증할 수 있는 근거가 제공되지 않았다."
+                  },
+                  "model_status": "met"
+                },
+                {
+                  "index": 2,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "explanation": "유효한 원문 문장 ID가 없습니다.",
+                  "evidence": [],
+                  "model_status": "not_met"
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 1093,
+            "title": "Albion Online",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "crops",
+                  "작물"
+                ]
+              },
+              {
+                "index": 1,
+                "terms": [
+                  "주민"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "met",
+                  "evidence_ids": [
+                    "description:20"
+                  ],
+                  "explanation": "게임 내에서 작물을 심고 판매하거나 식품으로 제작하는 기능이 명시되어 있어 농사를 짓는 활동이 포함됨을 확인할 수 있다.",
+                  "evidence": [
+                    {
+                      "id": "description:20",
+                      "field": "description",
+                      "quote": "Plant crops to sell or craft into food, raise your own livestock and mounts, and place crafting stations for other players to use for a fee."
+                    }
+                  ],
+                  "audit": {
+                    "index": 0,
+                    "verdict": "supported",
+                    "missing": [],
+                    "reason": "농사를 짓는다는 조건은 작물 재배와 관련된 활동이 포함되어 있으며, 제공된 인용에서 작물 재배가 명시적으로 언급되므로 입증된다."
+                  }
+                },
+                {
+                  "index": 1,
+                  "status": "unknown",
+                  "evidence_ids": [
+                    "description:3"
+                  ],
+                  "explanation": "조건 전체의 근거 부족: 주민과 교류한다는 조건을 입증할 수 있는 직접적인 근거가 없으며, 제공된 인용은 탐험과 전투, 집 짓기와 관련된 내용만 포함되어 있다.",
+                  "evidence": [
+                    {
+                      "id": "description:3",
+                      "field": "description",
+                      "quote": "Explore the world, take on other adventurers in thrilling battles, conquer territories, and build a home."
+                    }
+                  ],
+                  "audit": {
+                    "index": 1,
+                    "verdict": "insufficient",
+                    "missing": [
+                      "주민과 교류한다"
+                    ],
+                    "reason": "주민과 교류한다는 조건을 입증할 수 있는 직접적인 근거가 없으며, 제공된 인용은 탐험과 전투, 집 짓기와 관련된 내용만 포함되어 있다."
+                  },
+                  "model_status": "met"
+                },
+                {
+                  "index": 2,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "explanation": "유효한 원문 문장 ID가 없습니다.",
+                  "evidence": [],
+                  "model_status": "not_met"
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 903,
+            "title": "GameGuru",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "작물"
+                ]
+              },
+              {
+                "index": 1,
+                "terms": [
+                  "community"
+                ]
+              },
+              {
+                "index": 2,
+                "terms": [
+                  "협동"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "not_met",
+                  "evidence_ids": [
+                    "description:0"
+                  ],
+                  "explanation": "게임의 설명에서 농사와 관련된 내용이 전혀 언급되지 않음.",
+                  "evidence": [
+                    {
+                      "id": "description:0",
+                      "field": "description",
+                      "quote": "Welcome to GameGuru, the easy game maker."
+                    }
+                  ]
+                },
+                {
+                  "index": 1,
+                  "status": "not_met",
+                  "evidence_ids": [
+                    "description:2"
+                  ],
+                  "explanation": "주민과의 교류에 대한 언급이 없으며, 커뮤니티와의 상호작용이 핵심이라는 내용이 있지만 주민과의 직접적인 교류는 확인되지 않음.",
+                  "evidence": [
+                    {
+                      "id": "description:2",
+                      "field": "description",
+                      "quote": "Join us and our great & enthusiastic community on this journey."
+                    }
+                  ]
+                },
+                {
+                  "index": 2,
+                  "status": "unknown",
+                  "evidence_ids": [
+                    "description:72"
+                  ],
+                  "explanation": "유효한 원문 문장 ID가 없습니다.",
+                  "evidence": [],
+                  "model_status": "met"
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 1172,
+            "title": "Dub With Friends",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "작물"
+                ]
+              },
+              {
+                "index": 1,
+                "terms": [
+                  "community"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "not_met",
+                  "evidence_ids": [
+                    "description:2",
+                    "description:3"
+                  ],
+                  "explanation": "게임 설명에서 농사나 농업 관련 활동이 언급되지 않음.",
+                  "evidence": [
+                    {
+                      "id": "description:2",
+                      "field": "description",
+                      "quote": "LAUGH AT IT.Dub With Friends is an online party game where you and your friends turn video clips into your own ridiculous creations.Pick a clip, step up to the microphone, and replace the original dialogue with whatever comes to mind."
+                    },
+                    {
+                      "id": "description:3",
+                      "field": "description",
+                      "quote": "Once everyone is done, sit back and watch the finished dub together.DUB WITH YOUR FRIENDSJoin your friends online and put your voice acting skills, or complete lack thereof, to the test."
+                    }
+                  ]
+                },
+                {
+                  "index": 1,
+                  "status": "not_met",
+                  "evidence_ids": [
+                    "description:2",
+                    "description:3"
+                  ],
+                  "explanation": "게임의 주요 내용이 친구들과의 더빙 활동으로 주민과의 교류가 없음.",
+                  "evidence": [
+                    {
+                      "id": "description:2",
+                      "field": "description",
+                      "quote": "LAUGH AT IT.Dub With Friends is an online party game where you and your friends turn video clips into your own ridiculous creations.Pick a clip, step up to the microphone, and replace the original dialogue with whatever comes to mind."
+                    },
+                    {
+                      "id": "description:3",
+                      "field": "description",
+                      "quote": "Once everyone is done, sit back and watch the finished dub together.DUB WITH YOUR FRIENDSJoin your friends online and put your voice acting skills, or complete lack thereof, to the test."
+                    }
+                  ]
+                },
+                {
+                  "index": 2,
+                  "status": "met",
+                  "evidence_ids": [
+                    "metadata:0"
+                  ],
+                  "explanation": "게임이 협동 플레이를 지원한다고 명시되어 있음.",
+                  "evidence": [
+                    {
+                      "id": "metadata:0",
+                      "field": "metadata",
+                      "quote": "{\"final_price_krw\": \"0.00\", \"is_singleplayer\": true, \"is_multiplayer\": true, \"is_coop\": true, \"is_korean\": true}"
+                    }
+                  ],
+                  "audit": {
+                    "index": 2,
+                    "verdict": "supported",
+                    "missing": [],
+                    "reason": "제공된 메타데이터에서 협동 플레이를 지원하는 정보가 명시되어 있어 조건이 입증된다."
+                  }
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 1153,
+            "title": "theHunter: Call of the Wild",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "farming"
+                ]
+              },
+              {
+                "index": 1,
+                "terms": [
+                  "주민"
+                ]
+              },
+              {
+                "index": 2,
+                "terms": [
+                  "cooperative",
+                  "협동"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "explanation": "유효한 원문 문장 ID가 없습니다.",
+                  "evidence": [],
+                  "model_status": "not_met"
+                },
+                {
+                  "index": 1,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "explanation": "유효한 원문 문장 ID가 없습니다.",
+                  "evidence": [],
+                  "model_status": "not_met"
+                },
+                {
+                  "index": 2,
+                  "status": "met",
+                  "evidence_ids": [
+                    "description:3",
+                    "description:36"
+                  ],
+                  "explanation": "게임은 최대 8명의 플레이어가 참여할 수 있는 협동 및 경쟁 모드를 제공함.",
+                  "evidence": [
+                    {
+                      "id": "description:3",
+                      "field": "description",
+                      "quote": "In addition to its rich single player experience, theHunter: Call of the Wild offers unique multiplayer options – cooperative and competitive – for up to 8 players."
+                    },
+                    {
+                      "id": "description:36",
+                      "field": "description",
+                      "quote": "Join up to 8 friends (or complete strangers!) in cooperative and competitive modes."
+                    }
+                  ],
+                  "audit": {
+                    "index": 2,
+                    "verdict": "supported",
+                    "missing": [],
+                    "reason": "협동 플레이를 지원한다는 조건은 제공된 근거에서 명확히 입증되었다."
+                  }
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 625,
+            "title": "Tropico 3",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "farming"
+                ]
+              },
+              {
+                "index": 1,
+                "terms": [
+                  "주민"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "met",
+                  "evidence_ids": [
+                    "description:2"
+                  ],
+                  "explanation": "게임의 주요 임무 중 하나가 농장 건설을 요구하며, 이는 농사를 짓는 활동을 포함한다.",
+                  "evidence": [
+                    {
+                      "id": "description:2",
+                      "field": "description",
+                      "quote": "The primary task is to ensure the fulfillment of five basic needs for each resident: food (the requirement to build farms), housing (if a resident does not have a house, or he has nothing to pay for it, he makes shacks that spoil the beauty of the city and increase crime), religion (construction of temples), entertainment (build bars, cafes, cinemas) and medical support (construction of hospitals) How the government provides these aspects to its residents depends on the level of satisfaction of the population, as each need is different for each resident."
+                    }
+                  ],
+                  "audit": {
+                    "index": 0,
+                    "verdict": "supported",
+                    "missing": [],
+                    "reason": "농사를 짓는다는 조건은 'food (the requirement to build farms)'라는 인용에서 직접적으로 입증된다."
+                  }
+                },
+                {
+                  "index": 1,
+                  "status": "unknown",
+                  "evidence_ids": [
+                    "description:2"
+                  ],
+                  "explanation": "조건 전체의 근거 부족: 주민과 교류한다는 조건을 입증할 수 있는 직접적인 근거가 부족하다.",
+                  "evidence": [
+                    {
+                      "id": "description:2",
+                      "field": "description",
+                      "quote": "The primary task is to ensure the fulfillment of five basic needs for each resident: food (the requirement to build farms), housing (if a resident does not have a house, or he has nothing to pay for it, he makes shacks that spoil the beauty of the city and increase crime), religion (construction of temples), entertainment (build bars, cafes, cinemas) and medical support (construction of hospitals) How the government provides these aspects to its residents depends on the level of satisfaction of the population, as each need is different for each resident."
+                    }
+                  ],
+                  "audit": {
+                    "index": 1,
+                    "verdict": "insufficient",
+                    "missing": [
+                      "주민과 교류한다"
+                    ],
+                    "reason": "주민과 교류한다는 조건을 입증할 수 있는 직접적인 근거가 부족하다."
+                  },
+                  "model_status": "met"
+                },
+                {
+                  "index": 2,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "explanation": "유효한 원문 문장 ID가 없습니다.",
+                  "evidence": [],
+                  "model_status": "not_met"
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          }
+        ],
+        "pipeline": "general-v3-retrieval-audit"
+      },
+      "returned_ids": [
+        48
+      ],
+      "expected_hits": [
+        48
+      ],
+      "expected_missing": [],
+      "forbidden_hits": [],
+      "constraint_violations": [],
+      "duplicate_results": false,
+      "unjudged_ids": [],
+      "expected_ranks": {
+        "48": 1
+      },
+      "returned_games": [
+        {
+          "game_id": 48,
+          "title": "Stardew Valley",
+          "title_ko": "스타듀 밸리",
+          "description": "The hero (in the beginning you can choose gender, name and appearance) - an office worker who inherited an abandoned farm. The landscape of the farm can also be selected. For example, you can decide whether there will be a river nearby for fishing.\nThe farm area needs to be cleared, and it will take time.\nThe hero has many different activities: plant and care for plants, raise livestock, practice crafts, extract ore, and also enter into relationships with residents of the neighbouring town to earn game money. Relationships with characters include communication, performing tasks for money, exchanging, searching for fossils and even military actions and marrying. The character is limited by the reserve of strength and health - both parameters are visible on the screen, and the game automatically puts the hero to rest if the limit of his capabilities is close. The game does not set any ultimate or primary goal, its many possibilities are designed for an unlimited time.",
+          "description_ko": "주인공(시작할 때 성별, 이름, 외모를 선택할 수 있습니다)은 버려진 농장을 물려받은 회사원입니다. 농장의 지형도 선택할 수 있는데, 예를 들어 근처에 낚시를 할 수 있는 강을 둘지 정할 수 있습니다.\n농장 부지는 정리해야 하며, 여기에는 시간이 걸립니다.\n주인공에게는 다양한 활동거리가 있습니다. 작물을 심고 돌보고, 가축을 기르고, 수공예를 익히고, 광석을 캐며, 이웃 마을 주민들과 관계를 맺어 게임 머니를 벌 수 있습니다. 등장인물과의 관계에는 대화, 돈을 위한 심부름 수행, 물물교환, 화석 찾기, 심지어 전투와 결혼까지 포함됩니다. 캐릭터는 체력과 기력 수치에 제약을 받는데, 두 수치 모두 화면에 표시되며, 한계에 가까워지면 게임이 자동으로 주인공을 쉬게 합니다. 게임은 어떤 최종 목표나 주된 목표도 정해두지 않으며, 그 수많은 가능성은 무한한 시간을 위해 설계되어 있습니다.",
+          "final_price": "16000.00",
+          "price_updated_at": "2026-11-24 16:56:20.442793+00:00",
+          "is_singleplayer": true,
+          "is_multiplayer": true,
+          "is_coop": true,
+          "is_korean": true
+        }
+      ],
+      "manual_review": {
+        "state": "pending",
+        "note": "CHECKS_PASS는 대표 ID와 명시 필터 검사 통과만 의미한다. 전체 결과의 관련성과 추천 이유의 근거는 별도 검토한다."
+      },
+      "elapsed_seconds": 59.78
+    }
+  ],
+  "counts": {
+    "CHECKS_PASS": 2
+  }
+}

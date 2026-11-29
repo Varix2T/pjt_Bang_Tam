@@ -1,0 +1,855 @@
+{
+  "caseset_version": "2026-11-25-v1",
+  "caseset_sha256": "3925b306ea225f193d18e757d37a5198cfb36135ad3bfedcbae3f47e5b3f8ffb",
+  "created_at_utc": "20261125T053544_272627Z",
+  "engine": "semantic",
+  "actual_search": true,
+  "limit": 5,
+  "max_candidates": 10,
+  "model": "gpt-4o-mini",
+  "llm_enabled": true,
+  "database_game_count": 1189,
+  "records": [
+    {
+      "case": {
+        "number": 4,
+        "query": "친구와 온라인으로 함께 요리하는 게임",
+        "expected": [
+          468
+        ],
+        "forbidden": [
+          304
+        ],
+        "expected_mode": "all",
+        "constraints": {},
+        "basis": "Overcooked! 2는 온라인 플레이, 1편은 온라인 미지원이 명시되어 있다."
+      },
+      "status": "CHECKS_PASS",
+      "baseline_games": [
+        {
+          "game_id": 304,
+          "title": "Overcooked",
+          "title_ko": "오버쿡드",
+          "description": "Overcooked puts the player into the shoes of two restaurant chefs at once. Each level is a kitchen, and your goal is to cook a list of meals following the onscreen recipes. The time is limited, and there are restrictions on how much money the player can spend on the ingredients. The player controls two characters that can be switched at any time or ordered to do a list of actions. \nThe kitchens are often set in the oddball places, such as a pirate ship, two speeding trucks, a pedestrian crosswalk, or an iceberg. The level elements are dynamic and may move or change during the gameplay. Tables and ovens can slide, and the cooks can fall off the level, though they will respawn shortly. \nThere’s a story mode in which cooking is tied to the plot. The game is set in the Onion Kingdom that was attacked by an insatiable spaghetti monster. The chefs travel back in time to refine their cooking skills and feed the monster when it appears again.\nSince even in the single mode the player has to control two cooks, the game predictably has a co-op multiplayer and a competitive mode in which the players try to “outcook” each other. Both modes, however, are local, and there’s no online multiplayer.",
+          "description_ko": "Overcooked는 플레이어를 동시에 두 명의 레스토랑 셰프의 입장으로 만듭니다. 각 레벨은 주방이며, 여러분의 목표는 화면에 표시된 조리법에 따라 식사 목록을 요리하는 것입니다. 시간은 제한되어 있으며 플레이어가 재료에 쓸 수 있는 돈도 제한되어 있습니다. 플레이어는 언제든지 전환할 수 있거나 작업 목록을 수행하도록 명령할 수 있는 두 캐릭터를 제어합니다. \n주방은 종종 해적선, 과속 트럭 두 대, 횡단보도 또는 빙산과 같은 이상한 장소에 설치됩니다. 레벨 요소는 동적이며 게임 플레이 중에 움직이거나 변경될 수 있습니다. 테이블과 오븐이 미끄러질 수 있고 요리사가 레벨에서 떨어질 수 있지만 곧 다시 생성됩니다. \n요리가 줄거리와 연결되는 스토리 모드가 있습니다. 이 게임은 탐욕스러운 스파게티 괴물의 공격을 받은 양파 왕국을 배경으로 합니다. 셰프들은 요리 실력을 갈고 닦아 몬스터가 다시 나타나면 먹이를 주기 위해 과거로 시간여행을 떠난다.\n단일 모드에서도 플레이어는 두 명의 요리사를 제어해야 하기 때문에 게임에는 예상대로 협동 멀티플레이어와 플레이어가 서로 \"요리를 앞지르는\" 경쟁 모드가 있습니다. 그러나 두 모드 모두 로컬이며 온라인 멀티플레이어는 없습니다.",
+          "final_price": "1800.00",
+          "price_updated_at": null,
+          "is_singleplayer": true,
+          "is_multiplayer": true,
+          "is_coop": true,
+          "is_korean": false
+        },
+        {
+          "game_id": 468,
+          "title": "Overcooked! 2",
+          "title_ko": "오버쿡드! 2",
+          "description": "Just UpdatedNEW GAME PLUS\nIt's time for a new challenge! There's a 4th star to be collected, but it's not going to be easy.\nNew Game Plus unlocks once all the story mode levels have been completed in Campaign, so get cooking.\nReview Scores\nBest Family/Social Game\nAbout the GameOvercooked returns with a brand-new helping of chaotic cooking action! Journey back to the Onion Kingdom and assemble your team of chefs in classic couch co-op or online play for up to four players. Hold onto your aprons … it’s time to save the world (again!)\nOut of the frying pan, into the fire…\nYou’ve saved the world from the Ever Peckish. Now a new threat has arisen and it’s time to get back in the kitchen to stave off the hunger of The Unbread!\nONLINE/LOCAL MULTIPLAYER MADNESS You’ll knead to work together (or against each other) to get the highest score in chaotic local and online multiplayer.\nFEAST YOUR EYES ON THIS Journey across a brand new overworld map by land, sea and air. Get cooking in new themes ranging from sushi restaurants, magic schools, mines and even alien planets!\nWHET YOUR APPETITE!  Travel the land cooking up a range of new recipes that are sure to cater to any tastes, including sushi, cakes, burgers and pizzas.\nROMAINE CALM! Travel through teleporters, across moving platforms and save time by throwing ingredients across dynamic kitchens that shift and evolve. Some kitchens even whisk your chefs away to new locations.",
+          "description_ko": "방금 업데이트됨NEW GAME PLUS\n새로운 도전이 필요한 때입니다! 4번째 별을 모아야 하는데 쉽지 않을 것 같아요.\n캠페인에서 모든 스토리 모드 레벨이 완료되면 New Game Plus가 잠금 해제되므로 요리를 즐겨보세요.\n리뷰 점수\n최고의 가족/소셜 게임\nGameOvercooked가 새로운 혼란스러운 요리 액션으로 돌아왔습니다! 양파 왕국으로 돌아가 클래식 소파 협동 플레이나 최대 4명의 플레이어가 함께 즐길 수 있는 온라인 플레이에서 셰프 팀을 구성하세요. 앞치마를 꽉 쥐세요... 이제 세상을 구할 시간입니다(다시 한번!)\n프라이팬에서 불 속으로…\n당신은 Ever Peckish로부터 세상을 구했습니다. 이제 새로운 위협이 나타났습니다. 이제 The Unbread의 배고픔을 막기 위해 부엌으로 돌아갈 시간입니다!\n온라인/로컬 멀티플레이어 혼돈의 로컬 및 온라인 멀티플레이어에서 함께(또는 서로 대항하여) 노력하여 최고 점수를 얻으세요.\n육로, 바다, 공중을 통해 완전히 새로운 오버월드 지도를 가로질러 여행하세요. 스시 레스토랑, 마법 학교, 광산, 외계 행성까지 새로운 테마로 요리를 즐겨보세요!\n식욕을 돋우세요!  스시, 케이크, 버거, 피자 등 모든 입맛에 맞는 다양한 새로운 요리법을 요리하며 땅을 여행하세요.\n로메인 진정! 이동하고 진화하는 역동적인 주방에 재료를 던져 시간을 절약하고 텔레포터를 통해 이동하며 시간을 절약하세요. 일부 주방에서는 요리사를 새로운 장소로 데려가기도 합니다.",
+          "final_price": "6500.00",
+          "price_updated_at": null,
+          "is_singleplayer": true,
+          "is_multiplayer": true,
+          "is_coop": true,
+          "is_korean": false
+        }
+      ],
+      "intent": {
+        "schema_version": 2,
+        "query": "친구와 온라인으로 함께 요리하는 게임",
+        "conditions": [
+          {
+            "text": "온라인으로 친구와 함께 요리한다",
+            "source_quote": "친구와 온라인으로 함께 요리하는",
+            "strength": "required",
+            "terms": [
+              "요리",
+              "요리하기",
+              "cooking",
+              "cook",
+              "친구",
+              "friends",
+              "online"
+            ]
+          }
+        ]
+      },
+      "raw_result": {
+        "results": [
+          {
+            "game_id": 468,
+            "match_score": 70,
+            "preference_hits": 0,
+            "title_hits": 0,
+            "reason": "게임 설명에서 '온라인 플레이에서 최대 4명의 플레이어가 함께 즐길 수 있는'과 '온라인 멀티플레이어에서 함께 노력하여 최고 점수를 얻으세요'라는 문구가 있어, 친구와 온라인으로 요리하는 기능이 충족됨을 확인할 수 있다.",
+            "semantic_evidence": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "met",
+                  "evidence_ids": [
+                    "description:4",
+                    "description:9"
+                  ],
+                  "explanation": "게임 설명에서 '온라인 플레이에서 최대 4명의 플레이어가 함께 즐길 수 있는'과 '온라인 멀티플레이어에서 함께 노력하여 최고 점수를 얻으세요'라는 문구가 있어, 친구와 온라인으로 요리하는 기능이 충족됨을 확인할 수 있다.",
+                  "evidence": [
+                    {
+                      "id": "description:4",
+                      "field": "description",
+                      "quote": "Journey back to the Onion Kingdom and assemble your team of chefs in classic couch co-op or online play for up to four players."
+                    },
+                    {
+                      "id": "description:9",
+                      "field": "description",
+                      "quote": "ONLINE/LOCAL MULTIPLAYER MADNESS You’ll knead to work together (or against each other) to get the highest score in chaotic local and online multiplayer."
+                    }
+                  ],
+                  "audit": {
+                    "index": 0,
+                    "verdict": "supported",
+                    "missing": [],
+                    "reason": "제공된 인용은 온라인 플레이를 통해 친구와 함께 요리하는 활동을 명확히 지지하고 있으며, 'online play for up to four players'와 'chaotic local and online multiplayer'라는 표현이 이를 뒷받침한다."
+                  }
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          }
+        ],
+        "candidate_count": 1189,
+        "checked_count": 10,
+        "unchecked_count": 1179,
+        "partial": true,
+        "diagnostics": [
+          {
+            "game_id": 193,
+            "title": "Black Desert Online",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "cook",
+                  "cooking",
+                  "friends",
+                  "online",
+                  "요리",
+                  "친구"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "not_met",
+                  "evidence_ids": [
+                    "description:3",
+                    "description:24"
+                  ],
+                  "explanation": "게임 설명에서 '친구와 온라인으로 함께 요리하는' 활동이 명시적으로 언급되지 않으며, 요리 활동은 있지만 친구와의 협동 요리에 대한 언급이 없다.",
+                  "evidence": [
+                    {
+                      "id": "description:3",
+                      "field": "description",
+                      "quote": "Experience fast-paced, action-packed combat, hunt monsters and huge bosses, fight with friends in a guild to siege nodes and region castles, train your life skills such as fishing, trading, crafting, cooking, and much more!"
+                    },
+                    {
+                      "id": "description:24",
+                      "field": "description",
+                      "quote": "With professions like gathering, processing, cooking, alchemy, training, fishing, hunting, trading, farming, and sailing, you can choose to play Black Desert Online the way you want to."
+                    }
+                  ]
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 705,
+            "title": "Conan Exiles",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "cook",
+                  "cooking",
+                  "friends",
+                  "online",
+                  "요리",
+                  "친구"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "not_met",
+                  "evidence_ids": [
+                    "description:13",
+                    "description:19"
+                  ],
+                  "explanation": "게임 내에서 요리와 관련된 시스템이 존재하지만, 친구와 온라인으로 함께 요리하는 기능에 대한 언급이 없다.",
+                  "evidence": [
+                    {
+                      "id": "description:13",
+                      "field": "description",
+                      "quote": "You must also go head to head against new dungeon bosses such as Tyros the Deathbringer.BREWING AND COOKINGThese two new crafting systems lets you brew different drinks and cook up a variety of juicy meals."
+                    },
+                    {
+                      "id": "description:19",
+                      "field": "description",
+                      "quote": "Check out the update overview here."
+                    }
+                  ]
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 847,
+            "title": "Spiritfarer",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "cook",
+                  "cooking",
+                  "friends",
+                  "요리",
+                  "친구"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "not_met",
+                  "evidence_ids": [
+                    "description:5",
+                    "description:19"
+                  ],
+                  "explanation": "게임은 친구와 온라인으로 요리하는 기능을 제공하지 않으며, 협동 플레이는 로컬에서만 가능하다.",
+                  "evidence": [
+                    {
+                      "id": "description:5",
+                      "field": "description",
+                      "quote": "Join the adventure as Daffodil the cat, in two-player cooperative play."
+                    },
+                    {
+                      "id": "description:19",
+                      "field": "description",
+                      "quote": "Play as Daffodil the cat in optional local co-op."
+                    }
+                  ]
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 304,
+            "title": "Overcooked",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "cook",
+                  "cooking",
+                  "online",
+                  "요리"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "not_met",
+                  "evidence_ids": [
+                    "description:11"
+                  ],
+                  "explanation": "게임은 로컬 멀티플레이어만 지원하며 온라인 멀티플레이어 기능이 없기 때문에 친구와 온라인으로 요리하는 조건을 충족하지 않는다.",
+                  "evidence": [
+                    {
+                      "id": "description:11",
+                      "field": "description",
+                      "quote": "Both modes, however, are local, and there’s no online multiplayer."
+                    }
+                  ]
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 468,
+            "title": "Overcooked! 2",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "cook",
+                  "cooking",
+                  "online",
+                  "요리"
+                ]
+              }
+            ],
+            "admitted": true,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "met",
+                  "evidence_ids": [
+                    "description:4",
+                    "description:9"
+                  ],
+                  "explanation": "게임 설명에서 '온라인 플레이에서 최대 4명의 플레이어가 함께 즐길 수 있는'과 '온라인 멀티플레이어에서 함께 노력하여 최고 점수를 얻으세요'라는 문구가 있어, 친구와 온라인으로 요리하는 기능이 충족됨을 확인할 수 있다.",
+                  "evidence": [
+                    {
+                      "id": "description:4",
+                      "field": "description",
+                      "quote": "Journey back to the Onion Kingdom and assemble your team of chefs in classic couch co-op or online play for up to four players."
+                    },
+                    {
+                      "id": "description:9",
+                      "field": "description",
+                      "quote": "ONLINE/LOCAL MULTIPLAYER MADNESS You’ll knead to work together (or against each other) to get the highest score in chaotic local and online multiplayer."
+                    }
+                  ],
+                  "audit": {
+                    "index": 0,
+                    "verdict": "supported",
+                    "missing": [],
+                    "reason": "제공된 인용은 온라인 플레이를 통해 친구와 함께 요리하는 활동을 명확히 지지하고 있으며, 'online play for up to four players'와 'chaotic local and online multiplayer'라는 표현이 이를 뒷받침한다."
+                  }
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 128,
+            "title": "A Hat in Time",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "cook",
+                  "cooking",
+                  "요리"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "not_met",
+                  "evidence_ids": [
+                    "description:0",
+                    "description:1",
+                    "description:2",
+                    "description:3",
+                    "description:4",
+                    "description:5",
+                    "description:6",
+                    "description:7",
+                    "description:8",
+                    "description:9",
+                    "description:10",
+                    "description_ko:0",
+                    "description_ko:1",
+                    "description_ko:2",
+                    "description_ko:3",
+                    "description_ko:4",
+                    "description_ko:5",
+                    "description_ko:6",
+                    "description_ko:7",
+                    "description_ko:8",
+                    "description_ko:9",
+                    "description_ko:10",
+                    "description_ko:11",
+                    "description_ko:12",
+                    "description_ko:13",
+                    "description_ko:14",
+                    "description_ko:15",
+                    "description_ko:16",
+                    "description_ko:17"
+                  ],
+                  "explanation": "게임 설명에 따르면, 'A Hat in Time'은 친구와 온라인으로 요리하는 활동을 포함하지 않으며, 주로 플랫폼 게임으로서 모험과 탐험에 초점을 맞추고 있다.",
+                  "evidence": [
+                    {
+                      "id": "description:0",
+                      "field": "description",
+                      "quote": "A Hat in Time is a cute-as-heck 3D platformer featuring a little girl who stitches hats for wicked powers.A little girl and her spaceshipIn A Hat in Time you play as a tiny space-travelling girl with a big tophat."
+                    },
+                    {
+                      "id": "description:1",
+                      "field": "description",
+                      "quote": "Her adventure is halted when all her fuel, the Time Pieces, is lost and scattered across a nearby planet."
+                    },
+                    {
+                      "id": "description:2",
+                      "field": "description",
+                      "quote": "Hat Kid must now jump, fight and stitch new hats to make her way into every nook and cranny of this new world in order to restore her fuel and resume her journey."
+                    },
+                    {
+                      "id": "description:3",
+                      "field": "description",
+                      "quote": "On her way, she'll bump into the menacing Mafia of Cooks, the goofy birds of Dead Bird Studio, the spooky shadows of Subcon Forest, and more!Murder on a train!"
+                    },
+                    {
+                      "id": "description:4",
+                      "field": "description",
+                      "quote": "Parades!"
+                    },
+                    {
+                      "id": "description:5",
+                      "field": "description",
+                      "quote": "Trespassing in a movie studio?Every mission in A Hat in Time is unique!"
+                    },
+                    {
+                      "id": "description:6",
+                      "field": "description",
+                      "quote": "At one moment you'll be solving the Murder on the Owl Express by finding clues and interrogating the locals, the next moment you'll be the band marshal in The Big Parade, or sneaking through the bird-run Dead Bird Studio!Small child, giant worldsJump freely around in 5 massive worlds with new adventures to discover around every corner!"
+                    },
+                    {
+                      "id": "description:7",
+                      "field": "description",
+                      "quote": "Just like any child, Hat Kid loves to climb and explore, no mountain is too big for her sense of adventure."
+                    },
+                    {
+                      "id": "description:8",
+                      "field": "description",
+                      "quote": "She can do multiple jump moves, as well as climb walls, and swing over gaps!Cute hats, magical yarn and snappy badgesBy finding and collecting rare magical yarn, Hat Kid can stitch new cute hats with a variety of abilities, including a witch hat that allows her to cook explosive concoctions, and a wooden ghost mask that allows her to peek into other dimensions."
+                    },
+                    {
+                      "id": "description:9",
+                      "field": "description",
+                      "quote": "Hats can become even more powerful, by attaching badges that are found, sold and traded by the locals!Community-funded, community-focusedA Hat in Time was successfully funded on Kickstarter, reaching nearly 10 times its goal!"
+                    },
+                    {
+                      "id": "description:10",
+                      "field": "description",
+                      "quote": "In order to celebrate our community, A Hat in Time is releasing with full modding and Steam Workshop support, an in-game screenshot mode, and more!"
+                    },
+                    {
+                      "id": "description_ko:0",
+                      "field": "description_ko",
+                      "quote": "어 햇 인 타임(A Hat in Time)은 사악한 힘을 위해 모자를 짓는 작은 소녀가 주인공인, 더없이 귀여운 3D 플랫포머다."
+                    },
+                    {
+                      "id": "description_ko:1",
+                      "field": "description_ko",
+                      "quote": "작은 소녀와 그녀의 우주선 어 햇 인 타임에서 당신은 커다란 톱햇을 쓴 작은 우주여행 소녀가 된다."
+                    },
+                    {
+                      "id": "description_ko:2",
+                      "field": "description_ko",
+                      "quote": "그녀의 모험은 연료인 타임 피스(Time Piece)가 모두 사라져 근처 행성에 흩어지면서 멈춰버린다."
+                    },
+                    {
+                      "id": "description_ko:3",
+                      "field": "description_ko",
+                      "quote": "햇 키드(Hat Kid)는 이제 연료를 되찾고 여정을 재개하기 위해 점프하고, 싸우고, 새 모자를 지으며 이 새로운 세계의 구석구석을 누벼야 한다."
+                    },
+                    {
+                      "id": "description_ko:4",
+                      "field": "description_ko",
+                      "quote": "그 과정에서 그녀는 위협적인 요리사 마피아, 죽은 새 스튜디오의 엉뚱한 새들, 섭콘 숲의 으스스한 그림자들 등을 만나게 된다!"
+                    },
+                    {
+                      "id": "description_ko:5",
+                      "field": "description_ko",
+                      "quote": "열차 위의 살인!"
+                    },
+                    {
+                      "id": "description_ko:6",
+                      "field": "description_ko",
+                      "quote": "퍼레이드!"
+                    },
+                    {
+                      "id": "description_ko:7",
+                      "field": "description_ko",
+                      "quote": "영화 스튜디오 무단 침입?"
+                    },
+                    {
+                      "id": "description_ko:8",
+                      "field": "description_ko",
+                      "quote": "어 햇 인 타임의 모든 임무는 저마다 독특하다!"
+                    },
+                    {
+                      "id": "description_ko:9",
+                      "field": "description_ko",
+                      "quote": "어느 순간엔 단서를 찾고 주민들을 심문하며 '올빼미 특급 열차 살인 사건'을 풀고 있다가, 다음 순간엔 '거대한 퍼레이드'의 밴드 마샬이 되어 있거나, 새들이 운영하는 죽은 새 스튜디오에 잠입하고 있을 것이다!"
+                    },
+                    {
+                      "id": "description_ko:10",
+                      "field": "description_ko",
+                      "quote": "작은 아이, 거대한 세계 구석구석 새로운 모험이 기다리는 5개의 광대한 세계를 자유롭게 누벼라!"
+                    },
+                    {
+                      "id": "description_ko:11",
+                      "field": "description_ko",
+                      "quote": "여느 아이들처럼 햇 키드도 오르고 탐험하기를 좋아해서, 그녀의 모험심 앞에 너무 높은 산이란 없다."
+                    },
+                    {
+                      "id": "description_ko:12",
+                      "field": "description_ko",
+                      "quote": "그녀는 여러 점프 동작을 할 수 있고, 벽을 타고 오르거나 틈을 가로질러 매달려 건널 수도 있다!"
+                    },
+                    {
+                      "id": "description_ko:13",
+                      "field": "description_ko",
+                      "quote": "귀여운 모자, 마법의 실, 그리고 멋진 배지 희귀한 마법의 실을 찾아 모으면 햇 키드는 다양한 능력을 지닌 새로운 귀여운 모자를 지을 수 있다."
+                    },
+                    {
+                      "id": "description_ko:14",
+                      "field": "description_ko",
+                      "quote": "폭발하는 물약을 만들 수 있는 마녀 모자, 다른 차원을 엿볼 수 있는 나무 유령 가면 등이 그것이다."
+                    },
+                    {
+                      "id": "description_ko:15",
+                      "field": "description_ko",
+                      "quote": "주민들이 발견하고, 팔고, 거래하는 배지를 부착하면 모자는 더욱 강력해진다!"
+                    },
+                    {
+                      "id": "description_ko:16",
+                      "field": "description_ko",
+                      "quote": "커뮤니티가 후원하고, 커뮤니티에 집중한 어 햇 인 타임은 킥스타터에서 성공적으로 펀딩되어 목표액의 거의 10배에 달했다!"
+                    },
+                    {
+                      "id": "description_ko:17",
+                      "field": "description_ko",
+                      "quote": "우리는 커뮤니티를 기념하는 의미로, 본격적인 모딩 및 스팀 워크숍 지원, 인게임 스크린샷 모드 등을 갖춰 게임을 출시한다!"
+                    }
+                  ]
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 271,
+            "title": "The Legend of Zelda: Breath of the Wild",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "cook",
+                  "cooking",
+                  "요리"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "not_met",
+                  "evidence_ids": [
+                    "description:0",
+                    "description:8"
+                  ],
+                  "explanation": "게임 설명에서 친구와 온라인으로 함께 요리하는 기능이 언급되지 않으며, 요리 기능은 혼자서 음식을 요리하여 건강을 회복하는 것으로만 설명되고 있습니다.",
+                  "evidence": [
+                    {
+                      "id": "description:0",
+                      "field": "description",
+                      "quote": "The Legend of Zelda: Breath of the Wild is an adventure game developed by Nintendo."
+                    },
+                    {
+                      "id": "description:8",
+                      "field": "description",
+                      "quote": "Link can climb almost every surface in the world, cook food to restore health."
+                    }
+                  ]
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 560,
+            "title": "Project Zomboid",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "cook",
+                  "cooking",
+                  "요리"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "not_met",
+                  "evidence_ids": [
+                    "description:2",
+                    "description:21"
+                  ],
+                  "explanation": "게임 설명에서 친구와 온라인으로 요리하는 활동에 대한 언급이 없으며, 요리와 관련된 협력적 요소는 있지만 친구와 함께 요리하는 기능이 명시되어 있지 않다.",
+                  "evidence": [
+                    {
+                      "id": "description:2",
+                      "field": "description",
+                      "quote": "It has an open and changing world, many opportunities for the manufacture of useful things and cooperation with other characters, to fight hunger, injuries, depression and paranoia."
+                    },
+                    {
+                      "id": "description:21",
+                      "field": "description",
+                      "quote": "However, the player is able to provide a lot for himself - to cook food on a fire, collect rainwater, grow food."
+                    }
+                  ]
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 698,
+            "title": "Deiland",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "cook",
+                  "cooking",
+                  "요리"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "not_met",
+                  "evidence_ids": [
+                    "metadata:0"
+                  ],
+                  "explanation": "게임은 단일 플레이어 모드로만 제공되며, 친구와 온라인으로 함께 요리하는 기능이 없기 때문에 조건을 충족하지 않습니다.",
+                  "evidence": [
+                    {
+                      "id": "metadata:0",
+                      "field": "metadata",
+                      "quote": "{\"final_price_krw\": null, \"is_singleplayer\": true, \"is_multiplayer\": false, \"is_coop\": false, \"is_korean\": false}"
+                    }
+                  ]
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 937,
+            "title": "Cuisine Royale",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "cook",
+                  "cooking",
+                  "요리"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "not_met",
+                  "evidence_ids": [
+                    "description:0",
+                    "description:1",
+                    "description:5",
+                    "metadata:0"
+                  ],
+                  "explanation": "게임은 배틀 로얄 장르로, 친구와 함께 요리하는 활동이 포함되어 있지 않으며, 요리와 관련된 온라인 협동 요소가 명시되어 있지 않다.",
+                  "evidence": [
+                    {
+                      "id": "description:0",
+                      "field": "description",
+                      "quote": "Cuisine Royale is an all-kitchen-warfare Battle Royale game with the most honest system for Loot Boxes ever."
+                    },
+                    {
+                      "id": "description:1",
+                      "field": "description",
+                      "quote": "Originally an April Fool’s joke from developers of squad based MMO shooter Enlisted, Cuisine Royale was highly appreciated by players and is now released as a stand-alone title."
+                    },
+                    {
+                      "id": "description:5",
+                      "field": "description",
+                      "quote": "- Massive and intense battles: 30 players per session in total will head out from different parts of the map, starting only in their underwear and making their way to the center of a battlefield that is constantly shrinking in size."
+                    },
+                    {
+                      "id": "metadata:0",
+                      "field": "metadata",
+                      "quote": "{\"final_price_krw\": \"0.00\", \"is_singleplayer\": false, \"is_multiplayer\": true, \"is_coop\": true, \"is_korean\": false}"
+                    }
+                  ]
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          }
+        ],
+        "pipeline": "general-v3-retrieval-audit"
+      },
+      "returned_ids": [
+        468
+      ],
+      "expected_hits": [
+        468
+      ],
+      "expected_missing": [],
+      "forbidden_hits": [],
+      "constraint_violations": [],
+      "duplicate_results": false,
+      "unjudged_ids": [],
+      "expected_ranks": {
+        "468": 1
+      },
+      "returned_games": [
+        {
+          "game_id": 468,
+          "title": "Overcooked! 2",
+          "title_ko": "오버쿡드! 2",
+          "description": "Just UpdatedNEW GAME PLUS\nIt's time for a new challenge! There's a 4th star to be collected, but it's not going to be easy.\nNew Game Plus unlocks once all the story mode levels have been completed in Campaign, so get cooking.\nReview Scores\nBest Family/Social Game\nAbout the GameOvercooked returns with a brand-new helping of chaotic cooking action! Journey back to the Onion Kingdom and assemble your team of chefs in classic couch co-op or online play for up to four players. Hold onto your aprons … it’s time to save the world (again!)\nOut of the frying pan, into the fire…\nYou’ve saved the world from the Ever Peckish. Now a new threat has arisen and it’s time to get back in the kitchen to stave off the hunger of The Unbread!\nONLINE/LOCAL MULTIPLAYER MADNESS You’ll knead to work together (or against each other) to get the highest score in chaotic local and online multiplayer.\nFEAST YOUR EYES ON THIS Journey across a brand new overworld map by land, sea and air. Get cooking in new themes ranging from sushi restaurants, magic schools, mines and even alien planets!\nWHET YOUR APPETITE!  Travel the land cooking up a range of new recipes that are sure to cater to any tastes, including sushi, cakes, burgers and pizzas.\nROMAINE CALM! Travel through teleporters, across moving platforms and save time by throwing ingredients across dynamic kitchens that shift and evolve. Some kitchens even whisk your chefs away to new locations.",
+          "description_ko": "방금 업데이트됨NEW GAME PLUS\n새로운 도전이 필요한 때입니다! 4번째 별을 모아야 하는데 쉽지 않을 것 같아요.\n캠페인에서 모든 스토리 모드 레벨이 완료되면 New Game Plus가 잠금 해제되므로 요리를 즐겨보세요.\n리뷰 점수\n최고의 가족/소셜 게임\nGameOvercooked가 새로운 혼란스러운 요리 액션으로 돌아왔습니다! 양파 왕국으로 돌아가 클래식 소파 협동 플레이나 최대 4명의 플레이어가 함께 즐길 수 있는 온라인 플레이에서 셰프 팀을 구성하세요. 앞치마를 꽉 쥐세요... 이제 세상을 구할 시간입니다(다시 한번!)\n프라이팬에서 불 속으로…\n당신은 Ever Peckish로부터 세상을 구했습니다. 이제 새로운 위협이 나타났습니다. 이제 The Unbread의 배고픔을 막기 위해 부엌으로 돌아갈 시간입니다!\n온라인/로컬 멀티플레이어 혼돈의 로컬 및 온라인 멀티플레이어에서 함께(또는 서로 대항하여) 노력하여 최고 점수를 얻으세요.\n육로, 바다, 공중을 통해 완전히 새로운 오버월드 지도를 가로질러 여행하세요. 스시 레스토랑, 마법 학교, 광산, 외계 행성까지 새로운 테마로 요리를 즐겨보세요!\n식욕을 돋우세요!  스시, 케이크, 버거, 피자 등 모든 입맛에 맞는 다양한 새로운 요리법을 요리하며 땅을 여행하세요.\n로메인 진정! 이동하고 진화하는 역동적인 주방에 재료를 던져 시간을 절약하고 텔레포터를 통해 이동하며 시간을 절약하세요. 일부 주방에서는 요리사를 새로운 장소로 데려가기도 합니다.",
+          "final_price": "6500.00",
+          "price_updated_at": null,
+          "is_singleplayer": true,
+          "is_multiplayer": true,
+          "is_coop": true,
+          "is_korean": false
+        }
+      ],
+      "manual_review": {
+        "state": "pending",
+        "note": "CHECKS_PASS는 대표 ID와 명시 필터 검사 통과만 의미한다. 전체 결과의 관련성과 추천 이유의 근거는 별도 검토한다."
+      },
+      "elapsed_seconds": 28.29
+    },
+    {
+      "case": {
+        "number": 14,
+        "query": "블록을 움직여 게임 규칙 자체를 바꾸는 퍼즐 게임",
+        "expected": [
+          996
+        ],
+        "forbidden": [
+          6
+        ],
+        "expected_mode": "all",
+        "constraints": {},
+        "basis": "Baba Is You는 규칙 블록을 움직여 동작과 목표를 바꾼다고 설명한다."
+      },
+      "status": "ERROR",
+      "baseline_games": [
+        {
+          "game_id": 6,
+          "title": "Portal",
+          "title_ko": "포탈",
+          "description": "Every single time you click your mouse while holding a gun, you expect bullets to fly and enemies to fall. But here you will try out the FPS game filled with environmental puzzles and engaging story. \r\nSilent template for your adventures, Chell, wakes up in a testing facility. She’s a subject of experiments on instant travel device, supervised by snarky and hostile GLaDOS.\r\nPlayers will have to complete the tests, room by room, expecting either reward, freedom or more tests. By using the gun, that shoots portals (Portal-Gun™), players will move blocks, travel great distance quickly and learn about your current situation, which is unraveled through environmental storytelling. What you will be told might be different from what you will see.\r\nWhite environments will guide the player’s portal placement, forcing them to pay attention to the surroundings.  Portal creates tension, allowing either solving puzzles at your own leisure or moving quickly, due to the time limit or threats.",
+          "description_ko": "총을 든 채 마우스를 클릭할 때마다 당신은 으레 총알이 날아가고 적이 쓰러지기를 기대한다. 하지만 여기서는 환경을 활용한 퍼즐과 흥미진진한 이야기로 가득 찬 FPS 게임을 만나게 된다.\n당신의 모험을 위한 말 없는 분신인 첼은 한 실험 시설에서 깨어난다. 그녀는 빈정대고 적대적인 글라도스(GLaDOS)의 감독 아래, 순간 이동 장치 실험의 피험자가 된다.\n플레이어는 보상이나 자유, 혹은 또 다른 실험을 기대하며 방을 하나씩 거쳐 시험을 완수해 나가야 한다. 포탈을 발사하는 총(포탈 건™)을 사용해 블록을 옮기고, 먼 거리를 순식간에 이동하며, 환경을 통한 서사로 조금씩 드러나는 자신의 현재 상황을 알아가게 된다. 당신이 듣게 되는 이야기는 당신이 목격하는 것과 다를 수도 있다.\n흰색 환경은 플레이어가 포탈을 어디에 배치할지 안내하며, 주변을 주의 깊게 살피도록 유도한다. 포탈은 긴장감을 자아내, 여유롭게 퍼즐을 풀거나 제한 시간 혹은 위협 때문에 신속히 움직이게 만든다.",
+          "final_price": "11000.00",
+          "price_updated_at": null,
+          "is_singleplayer": true,
+          "is_multiplayer": false,
+          "is_coop": false,
+          "is_korean": false
+        },
+        {
+          "game_id": 996,
+          "title": "Baba Is You",
+          "title_ko": "바바 이즈 유",
+          "description": "Baba Is You is a puzzle game where you can change the rules by which you play. In every level, the rules themselves are lying as blocks you can interact with; by manipulating them, you can change how the level works and cause surprising, unexpected interactions! With some simple block-pushing you can turn yourself into a rock, turn patches of grass into dangerously hot obstacles, and even change the goal you need to reach to something entirely different.\nThe game has over 100 levels that experiment with the game's mechanics in a multitude of ways, requiring the player to understand and manipulate the rules of the game and figure out devious ways to make the objects in the game world interact. The game will also feater a level editor for making your own levels and campaigns.\nThe game was originally created for & won the Nordic Game Jam 2017. The event had 142 entries in total. The game was made using Multimedia Fusion 2 by Clickteam.",
+          "description_ko": "Baba Is You는 플레이 규칙을 변경할 수 있는 퍼즐 게임입니다. 모든 레벨에서 규칙 자체는 상호 작용할 수 있는 블록으로 존재합니다. 이를 조작하면 레벨 작동 방식을 변경하고 놀랍고 예상치 못한 상호 작용을 일으킬 수 있습니다! 간단한 블록 밀기 동작으로 자신을 바위로 만들고, 잔디밭을 위험할 정도로 뜨거운 장애물로 만들 수 있으며, 도달하기 위해 필요한 목표를 완전히 다른 것으로 변경할 수도 있습니다.\n이 게임에는 게임의 메커니즘을 다양한 방법으로 실험하는 100개가 넘는 레벨이 있으며, 플레이어는 게임의 규칙을 이해하고 조작하며 게임 세계의 개체가 상호 작용하도록 하는 기만적인 방법을 알아내야 합니다. 이 게임에는 자신만의 레벨과 캠페인을 만들 수 있는 레벨 편집기도 제공됩니다.\n이 게임은 원래 Nordic Game Jam 2017을 위해 제작되었으며 우승을 차지했습니다. 이 이벤트에는 총 142개의 항목이 있었습니다. 이 게임은 Clickteam의 Multimedia Fusion 2를 사용하여 제작되었습니다.",
+          "final_price": "15500.00",
+          "price_updated_at": null,
+          "is_singleplayer": true,
+          "is_multiplayer": false,
+          "is_coop": false,
+          "is_korean": false
+        }
+      ],
+      "intent": {
+        "schema_version": 2,
+        "query": "블록을 움직여 게임 규칙 자체를 바꾸는 퍼즐 게임",
+        "conditions": [
+          {
+            "text": "블록을 움직인다",
+            "source_quote": "블록을 움직여",
+            "strength": "required",
+            "terms": [
+              "블록",
+              "움직임",
+              "block",
+              "move"
+            ]
+          },
+          {
+            "text": "게임 규칙을 바꾼다",
+            "source_quote": "게임 규칙 자체를 바꾸는",
+            "strength": "required",
+            "terms": [
+              "게임 규칙",
+              "변경",
+              "game rules",
+              "change"
+            ]
+          },
+          {
+            "text": "퍼즐 게임이다",
+            "source_quote": "퍼즐 게임",
+            "strength": "required",
+            "terms": [
+              "퍼즐",
+              "puzzle",
+              "게임",
+              "game"
+            ]
+          }
+        ]
+      },
+      "error_type": "ValueError",
+      "error": "근거 재검증 조건 번호 오류",
+      "elapsed_seconds": 12.692
+    }
+  ],
+  "counts": {
+    "CHECKS_PASS": 1,
+    "ERROR": 1
+  },
+  "stopped_after_error": true,
+  "not_run_cases": [
+    20
+  ]
+}

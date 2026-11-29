@@ -1,0 +1,2024 @@
+{
+  "caseset_version": "2026-11-25-v1",
+  "caseset_sha256": "3925b306ea225f193d18e757d37a5198cfb36135ad3bfedcbae3f47e5b3f8ffb",
+  "created_at_utc": "20261125T053111_970563Z",
+  "engine": "semantic",
+  "actual_search": true,
+  "limit": 5,
+  "max_candidates": 10,
+  "model": "gpt-4o-mini",
+  "llm_enabled": true,
+  "database_game_count": 1189,
+  "records": [
+    {
+      "case": {
+        "number": 4,
+        "query": "친구와 온라인으로 함께 요리하는 게임",
+        "expected": [
+          468
+        ],
+        "forbidden": [
+          304
+        ],
+        "expected_mode": "all",
+        "constraints": {},
+        "basis": "Overcooked! 2는 온라인 플레이, 1편은 온라인 미지원이 명시되어 있다."
+      },
+      "status": "INCOMPLETE",
+      "baseline_games": [
+        {
+          "game_id": 304,
+          "title": "Overcooked",
+          "title_ko": "오버쿡드",
+          "description": "Overcooked puts the player into the shoes of two restaurant chefs at once. Each level is a kitchen, and your goal is to cook a list of meals following the onscreen recipes. The time is limited, and there are restrictions on how much money the player can spend on the ingredients. The player controls two characters that can be switched at any time or ordered to do a list of actions. \nThe kitchens are often set in the oddball places, such as a pirate ship, two speeding trucks, a pedestrian crosswalk, or an iceberg. The level elements are dynamic and may move or change during the gameplay. Tables and ovens can slide, and the cooks can fall off the level, though they will respawn shortly. \nThere’s a story mode in which cooking is tied to the plot. The game is set in the Onion Kingdom that was attacked by an insatiable spaghetti monster. The chefs travel back in time to refine their cooking skills and feed the monster when it appears again.\nSince even in the single mode the player has to control two cooks, the game predictably has a co-op multiplayer and a competitive mode in which the players try to “outcook” each other. Both modes, however, are local, and there’s no online multiplayer.",
+          "description_ko": "Overcooked는 플레이어를 동시에 두 명의 레스토랑 셰프의 입장으로 만듭니다. 각 레벨은 주방이며, 여러분의 목표는 화면에 표시된 조리법에 따라 식사 목록을 요리하는 것입니다. 시간은 제한되어 있으며 플레이어가 재료에 쓸 수 있는 돈도 제한되어 있습니다. 플레이어는 언제든지 전환할 수 있거나 작업 목록을 수행하도록 명령할 수 있는 두 캐릭터를 제어합니다. \n주방은 종종 해적선, 과속 트럭 두 대, 횡단보도 또는 빙산과 같은 이상한 장소에 설치됩니다. 레벨 요소는 동적이며 게임 플레이 중에 움직이거나 변경될 수 있습니다. 테이블과 오븐이 미끄러질 수 있고 요리사가 레벨에서 떨어질 수 있지만 곧 다시 생성됩니다. \n요리가 줄거리와 연결되는 스토리 모드가 있습니다. 이 게임은 탐욕스러운 스파게티 괴물의 공격을 받은 양파 왕국을 배경으로 합니다. 셰프들은 요리 실력을 갈고 닦아 몬스터가 다시 나타나면 먹이를 주기 위해 과거로 시간여행을 떠난다.\n단일 모드에서도 플레이어는 두 명의 요리사를 제어해야 하기 때문에 게임에는 예상대로 협동 멀티플레이어와 플레이어가 서로 \"요리를 앞지르는\" 경쟁 모드가 있습니다. 그러나 두 모드 모두 로컬이며 온라인 멀티플레이어는 없습니다.",
+          "final_price": "1800.00",
+          "price_updated_at": null,
+          "is_singleplayer": true,
+          "is_multiplayer": true,
+          "is_coop": true,
+          "is_korean": false
+        },
+        {
+          "game_id": 468,
+          "title": "Overcooked! 2",
+          "title_ko": "오버쿡드! 2",
+          "description": "Just UpdatedNEW GAME PLUS\nIt's time for a new challenge! There's a 4th star to be collected, but it's not going to be easy.\nNew Game Plus unlocks once all the story mode levels have been completed in Campaign, so get cooking.\nReview Scores\nBest Family/Social Game\nAbout the GameOvercooked returns with a brand-new helping of chaotic cooking action! Journey back to the Onion Kingdom and assemble your team of chefs in classic couch co-op or online play for up to four players. Hold onto your aprons … it’s time to save the world (again!)\nOut of the frying pan, into the fire…\nYou’ve saved the world from the Ever Peckish. Now a new threat has arisen and it’s time to get back in the kitchen to stave off the hunger of The Unbread!\nONLINE/LOCAL MULTIPLAYER MADNESS You’ll knead to work together (or against each other) to get the highest score in chaotic local and online multiplayer.\nFEAST YOUR EYES ON THIS Journey across a brand new overworld map by land, sea and air. Get cooking in new themes ranging from sushi restaurants, magic schools, mines and even alien planets!\nWHET YOUR APPETITE!  Travel the land cooking up a range of new recipes that are sure to cater to any tastes, including sushi, cakes, burgers and pizzas.\nROMAINE CALM! Travel through teleporters, across moving platforms and save time by throwing ingredients across dynamic kitchens that shift and evolve. Some kitchens even whisk your chefs away to new locations.",
+          "description_ko": "방금 업데이트됨NEW GAME PLUS\n새로운 도전이 필요한 때입니다! 4번째 별을 모아야 하는데 쉽지 않을 것 같아요.\n캠페인에서 모든 스토리 모드 레벨이 완료되면 New Game Plus가 잠금 해제되므로 요리를 즐겨보세요.\n리뷰 점수\n최고의 가족/소셜 게임\nGameOvercooked가 새로운 혼란스러운 요리 액션으로 돌아왔습니다! 양파 왕국으로 돌아가 클래식 소파 협동 플레이나 최대 4명의 플레이어가 함께 즐길 수 있는 온라인 플레이에서 셰프 팀을 구성하세요. 앞치마를 꽉 쥐세요... 이제 세상을 구할 시간입니다(다시 한번!)\n프라이팬에서 불 속으로…\n당신은 Ever Peckish로부터 세상을 구했습니다. 이제 새로운 위협이 나타났습니다. 이제 The Unbread의 배고픔을 막기 위해 부엌으로 돌아갈 시간입니다!\n온라인/로컬 멀티플레이어 혼돈의 로컬 및 온라인 멀티플레이어에서 함께(또는 서로 대항하여) 노력하여 최고 점수를 얻으세요.\n육로, 바다, 공중을 통해 완전히 새로운 오버월드 지도를 가로질러 여행하세요. 스시 레스토랑, 마법 학교, 광산, 외계 행성까지 새로운 테마로 요리를 즐겨보세요!\n식욕을 돋우세요!  스시, 케이크, 버거, 피자 등 모든 입맛에 맞는 다양한 새로운 요리법을 요리하며 땅을 여행하세요.\n로메인 진정! 이동하고 진화하는 역동적인 주방에 재료를 던져 시간을 절약하고 텔레포터를 통해 이동하며 시간을 절약하세요. 일부 주방에서는 요리사를 새로운 장소로 데려가기도 합니다.",
+          "final_price": "6500.00",
+          "price_updated_at": null,
+          "is_singleplayer": true,
+          "is_multiplayer": true,
+          "is_coop": true,
+          "is_korean": false
+        }
+      ],
+      "intent": {
+        "schema_version": 2,
+        "query": "친구와 온라인으로 함께 요리하는 게임",
+        "conditions": [
+          {
+            "text": "온라인으로 친구와 함께 요리한다",
+            "source_quote": "친구와 온라인으로 함께 요리하는 게임",
+            "strength": "required",
+            "terms": [
+              "온라인 요리",
+              "친구와 요리",
+              "co-op cooking",
+              "cooking with friends"
+            ]
+          }
+        ]
+      },
+      "raw_result": {
+        "results": [
+          {
+            "game_id": 3,
+            "match_score": 70,
+            "preference_hits": 0,
+            "title_hits": 0,
+            "reason": "게임 설명에 '두 플레이어가 글라도스의 인도 아래 실험을 헤쳐 나가는 로봇 역할을 맡는 협동 모드'가 포함되어 있어, 친구와 온라인으로 함께 요리하는 활동이 아닌 협동 플레이가 가능함을 확인할 수 있다.",
+            "semantic_evidence": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "met",
+                  "evidence_ids": [
+                    "description:13"
+                  ],
+                  "explanation": "게임 설명에 '두 플레이어가 글라도스의 인도 아래 실험을 헤쳐 나가는 로봇 역할을 맡는 협동 모드'가 포함되어 있어, 친구와 온라인으로 함께 요리하는 활동이 아닌 협동 플레이가 가능함을 확인할 수 있다.",
+                  "evidence": [
+                    {
+                      "id": "description:13",
+                      "field": "description",
+                      "quote": "Portal 2 also features a co-op mode where two players take on the roles of robots being led through tests by GladOS, as well as an in-depth level editor."
+                    }
+                  ]
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          }
+        ],
+        "candidate_count": 1189,
+        "checked_count": 10,
+        "unchecked_count": 1179,
+        "partial": true,
+        "diagnostics": [
+          {
+            "game_id": 1,
+            "title": "Grand Theft Auto V",
+            "lexical_coverage": [],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "not_met",
+                  "evidence_ids": [
+                    "description:0",
+                    "description:4",
+                    "description:5",
+                    "metadata:0"
+                  ],
+                  "explanation": "게임 설명에는 친구와 함께 요리하는 활동이나 온라인 요리 기능에 대한 언급이 없으며, GTA V는 주로 범죄와 액션을 중심으로 한 게임이다.",
+                  "evidence": [
+                    {
+                      "id": "description:0",
+                      "field": "description",
+                      "quote": "Rockstar Games went bigger, since their previous installment of the series."
+                    },
+                    {
+                      "id": "description:4",
+                      "field": "description",
+                      "quote": "GTA Online will provide a lot of additional challenge even for the experienced players, coming fresh from the story mode."
+                    },
+                    {
+                      "id": "description:5",
+                      "field": "description",
+                      "quote": "Now you will have other players around that can help you just as likely as ruin your mission."
+                    },
+                    {
+                      "id": "metadata:0",
+                      "field": "metadata",
+                      "quote": "{\"final_price_krw\": \"36790.00\", \"is_singleplayer\": true, \"is_multiplayer\": true, \"is_coop\": true, \"is_korean\": false}"
+                    }
+                  ]
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 2,
+            "title": "The Witcher 3: Wild Hunt",
+            "lexical_coverage": [],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "not_met",
+                  "evidence_ids": [
+                    "metadata:0"
+                  ],
+                  "explanation": "게임은 싱글플레이어로만 제공되며, 멀티플레이어나 협동 플레이 기능이 없다.",
+                  "evidence": [
+                    {
+                      "id": "metadata:0",
+                      "field": "metadata",
+                      "quote": "{\"final_price_krw\": \"3480.00\", \"is_singleplayer\": true, \"is_multiplayer\": false, \"is_coop\": false, \"is_korean\": false}"
+                    }
+                  ]
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 3,
+            "title": "Portal 2",
+            "lexical_coverage": [],
+            "admitted": true,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "met",
+                  "evidence_ids": [
+                    "description:13"
+                  ],
+                  "explanation": "게임 설명에 '두 플레이어가 글라도스의 인도 아래 실험을 헤쳐 나가는 로봇 역할을 맡는 협동 모드'가 포함되어 있어, 친구와 온라인으로 함께 요리하는 활동이 아닌 협동 플레이가 가능함을 확인할 수 있다.",
+                  "evidence": [
+                    {
+                      "id": "description:13",
+                      "field": "description",
+                      "quote": "Portal 2 also features a co-op mode where two players take on the roles of robots being led through tests by GladOS, as well as an in-depth level editor."
+                    }
+                  ]
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 4,
+            "title": "Counter-Strike: Global Offensive",
+            "lexical_coverage": [],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "not_met",
+                  "evidence_ids": [
+                    "description:0",
+                    "description:1",
+                    "description:2",
+                    "description:3",
+                    "description:4",
+                    "description:5",
+                    "description:6",
+                    "description:7",
+                    "description:8",
+                    "description:9"
+                  ],
+                  "explanation": "게임 설명에서 '온라인으로 친구와 함께 요리한다'는 활동이 언급되지 않으며, CS:GO는 요리와 관련된 게임이 아니다.",
+                  "evidence": [
+                    {
+                      "id": "description:0",
+                      "field": "description",
+                      "quote": "Counter-Strike is a multiplayer phenomenon in its simplicity."
+                    },
+                    {
+                      "id": "description:1",
+                      "field": "description",
+                      "quote": "No complicated narratives to explain the source of the conflict, no futuristic and alien threats, but counter-terrorists against terrorists."
+                    },
+                    {
+                      "id": "description:2",
+                      "field": "description",
+                      "quote": "Arena shooter at its core, CS:GO provides you with various methods of disposing enemies and reliant on cooperation within the team."
+                    },
+                    {
+                      "id": "description:3",
+                      "field": "description",
+                      "quote": "During the round of the classical clash mode, you will gradually receive currency to purchase different equipment."
+                    },
+                    {
+                      "id": "description:4",
+                      "field": "description",
+                      "quote": "Each player can carry a primary weapon, secondary pistol, knife and a set of grenades, which all can change the battle if wielded by the skilled player."
+                    },
+                    {
+                      "id": "description:5",
+                      "field": "description",
+                      "quote": "Objectives are clear and vary from map to map, from game mode to game mode."
+                    },
+                    {
+                      "id": "description:6",
+                      "field": "description",
+                      "quote": "Stop the terrorists from planting explosives, stop the counter-terrorist from retrieving the hostages, kill everyone who isn’t you and just perform the best with."
+                    },
+                    {
+                      "id": "description:7",
+                      "field": "description",
+                      "quote": "CS:GO is one of the major cybersport discipline, which makes playing it more exciting to some players."
+                    },
+                    {
+                      "id": "description:8",
+                      "field": "description",
+                      "quote": "Aside from purchasing the game, CS:GO is infamous for its loot case system, that requires players to purchase keys, in order to open said cases."
+                    },
+                    {
+                      "id": "description:9",
+                      "field": "description",
+                      "quote": "Customization items consist of weapon skins, weapon stickers, and sprays that do not affect gameplay and have purely visual value to the player."
+                    }
+                  ]
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 5,
+            "title": "Tomb Raider",
+            "lexical_coverage": [],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "not_met",
+                  "evidence_ids": [
+                    "metadata:0"
+                  ],
+                  "explanation": "게임은 멀티플레이어 모드를 제공하지만, 협동(co-op) 요리 기능이 없으며, 친구와 함께 요리하는 활동이 포함되어 있지 않다.",
+                  "evidence": [
+                    {
+                      "id": "metadata:0",
+                      "field": "metadata",
+                      "quote": "{\"final_price_krw\": \"21990.00\", \"is_singleplayer\": true, \"is_multiplayer\": true, \"is_coop\": false, \"is_korean\": false}"
+                    }
+                  ]
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 6,
+            "title": "Portal",
+            "lexical_coverage": [],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "not_met",
+                  "evidence_ids": [
+                    "metadata:0"
+                  ],
+                  "explanation": "게임은 멀티플레이어가 아니며, 친구와 함께 요리하는 기능이 없다.",
+                  "evidence": [
+                    {
+                      "id": "metadata:0",
+                      "field": "metadata",
+                      "quote": "{\"final_price_krw\": \"11000.00\", \"is_singleplayer\": true, \"is_multiplayer\": false, \"is_coop\": false, \"is_korean\": false}"
+                    }
+                  ]
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 7,
+            "title": "Left 4 Dead 2",
+            "lexical_coverage": [],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "not_met",
+                  "evidence_ids": [
+                    "description:0",
+                    "description:1",
+                    "description:5"
+                  ],
+                  "explanation": "게임 설명에는 친구와 함께 요리하는 내용이 없고, 협동 생존 게임으로서의 특성만 언급되어 있다.",
+                  "evidence": [
+                    {
+                      "id": "description:0",
+                      "field": "description",
+                      "quote": "Cooperative survival continues with a different set of characters."
+                    },
+                    {
+                      "id": "description:1",
+                      "field": "description",
+                      "quote": "New survivors are making their way through 5 campaigns with an added ability to play through the story of the first game as well, using not only expanded arsenal of 20 ranged and 10 melee weapons but improved AI Director."
+                    },
+                    {
+                      "id": "description:5",
+                      "field": "description",
+                      "quote": "Competitive multiplayer mods from arena survival to a head-on competition with another team of survivors are addictive and, in addition to the campaign, will provide you with hundreds of hours of game content."
+                    }
+                  ]
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 8,
+            "title": "Red Dead Redemption 2",
+            "lexical_coverage": [],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "not_met",
+                  "evidence_ids": [
+                    "metadata:0"
+                  ],
+                  "explanation": "게임은 온라인으로 친구와 함께 요리하는 기능이 없으며, 주로 싱글플레이어와 멀티플레이어 요소가 포함되어 있지만 요리와 관련된 협동 활동은 명시되어 있지 않다.",
+                  "evidence": [
+                    {
+                      "id": "metadata:0",
+                      "field": "metadata",
+                      "quote": "{\"final_price_krw\": \"73000.00\", \"is_singleplayer\": true, \"is_multiplayer\": true, \"is_coop\": true, \"is_korean\": false}"
+                    }
+                  ]
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 9,
+            "title": "The Elder Scrolls V: Skyrim",
+            "lexical_coverage": [],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "not_met",
+                  "evidence_ids": [
+                    "metadata:0"
+                  ],
+                  "explanation": "게임은 멀티플레이어가 아니며, 친구와 함께 요리하는 기능이 없다.",
+                  "evidence": [
+                    {
+                      "id": "metadata:0",
+                      "field": "metadata",
+                      "quote": "{\"final_price_krw\": \"21000.00\", \"is_singleplayer\": true, \"is_multiplayer\": false, \"is_coop\": false, \"is_korean\": false}"
+                    }
+                  ]
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 10,
+            "title": "Half-Life 2",
+            "lexical_coverage": [],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "not_met",
+                  "evidence_ids": [
+                    "metadata:0"
+                  ],
+                  "explanation": "게임은 협동(co-op) 기능이 없으며, 친구와 함께 요리하는 활동을 지원하지 않는다.",
+                  "evidence": [
+                    {
+                      "id": "metadata:0",
+                      "field": "metadata",
+                      "quote": "{\"final_price_krw\": \"11000.00\", \"is_singleplayer\": true, \"is_multiplayer\": true, \"is_coop\": false, \"is_korean\": false}"
+                    }
+                  ]
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          }
+        ],
+        "pipeline": "general-v2-source-ids"
+      },
+      "returned_ids": [
+        3
+      ],
+      "expected_hits": [],
+      "expected_missing": [
+        468
+      ],
+      "forbidden_hits": [],
+      "constraint_violations": [],
+      "duplicate_results": false,
+      "unjudged_ids": [
+        3
+      ],
+      "expected_ranks": {},
+      "returned_games": [
+        {
+          "game_id": 3,
+          "title": "Portal 2",
+          "title_ko": "포탈 2",
+          "description": "Portal 2 is a first-person puzzle game developed by Valve Corporation and released on April 19, 2011 on Steam, PS3 and Xbox 360. It was published by Valve Corporation in digital form and by Electronic Arts in physical form. \n\nIts plot directly follows the first game's, taking place in the Half-Life universe. You play as Chell, a test subject in a research facility formerly ran by the company Aperture Science, but taken over by an evil AI that turned upon its creators, GladOS. After defeating GladOS at the end of the first game but failing to escape the facility, Chell is woken up from a stasis chamber by an AI personality core, Wheatley, as the unkempt complex is falling apart. As the two attempt to navigate through the ruins and escape, they stumble upon GladOS, and accidentally re-activate her...\n\nPortal 2's core mechanics are very similar to the first game's ; the player must make their way through several test chambers which involve puzzles. For this purpose, they possess a Portal Gun, a weapon capable of creating teleportation portals on white surfaces. This seemingly simple mechanic and its subtleties coupled with the many different puzzle elements that can appear in puzzles allows the game to be easy to start playing, yet still feature profound gameplay. The sequel adds several new puzzle elements, such as gel that can render surfaces bouncy or allow you to accelerate when running on them.\n\nThe game is often praised for its gameplay, its memorable dialogue and writing and its aesthetic. Both games in the series are responsible for inspiring most puzzle games succeeding them, particularly first-person puzzle games. The series, its characters and even its items such as the portal gun and the companion cube have become a cultural icon within gaming communities.\n\nPortal 2 also features a co-op mode where two players take on the roles of robots being led through tests by GladOS, as well as an in-depth level editor.",
+          "description_ko": "포탈 2는 밸브 코퍼레이션이 개발해 2011년 4월 19일 스팀, PS3, Xbox 360으로 출시한 1인칭 퍼즐 게임이다. 디지털판은 밸브 코퍼레이션이, 패키지판은 일렉트로닉 아츠가 유통했다.\n이야기는 전작의 줄거리를 곧바로 이어받으며, 하프라이프 세계관을 무대로 한다. 플레이어는 한때 어퍼처 사이언스가 운영했으나 창조주들에게 반기를 든 사악한 AI 글라도스(GLaDOS)에게 점령당한 연구 시설의 실험체 첼을 조작한다. 첫 작품 마지막에서 글라도스를 물리쳤지만 시설을 탈출하지는 못했던 첼은, 낡아 무너져 가는 시설 속에서 AI 인격 코어 휘틀리에 의해 정지 상태에서 깨어난다. 두 사람이 폐허를 헤치며 탈출을 시도하던 중 글라도스와 마주치고, 실수로 그녀를 다시 깨우고 마는데…\n포탈 2의 핵심 시스템은 전작과 매우 비슷하다. 플레이어는 퍼즐로 이루어진 여러 실험실을 차례로 통과해야 한다. 이를 위해 흰색 표면에 순간이동 포탈을 만들어내는 무기, 포탈 건을 손에 쥔다. 단순해 보이지만 그 미묘한 활용법과 다양한 퍼즐 요소가 어우러져, 입문은 쉬우면서도 깊이 있는 플레이를 선사한다. 속편에서는 표면을 통통 튀게 하거나 그 위를 달릴 때 가속시켜 주는 젤 등 여러 새로운 퍼즐 요소가 추가되었다.\n본작은 뛰어난 게임 플레이와 인상적인 대사 및 각본, 그리고 독특한 미적 감각으로 자주 찬사받는다. 시리즈의 두 작품은 이후 등장한 대다수 퍼즐 게임, 특히 1인칭 퍼즐 게임에 영감을 준 주역이다. 이 시리즈와 그 등장인물들, 그리고 포탈 건이나 컴패니언 큐브 같은 아이템들은 게임 커뮤니티 안에서 하나의 문화적 상징이 되었다.\n포탈 2에는 두 플레이어가 글라도스의 인도 아래 실험을 헤쳐 나가는 로봇 역할을 맡는 협동 모드와, 정교한 레벨 에디터도 포함되어 있다.",
+          "final_price": "11000.00",
+          "price_updated_at": null,
+          "is_singleplayer": true,
+          "is_multiplayer": true,
+          "is_coop": true,
+          "is_korean": false
+        }
+      ],
+      "manual_review": {
+        "state": "pending",
+        "note": "CHECKS_PASS는 대표 ID와 명시 필터 검사 통과만 의미한다. 전체 결과의 관련성과 추천 이유의 근거는 별도 검토한다."
+      },
+      "elapsed_seconds": 24.52
+    },
+    {
+      "case": {
+        "number": 14,
+        "query": "블록을 움직여 게임 규칙 자체를 바꾸는 퍼즐 게임",
+        "expected": [
+          996
+        ],
+        "forbidden": [
+          6
+        ],
+        "expected_mode": "all",
+        "constraints": {},
+        "basis": "Baba Is You는 규칙 블록을 움직여 동작과 목표를 바꾼다고 설명한다."
+      },
+      "status": "INCOMPLETE",
+      "baseline_games": [
+        {
+          "game_id": 6,
+          "title": "Portal",
+          "title_ko": "포탈",
+          "description": "Every single time you click your mouse while holding a gun, you expect bullets to fly and enemies to fall. But here you will try out the FPS game filled with environmental puzzles and engaging story. \r\nSilent template for your adventures, Chell, wakes up in a testing facility. She’s a subject of experiments on instant travel device, supervised by snarky and hostile GLaDOS.\r\nPlayers will have to complete the tests, room by room, expecting either reward, freedom or more tests. By using the gun, that shoots portals (Portal-Gun™), players will move blocks, travel great distance quickly and learn about your current situation, which is unraveled through environmental storytelling. What you will be told might be different from what you will see.\r\nWhite environments will guide the player’s portal placement, forcing them to pay attention to the surroundings.  Portal creates tension, allowing either solving puzzles at your own leisure or moving quickly, due to the time limit or threats.",
+          "description_ko": "총을 든 채 마우스를 클릭할 때마다 당신은 으레 총알이 날아가고 적이 쓰러지기를 기대한다. 하지만 여기서는 환경을 활용한 퍼즐과 흥미진진한 이야기로 가득 찬 FPS 게임을 만나게 된다.\n당신의 모험을 위한 말 없는 분신인 첼은 한 실험 시설에서 깨어난다. 그녀는 빈정대고 적대적인 글라도스(GLaDOS)의 감독 아래, 순간 이동 장치 실험의 피험자가 된다.\n플레이어는 보상이나 자유, 혹은 또 다른 실험을 기대하며 방을 하나씩 거쳐 시험을 완수해 나가야 한다. 포탈을 발사하는 총(포탈 건™)을 사용해 블록을 옮기고, 먼 거리를 순식간에 이동하며, 환경을 통한 서사로 조금씩 드러나는 자신의 현재 상황을 알아가게 된다. 당신이 듣게 되는 이야기는 당신이 목격하는 것과 다를 수도 있다.\n흰색 환경은 플레이어가 포탈을 어디에 배치할지 안내하며, 주변을 주의 깊게 살피도록 유도한다. 포탈은 긴장감을 자아내, 여유롭게 퍼즐을 풀거나 제한 시간 혹은 위협 때문에 신속히 움직이게 만든다.",
+          "final_price": "11000.00",
+          "price_updated_at": null,
+          "is_singleplayer": true,
+          "is_multiplayer": false,
+          "is_coop": false,
+          "is_korean": false
+        },
+        {
+          "game_id": 996,
+          "title": "Baba Is You",
+          "title_ko": "바바 이즈 유",
+          "description": "Baba Is You is a puzzle game where you can change the rules by which you play. In every level, the rules themselves are lying as blocks you can interact with; by manipulating them, you can change how the level works and cause surprising, unexpected interactions! With some simple block-pushing you can turn yourself into a rock, turn patches of grass into dangerously hot obstacles, and even change the goal you need to reach to something entirely different.\nThe game has over 100 levels that experiment with the game's mechanics in a multitude of ways, requiring the player to understand and manipulate the rules of the game and figure out devious ways to make the objects in the game world interact. The game will also feater a level editor for making your own levels and campaigns.\nThe game was originally created for & won the Nordic Game Jam 2017. The event had 142 entries in total. The game was made using Multimedia Fusion 2 by Clickteam.",
+          "description_ko": "Baba Is You는 플레이 규칙을 변경할 수 있는 퍼즐 게임입니다. 모든 레벨에서 규칙 자체는 상호 작용할 수 있는 블록으로 존재합니다. 이를 조작하면 레벨 작동 방식을 변경하고 놀랍고 예상치 못한 상호 작용을 일으킬 수 있습니다! 간단한 블록 밀기 동작으로 자신을 바위로 만들고, 잔디밭을 위험할 정도로 뜨거운 장애물로 만들 수 있으며, 도달하기 위해 필요한 목표를 완전히 다른 것으로 변경할 수도 있습니다.\n이 게임에는 게임의 메커니즘을 다양한 방법으로 실험하는 100개가 넘는 레벨이 있으며, 플레이어는 게임의 규칙을 이해하고 조작하며 게임 세계의 개체가 상호 작용하도록 하는 기만적인 방법을 알아내야 합니다. 이 게임에는 자신만의 레벨과 캠페인을 만들 수 있는 레벨 편집기도 제공됩니다.\n이 게임은 원래 Nordic Game Jam 2017을 위해 제작되었으며 우승을 차지했습니다. 이 이벤트에는 총 142개의 항목이 있었습니다. 이 게임은 Clickteam의 Multimedia Fusion 2를 사용하여 제작되었습니다.",
+          "final_price": "15500.00",
+          "price_updated_at": null,
+          "is_singleplayer": true,
+          "is_multiplayer": false,
+          "is_coop": false,
+          "is_korean": false
+        }
+      ],
+      "intent": {
+        "schema_version": 2,
+        "query": "블록을 움직여 게임 규칙 자체를 바꾸는 퍼즐 게임",
+        "conditions": [
+          {
+            "text": "블록을 움직여 게임 규칙 자체를 바꾸는 퍼즐 게임",
+            "source_quote": "블록을 움직여 게임 규칙 자체를 바꾸는 퍼즐 게임",
+            "strength": "required",
+            "terms": [
+              "퍼즐 게임",
+              "게임 규칙 변경",
+              "블록 이동",
+              "puzzle game",
+              "change game rules",
+              "move blocks"
+            ]
+          }
+        ]
+      },
+      "raw_result": {
+        "results": [
+          {
+            "game_id": 842,
+            "match_score": 70,
+            "preference_hits": 0,
+            "title_hits": 0,
+            "reason": "게임은 레벨을 재설정하여 사람들을 속이는 퍼즐 게임으로, 블록을 이동하여 보안 장치의 연결을 변경하는 방식으로 게임 규칙을 바꿀 수 있다.",
+            "semantic_evidence": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "met",
+                  "evidence_ids": [
+                    "description:0",
+                    "description:3",
+                    "description:4",
+                    "description_ko:0",
+                    "description_ko:3",
+                    "description_ko:4"
+                  ],
+                  "explanation": "게임은 레벨을 재설정하여 사람들을 속이는 퍼즐 게임으로, 블록을 이동하여 보안 장치의 연결을 변경하는 방식으로 게임 규칙을 바꿀 수 있다.",
+                  "evidence": [
+                    {
+                      "id": "description:0",
+                      "field": "description",
+                      "quote": "Gunpoint is a stealth puzzle game that lets you rewire its levels to trick people."
+                    },
+                    {
+                      "id": "description:3",
+                      "field": "description",
+                      "quote": "It lets you see how all the security devices in a level are wired up, and then you can just click and drag with the mouse to wire them differently."
+                    },
+                    {
+                      "id": "description:4",
+                      "field": "description",
+                      "quote": "So you can connect a lightswitch to a trapdoor, then flick it when a guard walks across to make him fall through.Key Features Rewire levels to work however you want Trick guards into trapping themselves or shooting each other Throw yourself - and others - through plate glass windows Investigate a noir-inspired story of murder and espionage over 20 missions Choose what to tell your clients, including lying to trick them Choose your own playstyle: quick, quiet, non-violent, no living witnesses, or any combination Discover new solutions to levels that no-one else has thought of Buy specialist gadgets to suit how you want to play All story stuff is skippable Hardest puzzles are optional No bosses - everyone dies in one shot, including you"
+                    },
+                    {
+                      "id": "description_ko:0",
+                      "field": "description_ko",
+                      "quote": "Gunpoint는 레벨을 재설정하여 사람들을 속일 수 있는 잠입 퍼즐 게임입니다."
+                    },
+                    {
+                      "id": "description_ko:3",
+                      "field": "description_ko",
+                      "quote": "이를 통해 한 레벨의 모든 보안 장치가 어떻게 연결되어 있는지 확인할 수 있으며 마우스로 클릭하고 드래그하여 다르게 연결할 수 있습니다."
+                    },
+                    {
+                      "id": "description_ko:4",
+                      "field": "description_ko",
+                      "quote": "따라서 전등 스위치를 다락문에 연결한 다음 경비원이 걸어갈 때 가볍게 쳐서 그를 떨어뜨릴 수 있습니다."
+                    }
+                  ]
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          }
+        ],
+        "candidate_count": 1189,
+        "checked_count": 10,
+        "unchecked_count": 1179,
+        "partial": true,
+        "diagnostics": [
+          {
+            "game_id": 3,
+            "title": "Portal 2",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "퍼즐 게임",
+                  "puzzle game"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "not_met",
+                  "evidence_ids": [
+                    "description:6",
+                    "description:8",
+                    "description:9"
+                  ],
+                  "explanation": "게임의 핵심 메커니즘은 퍼즐을 해결하기 위해 포탈을 사용하는 것이며, 블록을 이동하여 게임 규칙을 변경하는 요소는 명시되어 있지 않다.",
+                  "evidence": [
+                    {
+                      "id": "description:6",
+                      "field": "description",
+                      "quote": "Portal 2's core mechanics are very similar to the first game's ; the player must make their way through several test chambers which involve puzzles."
+                    },
+                    {
+                      "id": "description:8",
+                      "field": "description",
+                      "quote": "This seemingly simple mechanic and its subtleties coupled with the many different puzzle elements that can appear in puzzles allows the game to be easy to start playing, yet still feature profound gameplay."
+                    },
+                    {
+                      "id": "description:9",
+                      "field": "description",
+                      "quote": "The sequel adds several new puzzle elements, such as gel that can render surfaces bouncy or allow you to accelerate when running on them."
+                    }
+                  ]
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 6,
+            "title": "Portal",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "move blocks"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "not_met",
+                  "evidence_ids": [
+                    "description:1",
+                    "description:5"
+                  ],
+                  "explanation": "게임은 환경을 활용한 퍼즐을 포함하지만, '게임 규칙 자체를 바꾸는' 요소는 명시되어 있지 않으며, 블록을 이동하는 것 외에 게임 규칙을 변경하는 방식에 대한 언급이 없다.",
+                  "evidence": [
+                    {
+                      "id": "description:1",
+                      "field": "description",
+                      "quote": "But here you will try out the FPS game filled with environmental puzzles and engaging story."
+                    },
+                    {
+                      "id": "description:5",
+                      "field": "description",
+                      "quote": "By using the gun, that shoots portals (Portal-GunTM), players will move blocks, travel great distance quickly and learn about your current situation, which is unraveled through environmental storytelling."
+                    }
+                  ]
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 117,
+            "title": "World of Goo",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "퍼즐 게임"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "not_met",
+                  "evidence_ids": [
+                    "description:0",
+                    "description:1",
+                    "description:6",
+                    "description:7"
+                  ],
+                  "explanation": "게임은 블록을 이동하여 게임 규칙을 변경하는 것이 아니라, 구 볼을 사용하여 구조물을 만들고 목표에 도달하는 퍼즐 게임이다. 따라서 '게임 규칙 자체를 바꾸는' 요소는 없다.",
+                  "evidence": [
+                    {
+                      "id": "description:0",
+                      "field": "description",
+                      "quote": "World of Goo is a physical construction puzzle."
+                    },
+                    {
+                      "id": "description:1",
+                      "field": "description",
+                      "quote": "The gameplay consists of creating different shapes of goo balls."
+                    },
+                    {
+                      "id": "description:6",
+                      "field": "description",
+                      "quote": "The primary goal of the game is to bring the required number of goo balls to the pipe which is the exit."
+                    },
+                    {
+                      "id": "description:7",
+                      "field": "description",
+                      "quote": "To do this, the player must use the goo balls to build various structures such as towers and bridges, to overcome gravity in different places such as dungeons, hills, abysses or rocks."
+                    }
+                  ]
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 159,
+            "title": "The Witness",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "퍼즐 게임",
+                  "puzzle game"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "not_met",
+                  "evidence_ids": [
+                    "description:0",
+                    "description:2",
+                    "description:4",
+                    "description:6"
+                  ],
+                  "explanation": "게임 설명에 따르면, 'The Witness'는 퍼즐을 풀기 위해 블록을 이동하거나 게임 규칙을 변경하는 방식이 아니라, 주어진 퍼즐을 해결하는 방식으로 진행됩니다. 블록을 움직여 게임 규칙 자체를 바꾸는 요소는 명시되어 있지 않습니다.",
+                  "evidence": [
+                    {
+                      "id": "description:0",
+                      "field": "description",
+                      "quote": "The Witness is a 3D puzzle game where you explore a mysterious island full of natural and artificial structures."
+                    },
+                    {
+                      "id": "description:2",
+                      "field": "description",
+                      "quote": "To complete the game, you need to solve puzzles in each of the eleven island's regions and get to the mountain in the center of it."
+                    },
+                    {
+                      "id": "description:4",
+                      "field": "description",
+                      "quote": "Puzzles are activated at the grids you can find around locations."
+                    },
+                    {
+                      "id": "description:6",
+                      "field": "description",
+                      "quote": "In the walking mode you can explore the island, and in the path-drawing mode you don’t move and focus on solving puzzles."
+                    }
+                  ]
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 398,
+            "title": "The Talos Principle",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "퍼즐 게임",
+                  "puzzle game"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "not_met",
+                  "evidence_ids": [
+                    "description:0",
+                    "description:5",
+                    "description:6"
+                  ],
+                  "explanation": "게임은 퍼즐 게임이지만, 블록을 이동하여 게임 규칙을 변경하는 요소는 명시되어 있지 않다. 퍼즐을 해결하기 위해 다양한 환경 관련 퍼즐을 풀어야 하며, 블록 이동이나 게임 규칙 변경에 대한 언급이 없다.",
+                  "evidence": [
+                    {
+                      "id": "description:0",
+                      "field": "description",
+                      "quote": "The Talos Principle is a puzzle game set in Ancient Greece full of technological devices."
+                    },
+                    {
+                      "id": "description:5",
+                      "field": "description",
+                      "quote": "Your way to the Tower lays among turrets you must avoid solving various environmental puzzles."
+                    },
+                    {
+                      "id": "description:6",
+                      "field": "description",
+                      "quote": "The further you go, the more complicated these puzzles become, turning into long series of actions."
+                    }
+                  ]
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 786,
+            "title": "10 Second Ninja X",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "퍼즐 게임",
+                  "puzzle game"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "not_met",
+                  "evidence_ids": [
+                    "description:0",
+                    "description:1",
+                    "description:3",
+                    "description:5"
+                  ],
+                  "explanation": "게임은 액션/퍼즐 장르로, 블록을 이동하거나 게임 규칙을 변경하는 요소가 명시되어 있지 않다.",
+                  "evidence": [
+                    {
+                      "id": "description:0",
+                      "field": "description",
+                      "quote": "10 SECOND NINJA X is a shockingly fast, overwhelmingly intense action/puzzle game."
+                    },
+                    {
+                      "id": "description:1",
+                      "field": "description",
+                      "quote": "In this thumb blistering sequel, the nefarious Captain Greatbeard has kidnapped you and trapped your forest friends inside of his army of robots like some kind of psychopath."
+                    },
+                    {
+                      "id": "description:3",
+                      "field": "description",
+                      "quote": "Destroy all of Greatbeard's robots in each level in ten seconds or less."
+                    },
+                    {
+                      "id": "description:5",
+                      "field": "description",
+                      "quote": "Fight through 100 levels, explore Greatbeard's airship, discover secrets, climb the leaderboards and show everyone what it means to be THE FASTEST, COOLEST HERO EVER."
+                    }
+                  ]
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 815,
+            "title": "Tricky Towers",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "퍼즐 게임",
+                  "puzzle game"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "not_met",
+                  "evidence_ids": [
+                    "description:1",
+                    "description:2",
+                    "description:4",
+                    "description:7",
+                    "description:8"
+                  ],
+                  "explanation": "게임은 블록을 쌓는 것이 목표이며, 게임 규칙 자체를 변경하는 요소는 명시되어 있지 않다. 블록을 이동하여 게임 규칙을 바꾸는 기능이 없으므로 조건을 충족하지 않는다.",
+                  "evidence": [
+                    {
+                      "id": "description:1",
+                      "field": "description",
+                      "quote": "In Tricky Towers, the players have to stack the falling blocks of a building into one tower."
+                    },
+                    {
+                      "id": "description:2",
+                      "field": "description",
+                      "quote": "The game bears some resemblance to Tetris with the difference being the objective to stack the blocks instead of clearing rows of them."
+                    },
+                    {
+                      "id": "description:4",
+                      "field": "description",
+                      "quote": "The game is physics-based, so the player can't win by just dropping the blocks in a random manner."
+                    },
+                    {
+                      "id": "description:7",
+                      "field": "description",
+                      "quote": "You play as a wizard that competes against other wizards and has to build his tower as tall and stable as possible."
+                    },
+                    {
+                      "id": "description:8",
+                      "field": "description",
+                      "quote": "It is possible to cast spells that either assist the players or make the building harder for other wizzards."
+                    }
+                  ]
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 837,
+            "title": "Superliminal",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "퍼즐 게임",
+                  "puzzle game"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "not_met",
+                  "evidence_ids": [
+                    "description:0",
+                    "description:7"
+                  ],
+                  "explanation": "게임은 지각을 메커니즘으로 사용하는 퍼즐 게임이지만, 블록을 이동하여 게임 규칙 자체를 바꾸는 요소는 언급되지 않음.",
+                  "evidence": [
+                    {
+                      "id": "description:0",
+                      "field": "description",
+                      "quote": "This is a single player first-person puzzle game that uses perception as a mechanic."
+                    },
+                    {
+                      "id": "description:7",
+                      "field": "description",
+                      "quote": "This is a game about breaking expectations and thinking outside the box."
+                    }
+                  ]
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 842,
+            "title": "Gunpoint",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "퍼즐 게임",
+                  "puzzle game"
+                ]
+              }
+            ],
+            "admitted": true,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "met",
+                  "evidence_ids": [
+                    "description:0",
+                    "description:3",
+                    "description:4",
+                    "description_ko:0",
+                    "description_ko:3",
+                    "description_ko:4"
+                  ],
+                  "explanation": "게임은 레벨을 재설정하여 사람들을 속이는 퍼즐 게임으로, 블록을 이동하여 보안 장치의 연결을 변경하는 방식으로 게임 규칙을 바꿀 수 있다.",
+                  "evidence": [
+                    {
+                      "id": "description:0",
+                      "field": "description",
+                      "quote": "Gunpoint is a stealth puzzle game that lets you rewire its levels to trick people."
+                    },
+                    {
+                      "id": "description:3",
+                      "field": "description",
+                      "quote": "It lets you see how all the security devices in a level are wired up, and then you can just click and drag with the mouse to wire them differently."
+                    },
+                    {
+                      "id": "description:4",
+                      "field": "description",
+                      "quote": "So you can connect a lightswitch to a trapdoor, then flick it when a guard walks across to make him fall through.Key Features Rewire levels to work however you want Trick guards into trapping themselves or shooting each other Throw yourself - and others - through plate glass windows Investigate a noir-inspired story of murder and espionage over 20 missions Choose what to tell your clients, including lying to trick them Choose your own playstyle: quick, quiet, non-violent, no living witnesses, or any combination Discover new solutions to levels that no-one else has thought of Buy specialist gadgets to suit how you want to play All story stuff is skippable Hardest puzzles are optional No bosses - everyone dies in one shot, including you"
+                    },
+                    {
+                      "id": "description_ko:0",
+                      "field": "description_ko",
+                      "quote": "Gunpoint는 레벨을 재설정하여 사람들을 속일 수 있는 잠입 퍼즐 게임입니다."
+                    },
+                    {
+                      "id": "description_ko:3",
+                      "field": "description_ko",
+                      "quote": "이를 통해 한 레벨의 모든 보안 장치가 어떻게 연결되어 있는지 확인할 수 있으며 마우스로 클릭하고 드래그하여 다르게 연결할 수 있습니다."
+                    },
+                    {
+                      "id": "description_ko:4",
+                      "field": "description_ko",
+                      "quote": "따라서 전등 스위치를 다락문에 연결한 다음 경비원이 걸어갈 때 가볍게 쳐서 그를 떨어뜨릴 수 있습니다."
+                    }
+                  ]
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 855,
+            "title": "The Turing Test",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "퍼즐 게임",
+                  "puzzle game"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "not_met",
+                  "evidence_ids": [
+                    "description:0",
+                    "description:8"
+                  ],
+                  "explanation": "게임은 퍼즐 게임이지만, 블록을 이동하여 게임 규칙을 변경하는 요소는 언급되지 않음.",
+                  "evidence": [
+                    {
+                      "id": "description:0",
+                      "field": "description",
+                      "quote": "###Turing puzzle The Turing Test is a first-person puzzle game for one on the Unreal Engine 4."
+                    },
+                    {
+                      "id": "description:8",
+                      "field": "description",
+                      "quote": "###Turing test Upon arrival at the station, it turns out that its structure has been changed and to achieve at least some results - it will be necessary to solve puzzles while communicating with Tom - the AI that was left at the disposal of Ave."
+                    }
+                  ]
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          }
+        ],
+        "pipeline": "general-v2-source-ids"
+      },
+      "returned_ids": [
+        842
+      ],
+      "expected_hits": [],
+      "expected_missing": [
+        996
+      ],
+      "forbidden_hits": [],
+      "constraint_violations": [],
+      "duplicate_results": false,
+      "unjudged_ids": [
+        842
+      ],
+      "expected_ranks": {},
+      "returned_games": [
+        {
+          "game_id": 842,
+          "title": "Gunpoint",
+          "title_ko": "건포인트",
+          "description": "Gunpoint is a stealth puzzle game that lets you rewire its levels to trick people. You play a freelance spy who takes jobs from his clients to break into high security buildings and steal sensitive data.\nTo get past security, you'll need to make creative use of your main gadget: the Crosslink. It lets you see how all the security devices in a level are wired up, and then you can just click and drag with the mouse to wire them differently. So you can connect a lightswitch to a trapdoor, then flick it when a guard walks across to make him fall through.Key Features Rewire levels to work however you want\nTrick guards into trapping themselves or shooting each other\nThrow yourself - and others - through plate glass windows\nInvestigate a noir-inspired story of murder and espionage over 20 missions\nChoose what to tell your clients, including lying to trick them\nChoose your own playstyle: quick, quiet, non-violent, no living witnesses, or any combination\nDiscover new solutions to levels that no-one else has thought of\nBuy specialist gadgets to suit how you want to play\nAll story stuff is skippable\nHardest puzzles are optional\nNo bosses - everyone dies in one shot, including you",
+          "description_ko": "Gunpoint는 레벨을 재설정하여 사람들을 속일 수 있는 잠입 퍼즐 게임입니다. 당신은 고객의 일자리를 빼앗아 보안이 높은 건물에 침입하여 민감한 데이터를 훔치는 프리랜서 스파이 역할을 맡습니다.\n보안을 통과하려면 주요 도구인 Crosslink를 창의적으로 활용해야 합니다. 이를 통해 한 레벨의 모든 보안 장치가 어떻게 연결되어 있는지 확인할 수 있으며 마우스로 클릭하고 드래그하여 다르게 연결할 수 있습니다. 따라서 전등 스위치를 다락문에 연결한 다음 경비원이 걸어갈 때 가볍게 쳐서 그를 떨어뜨릴 수 있습니다. 주요 기능 원하는 대로 레벨을 다시 배선할 수 있습니다.\n트릭 가드가 자신을 가두거나 서로 총을 쏘도록 합니다.\n판유리창을 통해 자신과 다른 사람을 던져보세요.\n20개가 넘는 임무를 통해 느와르에서 영감을 받은 살인과 간첩 이야기를 조사하세요\n고객을 속이기 위해 거짓말을 하는 것을 포함하여 고객에게 말할 내용을 선택하세요.\n자신만의 플레이 스타일을 선택하세요: 빠르고, 조용하고, 비폭력적이며, 살아있는 증인이 없거나 어떤 조합도 가능하지 않습니다.\n누구도 생각하지 못한 수준의 새로운 솔루션을 발견하세요\n원하는 플레이 방식에 맞는 전문 도구를 구입하세요.\n모든 스토리 내용을 건너뛸 수 있습니다.\n가장 어려운 퍼즐은 선택 사항입니다\n보스가 없습니다. 당신을 포함해 모두가 한방에 죽습니다.",
+          "final_price": "10500.00",
+          "price_updated_at": null,
+          "is_singleplayer": true,
+          "is_multiplayer": false,
+          "is_coop": false,
+          "is_korean": false
+        }
+      ],
+      "manual_review": {
+        "state": "pending",
+        "note": "CHECKS_PASS는 대표 ID와 명시 필터 검사 통과만 의미한다. 전체 결과의 관련성과 추천 이유의 근거는 별도 검토한다."
+      },
+      "elapsed_seconds": 23.864
+    },
+    {
+      "case": {
+        "number": 20,
+        "query": "농사와 주민 교류가 핵심이고, 협동도 되면 좋겠어",
+        "expected": [
+          48
+        ],
+        "forbidden": [
+          468,
+          604
+        ],
+        "expected_mode": "all",
+        "constraints": {},
+        "basis": "농사·주민 교류가 필수이고 협동은 선호다. Stardew는 모두 충족한다."
+      },
+      "status": "CHECKS_PASS",
+      "baseline_games": [
+        {
+          "game_id": 48,
+          "title": "Stardew Valley",
+          "title_ko": "스타듀 밸리",
+          "description": "The hero (in the beginning you can choose gender, name and appearance) - an office worker who inherited an abandoned farm. The landscape of the farm can also be selected. For example, you can decide whether there will be a river nearby for fishing.\nThe farm area needs to be cleared, and it will take time.\nThe hero has many different activities: plant and care for plants, raise livestock, practice crafts, extract ore, and also enter into relationships with residents of the neighbouring town to earn game money. Relationships with characters include communication, performing tasks for money, exchanging, searching for fossils and even military actions and marrying. The character is limited by the reserve of strength and health - both parameters are visible on the screen, and the game automatically puts the hero to rest if the limit of his capabilities is close. The game does not set any ultimate or primary goal, its many possibilities are designed for an unlimited time.",
+          "description_ko": "주인공(시작할 때 성별, 이름, 외모를 선택할 수 있습니다)은 버려진 농장을 물려받은 회사원입니다. 농장의 지형도 선택할 수 있는데, 예를 들어 근처에 낚시를 할 수 있는 강을 둘지 정할 수 있습니다.\n농장 부지는 정리해야 하며, 여기에는 시간이 걸립니다.\n주인공에게는 다양한 활동거리가 있습니다. 작물을 심고 돌보고, 가축을 기르고, 수공예를 익히고, 광석을 캐며, 이웃 마을 주민들과 관계를 맺어 게임 머니를 벌 수 있습니다. 등장인물과의 관계에는 대화, 돈을 위한 심부름 수행, 물물교환, 화석 찾기, 심지어 전투와 결혼까지 포함됩니다. 캐릭터는 체력과 기력 수치에 제약을 받는데, 두 수치 모두 화면에 표시되며, 한계에 가까워지면 게임이 자동으로 주인공을 쉬게 합니다. 게임은 어떤 최종 목표나 주된 목표도 정해두지 않으며, 그 수많은 가능성은 무한한 시간을 위해 설계되어 있습니다.",
+          "final_price": "16000.00",
+          "price_updated_at": "2026-11-24 16:56:20.442793+00:00",
+          "is_singleplayer": true,
+          "is_multiplayer": true,
+          "is_coop": true,
+          "is_korean": true
+        },
+        {
+          "game_id": 468,
+          "title": "Overcooked! 2",
+          "title_ko": "오버쿡드! 2",
+          "description": "Just UpdatedNEW GAME PLUS\nIt's time for a new challenge! There's a 4th star to be collected, but it's not going to be easy.\nNew Game Plus unlocks once all the story mode levels have been completed in Campaign, so get cooking.\nReview Scores\nBest Family/Social Game\nAbout the GameOvercooked returns with a brand-new helping of chaotic cooking action! Journey back to the Onion Kingdom and assemble your team of chefs in classic couch co-op or online play for up to four players. Hold onto your aprons … it’s time to save the world (again!)\nOut of the frying pan, into the fire…\nYou’ve saved the world from the Ever Peckish. Now a new threat has arisen and it’s time to get back in the kitchen to stave off the hunger of The Unbread!\nONLINE/LOCAL MULTIPLAYER MADNESS You’ll knead to work together (or against each other) to get the highest score in chaotic local and online multiplayer.\nFEAST YOUR EYES ON THIS Journey across a brand new overworld map by land, sea and air. Get cooking in new themes ranging from sushi restaurants, magic schools, mines and even alien planets!\nWHET YOUR APPETITE!  Travel the land cooking up a range of new recipes that are sure to cater to any tastes, including sushi, cakes, burgers and pizzas.\nROMAINE CALM! Travel through teleporters, across moving platforms and save time by throwing ingredients across dynamic kitchens that shift and evolve. Some kitchens even whisk your chefs away to new locations.",
+          "description_ko": "방금 업데이트됨NEW GAME PLUS\n새로운 도전이 필요한 때입니다! 4번째 별을 모아야 하는데 쉽지 않을 것 같아요.\n캠페인에서 모든 스토리 모드 레벨이 완료되면 New Game Plus가 잠금 해제되므로 요리를 즐겨보세요.\n리뷰 점수\n최고의 가족/소셜 게임\nGameOvercooked가 새로운 혼란스러운 요리 액션으로 돌아왔습니다! 양파 왕국으로 돌아가 클래식 소파 협동 플레이나 최대 4명의 플레이어가 함께 즐길 수 있는 온라인 플레이에서 셰프 팀을 구성하세요. 앞치마를 꽉 쥐세요... 이제 세상을 구할 시간입니다(다시 한번!)\n프라이팬에서 불 속으로…\n당신은 Ever Peckish로부터 세상을 구했습니다. 이제 새로운 위협이 나타났습니다. 이제 The Unbread의 배고픔을 막기 위해 부엌으로 돌아갈 시간입니다!\n온라인/로컬 멀티플레이어 혼돈의 로컬 및 온라인 멀티플레이어에서 함께(또는 서로 대항하여) 노력하여 최고 점수를 얻으세요.\n육로, 바다, 공중을 통해 완전히 새로운 오버월드 지도를 가로질러 여행하세요. 스시 레스토랑, 마법 학교, 광산, 외계 행성까지 새로운 테마로 요리를 즐겨보세요!\n식욕을 돋우세요!  스시, 케이크, 버거, 피자 등 모든 입맛에 맞는 다양한 새로운 요리법을 요리하며 땅을 여행하세요.\n로메인 진정! 이동하고 진화하는 역동적인 주방에 재료를 던져 시간을 절약하고 텔레포터를 통해 이동하며 시간을 절약하세요. 일부 주방에서는 요리사를 새로운 장소로 데려가기도 합니다.",
+          "final_price": "6500.00",
+          "price_updated_at": null,
+          "is_singleplayer": true,
+          "is_multiplayer": true,
+          "is_coop": true,
+          "is_korean": false
+        },
+        {
+          "game_id": 604,
+          "title": "Factorio",
+          "title_ko": "팩토리오",
+          "description": "Factorio is an isometric space real-time strategy developed by Wube Software. \n\n###Story\nAn astronaut is stranded on the surface of a distant unknown planet, that is full with low life forms and fossil fuels. His main objective now is to survive and build a rocket to leave the planet. Luckily, the main character has a scientific background, hence why he can build any machinery from steam engines to exoskeletons, power grids, and oil plants. The planet's inhabitants start to think that they got infected by the astronaut and try to eliminate the threat as soon as possible.\n\n###Gameplay\nThe player controls only one character that can move around the map freely by walking at first and using vehicles later into the game. The unknown planet that the players explore is rich with oil, minerals, water, and other fauna.\n\nThe player controlled character can mine the resources by himself and the tools that can be crafted or by building specific mining equipment. The latter will be much more effective. The same thing goes for resource processing and other stages of item development as from the game's beginning, the players can't keep up with all the things they have to do simultaneously.\n\nThe game features a Tower Defence aspect, as the planet's inhabitants set out to kill the player and eliminate the cause of damage to their planet. The players have to build a sophisticated defense network of turrets and mines to protect themselves.",
+          "description_ko": "팩토리오는 Wube Software에서 개발한 등각 공간 실시간 전략입니다. \n\n###스토리\n우주 비행사는 낮은 생명체와 화석 연료로 가득 찬 머나먼 미지의 행성 표면에 좌초되었습니다. 이제 그의 주요 목표는 살아남아 행성을 떠나기 위한 로켓을 만드는 것입니다. 다행스럽게도 주인공은 과학적 배경을 갖고 있기 때문에 증기 엔진부터 외골격, 전력망, 석유 발전소에 이르기까지 모든 기계를 만들 수 있습니다. 행성의 주민들은 우주 비행사에 의해 감염되었다고 생각하기 시작하고 가능한 한 빨리 위협을 제거하려고 노력합니다.\n\n###게임플레이\n플레이어는 처음에는 걷고 나중에 게임에서 차량을 사용하여 지도를 자유롭게 이동할 수 있는 캐릭터 하나만 제어합니다. 플레이어가 탐험하는 미지의 행성에는 석유, 광물, 물, 기타 동물군이 풍부합니다.\n\n플레이어가 제어하는 ​​캐릭터는 스스로 자원을 채굴하거나 제작할 수 있는 도구를 사용하거나 특정 채굴 장비를 제작하여 채굴할 수 있습니다. 후자가 훨씬 더 효과적입니다. 게임 시작부터 자원 처리 및 기타 아이템 개발 단계에서도 마찬가지입니다. 플레이어는 동시에 수행해야 하는 모든 작업을 따라갈 수 없습니다.\n\n이 게임은 행성의 주민들이 플레이어를 죽이고 행성에 대한 손상 원인을 제거하기 시작하면서 타워 디펜스 측면을 특징으로 합니다. 플레이어는 자신을 보호하기 위해 포탑과 지뢰로 구성된 정교한 방어 네트워크를 구축해야 합니다.",
+          "final_price": "40000.00",
+          "price_updated_at": null,
+          "is_singleplayer": true,
+          "is_multiplayer": true,
+          "is_coop": true,
+          "is_korean": false
+        }
+      ],
+      "intent": {
+        "schema_version": 2,
+        "query": "농사와 주민 교류가 핵심이고, 협동도 되면 좋겠어",
+        "conditions": [
+          {
+            "text": "농사와 주민 교류가 핵심이다.",
+            "source_quote": "농사와 주민 교류가 핵심이고",
+            "strength": "required",
+            "terms": [
+              "농사",
+              "작물 재배",
+              "농장",
+              "crops",
+              "farming",
+              "community interaction",
+              "주민 교류"
+            ]
+          },
+          {
+            "text": "협동도 되면 좋겠다.",
+            "source_quote": "협동도 되면 좋겠어",
+            "strength": "preferred",
+            "terms": [
+              "협동",
+              "cooperative",
+              "협력",
+              "collaboration"
+            ]
+          }
+        ]
+      },
+      "raw_result": {
+        "results": [
+          {
+            "game_id": 48,
+            "match_score": 90,
+            "preference_hits": 1,
+            "title_hits": 0,
+            "reason": "게임에서 농사와 주민과의 교류가 핵심 요소로 명시되어 있으며, 작물을 심고 돌보는 활동과 이웃 주민들과의 관계 형성이 포함되어 있다. / 게임은 협동 모드를 지원하며, 이는 협동이 가능하다는 조건을 충족한다.",
+            "semantic_evidence": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "met",
+                  "evidence_ids": [
+                    "description:4",
+                    "description:5"
+                  ],
+                  "explanation": "게임에서 농사와 주민과의 교류가 핵심 요소로 명시되어 있으며, 작물을 심고 돌보는 활동과 이웃 주민들과의 관계 형성이 포함되어 있다.",
+                  "evidence": [
+                    {
+                      "id": "description:4",
+                      "field": "description",
+                      "quote": "The hero has many different activities: plant and care for plants, raise livestock, practice crafts, extract ore, and also enter into relationships with residents of the neighbouring town to earn game money."
+                    },
+                    {
+                      "id": "description:5",
+                      "field": "description",
+                      "quote": "Relationships with characters include communication, performing tasks for money, exchanging, searching for fossils and even military actions and marrying."
+                    }
+                  ]
+                },
+                {
+                  "index": 1,
+                  "status": "met",
+                  "evidence_ids": [
+                    "metadata:0"
+                  ],
+                  "explanation": "게임은 협동 모드를 지원하며, 이는 협동이 가능하다는 조건을 충족한다.",
+                  "evidence": [
+                    {
+                      "id": "metadata:0",
+                      "field": "metadata",
+                      "quote": "{\"final_price_krw\": \"16000.00\", \"is_singleplayer\": true, \"is_multiplayer\": true, \"is_coop\": true, \"is_korean\": true}"
+                    }
+                  ]
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 847,
+            "match_score": 90,
+            "preference_hits": 1,
+            "title_hits": 0,
+            "reason": "게임 설명에서 농사와 주민(영혼)과의 교류가 명시되어 있어, 이 조건이 충족됨을 확인할 수 있다. / 협동 플레이가 가능하다는 언급이 있어, 이 조건이 충족됨을 확인할 수 있다.",
+            "semantic_evidence": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "met",
+                  "evidence_ids": [
+                    "description:4",
+                    "description:11"
+                  ],
+                  "explanation": "게임 설명에서 농사와 주민(영혼)과의 교류가 명시되어 있어, 이 조건이 충족됨을 확인할 수 있다.",
+                  "evidence": [
+                    {
+                      "id": "description:4",
+                      "field": "description",
+                      "quote": "Farm, mine, fish, harvest, cook, and craft your way across mystical seas."
+                    },
+                    {
+                      "id": "description:11",
+                      "field": "description",
+                      "quote": "Meet, take on board, care for, and forge relationships with a cast of memorable characters."
+                    }
+                  ]
+                },
+                {
+                  "index": 1,
+                  "status": "met",
+                  "evidence_ids": [
+                    "description:5"
+                  ],
+                  "explanation": "협동 플레이가 가능하다는 언급이 있어, 이 조건이 충족됨을 확인할 수 있다.",
+                  "evidence": [
+                    {
+                      "id": "description:5",
+                      "field": "description",
+                      "quote": "Join the adventure as Daffodil the cat, in two-player cooperative play."
+                    }
+                  ]
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 891,
+            "match_score": 70,
+            "preference_hits": 0,
+            "title_hits": 0,
+            "reason": "게임 내에서 농사와 주민 교류가 핵심 요소로 언급되며, 플레이어는 정원을 가꾸고 농장 동물을 키울 수 있는 활동을 통해 농사와 주민과의 상호작용을 경험할 수 있다.",
+            "semantic_evidence": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "met",
+                  "evidence_ids": [
+                    "description:5"
+                  ],
+                  "explanation": "게임 내에서 농사와 주민 교류가 핵심 요소로 언급되며, 플레이어는 정원을 가꾸고 농장 동물을 키울 수 있는 활동을 통해 농사와 주민과의 상호작용을 경험할 수 있다.",
+                  "evidence": [
+                    {
+                      "id": "description:5",
+                      "field": "description",
+                      "quote": "Cut down tree, pick up herbs, mine in ruins, even plant your own garden and raise farm animals."
+                    }
+                  ]
+                },
+                {
+                  "index": 1,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "explanation": "유효한 원문 문장 ID가 없습니다.",
+                  "evidence": [],
+                  "model_status": "not_met"
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          }
+        ],
+        "candidate_count": 1189,
+        "checked_count": 10,
+        "unchecked_count": 1179,
+        "partial": true,
+        "diagnostics": [
+          {
+            "game_id": 847,
+            "title": "Spiritfarer",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "농장"
+                ]
+              },
+              {
+                "index": 1,
+                "terms": [
+                  "협동",
+                  "cooperative"
+                ]
+              }
+            ],
+            "admitted": true,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "met",
+                  "evidence_ids": [
+                    "description:4",
+                    "description:11"
+                  ],
+                  "explanation": "게임 설명에서 농사와 주민(영혼)과의 교류가 명시되어 있어, 이 조건이 충족됨을 확인할 수 있다.",
+                  "evidence": [
+                    {
+                      "id": "description:4",
+                      "field": "description",
+                      "quote": "Farm, mine, fish, harvest, cook, and craft your way across mystical seas."
+                    },
+                    {
+                      "id": "description:11",
+                      "field": "description",
+                      "quote": "Meet, take on board, care for, and forge relationships with a cast of memorable characters."
+                    }
+                  ]
+                },
+                {
+                  "index": 1,
+                  "status": "met",
+                  "evidence_ids": [
+                    "description:5"
+                  ],
+                  "explanation": "협동 플레이가 가능하다는 언급이 있어, 이 조건이 충족됨을 확인할 수 있다.",
+                  "evidence": [
+                    {
+                      "id": "description:5",
+                      "field": "description",
+                      "quote": "Join the adventure as Daffodil the cat, in two-player cooperative play."
+                    }
+                  ]
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 891,
+            "title": "My Time At Portia",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "농장"
+                ]
+              },
+              {
+                "index": 1,
+                "terms": [
+                  "협력"
+                ]
+              }
+            ],
+            "admitted": true,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "met",
+                  "evidence_ids": [
+                    "description:5"
+                  ],
+                  "explanation": "게임 내에서 농사와 주민 교류가 핵심 요소로 언급되며, 플레이어는 정원을 가꾸고 농장 동물을 키울 수 있는 활동을 통해 농사와 주민과의 상호작용을 경험할 수 있다.",
+                  "evidence": [
+                    {
+                      "id": "description:5",
+                      "field": "description",
+                      "quote": "Cut down tree, pick up herbs, mine in ruins, even plant your own garden and raise farm animals."
+                    }
+                  ]
+                },
+                {
+                  "index": 1,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "explanation": "유효한 원문 문장 ID가 없습니다.",
+                  "evidence": [],
+                  "model_status": "not_met"
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 1153,
+            "title": "theHunter: Call of the Wild",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "농장"
+                ]
+              },
+              {
+                "index": 1,
+                "terms": [
+                  "협동",
+                  "cooperative"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "not_met",
+                  "evidence_ids": [
+                    "description:0",
+                    "description:1",
+                    "description:3",
+                    "description:13"
+                  ],
+                  "explanation": "게임의 핵심은 사냥이며, 농사나 주민과의 교류에 대한 언급이 없다.",
+                  "evidence": [
+                    {
+                      "id": "description:0",
+                      "field": "description",
+                      "quote": "theHunter: Call of the Wild offers the most immersive hunting experience ever created."
+                    },
+                    {
+                      "id": "description:1",
+                      "field": "description",
+                      "quote": "Step into a beautiful open world teeming with life, from majestic deer and awe-inspiring bison, down to the countless birds, critters and insects of the wilderness."
+                    },
+                    {
+                      "id": "description:3",
+                      "field": "description",
+                      "quote": "In addition to its rich single player experience, theHunter: Call of the Wild offers unique multiplayer options – cooperative and competitive – for up to 8 players."
+                    },
+                    {
+                      "id": "description:13",
+                      "field": "description",
+                      "quote": "Take on missions and challenges from the locals, or go off the beaten path."
+                    }
+                  ]
+                },
+                {
+                  "index": 1,
+                  "status": "met",
+                  "evidence_ids": [
+                    "description:3",
+                    "description:36"
+                  ],
+                  "explanation": "협동 모드가 존재하여 협동이 가능하다는 언급이 있다.",
+                  "evidence": [
+                    {
+                      "id": "description:3",
+                      "field": "description",
+                      "quote": "In addition to its rich single player experience, theHunter: Call of the Wild offers unique multiplayer options – cooperative and competitive – for up to 8 players."
+                    },
+                    {
+                      "id": "description:36",
+                      "field": "description",
+                      "quote": "Join up to 8 friends (or complete strangers!) in cooperative and competitive modes."
+                    }
+                  ]
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 40,
+            "title": "The Walking Dead: Season 1",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "농장"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "not_met",
+                  "evidence_ids": [
+                    "description:0",
+                    "description:1",
+                    "description:2",
+                    "description:4",
+                    "description:8"
+                  ],
+                  "explanation": "게임의 핵심 요소로 농사나 주민과의 교류가 언급되지 않으며, 주로 생존과 좀비 아포칼립스에 초점을 맞추고 있다.",
+                  "evidence": [
+                    {
+                      "id": "description:0",
+                      "field": "description",
+                      "quote": "The Walking Dead is a five-part game series set in the same universe as Robert Kirkman’s award-winning comic book series."
+                    },
+                    {
+                      "id": "description:1",
+                      "field": "description",
+                      "quote": "Play as Lee Everett, a convicted criminal, who has been given a second chance at life in a world devastated by the undead."
+                    },
+                    {
+                      "id": "description:2",
+                      "field": "description",
+                      "quote": "With corpses returning to life and survivors stopping at nothing to maintain their own safety, protecting an orphaned girl named Clementine may offer him redemption in a world gone to hell."
+                    },
+                    {
+                      "id": "description:4",
+                      "field": "description",
+                      "quote": "Based on Robert Kirkman’s Eisner-Award winning comic book series, The Walking Dead allows gamers to experience the true horror of the zombie apocalypse A tailored game experience – Live with the profound and lasting consequences of the decisions that you make in each episode."
+                    },
+                    {
+                      "id": "description:8",
+                      "field": "description",
+                      "quote": "Features meaningful decision-making, exploration, problem solving and a constant fight for survival in a world overrun by the undead Artwork inspired by the original comic books"
+                    }
+                  ]
+                },
+                {
+                  "index": 1,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "explanation": "협동에 대한 언급이 없으므로 확인할 수 없다.",
+                  "evidence": []
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 48,
+            "title": "Stardew Valley",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "농장"
+                ]
+              }
+            ],
+            "admitted": true,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "met",
+                  "evidence_ids": [
+                    "description:4",
+                    "description:5"
+                  ],
+                  "explanation": "게임에서 농사와 주민과의 교류가 핵심 요소로 명시되어 있으며, 작물을 심고 돌보는 활동과 이웃 주민들과의 관계 형성이 포함되어 있다.",
+                  "evidence": [
+                    {
+                      "id": "description:4",
+                      "field": "description",
+                      "quote": "The hero has many different activities: plant and care for plants, raise livestock, practice crafts, extract ore, and also enter into relationships with residents of the neighbouring town to earn game money."
+                    },
+                    {
+                      "id": "description:5",
+                      "field": "description",
+                      "quote": "Relationships with characters include communication, performing tasks for money, exchanging, searching for fossils and even military actions and marrying."
+                    }
+                  ]
+                },
+                {
+                  "index": 1,
+                  "status": "met",
+                  "evidence_ids": [
+                    "metadata:0"
+                  ],
+                  "explanation": "게임은 협동 모드를 지원하며, 이는 협동이 가능하다는 조건을 충족한다.",
+                  "evidence": [
+                    {
+                      "id": "metadata:0",
+                      "field": "metadata",
+                      "quote": "{\"final_price_krw\": \"16000.00\", \"is_singleplayer\": true, \"is_multiplayer\": true, \"is_coop\": true, \"is_korean\": true}"
+                    }
+                  ]
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 193,
+            "title": "Black Desert Online",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "농사",
+                  "farming"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "not_met",
+                  "evidence_ids": [
+                    "description:2",
+                    "description:3",
+                    "description:24"
+                  ],
+                  "explanation": "게임 설명에서 농사와 주민 교류가 핵심이라는 언급이 없으며, 농사 관련 내용은 있지만 주민과의 교류에 대한 직접적인 언급이 없다.",
+                  "evidence": [
+                    {
+                      "id": "description:2",
+                      "field": "description",
+                      "quote": "About the GameBlack Desert Online is a sandbox, living-world MMORPG."
+                    },
+                    {
+                      "id": "description:3",
+                      "field": "description",
+                      "quote": "Experience fast-paced, action-packed combat, hunt monsters and huge bosses, fight with friends in a guild to siege nodes and region castles, train your life skills such as fishing, trading, crafting, cooking, and much more!"
+                    },
+                    {
+                      "id": "description:24",
+                      "field": "description",
+                      "quote": "With professions like gathering, processing, cooking, alchemy, training, fishing, hunting, trading, farming, and sailing, you can choose to play Black Desert Online the way you want to."
+                    }
+                  ]
+                },
+                {
+                  "index": 1,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "explanation": "협동에 대한 언급이 있지만, 게임 내에서 협동이 어떻게 이루어지는지에 대한 정보가 부족하다.",
+                  "evidence": []
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 470,
+            "title": "Trove",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "farming"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "unknown",
+                  "evidence_ids": [
+                    "description:3",
+                    "description:4",
+                    "description:5",
+                    "description:10",
+                    "description:30"
+                  ],
+                  "explanation": "유효한 원문 문장 ID가 없습니다.",
+                  "evidence": [],
+                  "model_status": "not_met"
+                },
+                {
+                  "index": 1,
+                  "status": "unknown",
+                  "evidence_ids": [
+                    "description:30"
+                  ],
+                  "explanation": "유효한 원문 문장 ID가 없습니다.",
+                  "evidence": [],
+                  "model_status": "met"
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 625,
+            "title": "Tropico 3",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "농장"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "not_met",
+                  "evidence_ids": [
+                    "description:2"
+                  ],
+                  "explanation": "게임의 주요 임무는 주민의 기본 요구 사항을 충족하는 것이며, 농사와 주민 교류가 핵심이라는 직접적인 언급이 없다.",
+                  "evidence": [
+                    {
+                      "id": "description:2",
+                      "field": "description",
+                      "quote": "The primary task is to ensure the fulfillment of five basic needs for each resident: food (the requirement to build farms), housing (if a resident does not have a house, or he has nothing to pay for it, he makes shacks that spoil the beauty of the city and increase crime), religion (construction of temples), entertainment (build bars, cafes, cinemas) and medical support (construction of hospitals) How the government provides these aspects to its residents depends on the level of satisfaction of the population, as each need is different for each resident."
+                    }
+                  ]
+                },
+                {
+                  "index": 1,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "explanation": "유효한 원문 문장 ID가 없습니다.",
+                  "evidence": [],
+                  "model_status": "not_met"
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 672,
+            "title": "Goat of Duty",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "농장"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "not_met",
+                  "evidence_ids": [
+                    "description:13"
+                  ],
+                  "explanation": "게임 설명에서 농사와 주민 교류가 핵심이라는 언급이 없으며, 게임의 주된 내용은 염소 간의 전투와 멀티플레이어 슈팅에 초점이 맞춰져 있다.",
+                  "evidence": [
+                    {
+                      "id": "description:13",
+                      "field": "description",
+                      "quote": "Goat of Duty is a fast-paced and intense multiplayer first-person shooter, and that’s pretty much all you need to know."
+                    }
+                  ]
+                },
+                {
+                  "index": 1,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "explanation": "협동에 대한 언급이 있지만, 게임의 구체적인 협동 기능이나 요소에 대한 정보가 제공되지 않아 확인할 수 없다.",
+                  "evidence": []
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 775,
+            "title": "RimWorld",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "농장"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "not_met",
+                  "evidence_ids": [
+                    "description:0",
+                    "description:3",
+                    "description:5",
+                    "description:6",
+                    "description:39"
+                  ],
+                  "explanation": "게임의 핵심 요소로 농사와 주민 교류가 명시적으로 언급되지 않으며, 농사 활동은 존재하지만 주민과의 교류가 핵심이라고 할 수 있는 근거가 부족하다.",
+                  "evidence": [
+                    {
+                      "id": "description:0",
+                      "field": "description",
+                      "quote": "RimWorld is a sci-fi colony sim driven by an intelligent AI storyteller."
+                    },
+                    {
+                      "id": "description:3",
+                      "field": "description",
+                      "quote": "Manage colonists' moods, needs, wounds, and illnesses."
+                    },
+                    {
+                      "id": "description:5",
+                      "field": "description",
+                      "quote": "Tame and train cute pets, productive farm animals, and deadly attack beasts."
+                    },
+                    {
+                      "id": "description:6",
+                      "field": "description",
+                      "quote": "Watch colonists develop and break relationships with family members, lovers, and spouses."
+                    },
+                    {
+                      "id": "description:39",
+                      "field": "description",
+                      "quote": "Farm animals can be worked, milked, and sheared."
+                    }
+                  ]
+                },
+                {
+                  "index": 1,
+                  "status": "unknown",
+                  "evidence_ids": [],
+                  "explanation": "협동에 대한 언급이 없으므로 이 조건의 충족 여부를 판단할 수 없다.",
+                  "evidence": []
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          }
+        ],
+        "pipeline": "general-v2-source-ids"
+      },
+      "returned_ids": [
+        48,
+        847,
+        891
+      ],
+      "expected_hits": [
+        48
+      ],
+      "expected_missing": [],
+      "forbidden_hits": [],
+      "constraint_violations": [],
+      "duplicate_results": false,
+      "unjudged_ids": [
+        847,
+        891
+      ],
+      "expected_ranks": {
+        "48": 1
+      },
+      "returned_games": [
+        {
+          "game_id": 48,
+          "title": "Stardew Valley",
+          "title_ko": "스타듀 밸리",
+          "description": "The hero (in the beginning you can choose gender, name and appearance) - an office worker who inherited an abandoned farm. The landscape of the farm can also be selected. For example, you can decide whether there will be a river nearby for fishing.\nThe farm area needs to be cleared, and it will take time.\nThe hero has many different activities: plant and care for plants, raise livestock, practice crafts, extract ore, and also enter into relationships with residents of the neighbouring town to earn game money. Relationships with characters include communication, performing tasks for money, exchanging, searching for fossils and even military actions and marrying. The character is limited by the reserve of strength and health - both parameters are visible on the screen, and the game automatically puts the hero to rest if the limit of his capabilities is close. The game does not set any ultimate or primary goal, its many possibilities are designed for an unlimited time.",
+          "description_ko": "주인공(시작할 때 성별, 이름, 외모를 선택할 수 있습니다)은 버려진 농장을 물려받은 회사원입니다. 농장의 지형도 선택할 수 있는데, 예를 들어 근처에 낚시를 할 수 있는 강을 둘지 정할 수 있습니다.\n농장 부지는 정리해야 하며, 여기에는 시간이 걸립니다.\n주인공에게는 다양한 활동거리가 있습니다. 작물을 심고 돌보고, 가축을 기르고, 수공예를 익히고, 광석을 캐며, 이웃 마을 주민들과 관계를 맺어 게임 머니를 벌 수 있습니다. 등장인물과의 관계에는 대화, 돈을 위한 심부름 수행, 물물교환, 화석 찾기, 심지어 전투와 결혼까지 포함됩니다. 캐릭터는 체력과 기력 수치에 제약을 받는데, 두 수치 모두 화면에 표시되며, 한계에 가까워지면 게임이 자동으로 주인공을 쉬게 합니다. 게임은 어떤 최종 목표나 주된 목표도 정해두지 않으며, 그 수많은 가능성은 무한한 시간을 위해 설계되어 있습니다.",
+          "final_price": "16000.00",
+          "price_updated_at": "2026-11-24 16:56:20.442793+00:00",
+          "is_singleplayer": true,
+          "is_multiplayer": true,
+          "is_coop": true,
+          "is_korean": true
+        },
+        {
+          "game_id": 847,
+          "title": "Spiritfarer",
+          "title_ko": "스피릿페어러",
+          "description": "What will you leave behind?\r\nSpiritfarer  is a cozy management game about dying. You play Stella, ferrymaster to the deceased, a Spiritfarer. Build a boat to explore the world, then befriend and care for spirits before finally releasing them into the afterlife. Farm, mine, fish, harvest, cook, and craft your way across mystical seas. Join the adventure as Daffodil the cat, in two-player cooperative play. Spend relaxing quality time with your spirit passengers, create lasting memories, and, ultimately, learn how to say goodbye to your cherished friends. What will you leave behind?Features:\r\nEnjoy beautiful hand-drawn art and animation.\r\nBuild, manage, and improve your own ferry.\r\nFarm, mine, fish, harvest, cook, weave, craft! An endless variety of activities await you!\r\nMeet, take on board, care for, and forge relationships with a cast of memorable characters.\r\nRun, jump, and glide your way through elegantly constructed platforming levels.\r\nExplore a fantastic and imaginative world. Seek and gather resources to craft upgrades for your ship and gifts for your passengers.\r\nExperience moving, emotional stories filled with unforgettable moments.\r\nUnwind for hours into cozy and relaxing gameplay. 30 hours to finish, hundreds more to experience everything Spiritfarer has to offer.\r\nMake the adventure your own with rich customization options for your boat, character, even the cat!\r\nPlay as Daffodil the cat in optional local co-op.",
+          "description_ko": "당신은 무엇을 남길 것인가?\r\nSpiritfarer는 죽음에 관한 아늑한 관리 게임입니다. 당신은 고인의 페리 선장이자 Spiritfarer인 Stella를 플레이하게 됩니다. 배를 만들어 세계를 탐험하고, 영혼과 친구가 되어 돌보며 마침내 영혼을 사후 세계로 풀어주세요. 농장, 광산, 낚시, 수확, 요리, 제작을 통해 신비로운 바다를 건너보세요. 2인 협동 플레이에서 고양이 Daffodil이 되어 모험에 참여하세요. 영혼의 승객들과 함께 편안한 시간을 보내고, 지속적인 추억을 만들고, 궁극적으로 소중한 친구들과 작별 인사를 하는 방법을 배우십시오. 무엇을 남기시겠습니까?특징:\r\n손으로 그린 아름다운 예술 작품과 애니메이션을 즐겨보세요.\r\n나만의 페리를 건설, 관리, 개선해보세요.\r\n농장, 광산, 낚시, 수확, 요리, 직조, 공예! 끝없이 다양한 활동이 여러분을 기다리고 있습니다!\r\n기억에 남는 캐릭터들을 만나고, 탑승하고, 돌보고, 관계를 형성하세요.\r\n우아하게 구성된 플랫폼 레벨을 달리고, 점프하고, 활공하세요.\r\n환상적이고 상상력이 풍부한 세계를 탐험해보세요. 선박의 업그레이드와 승객을 위한 선물을 제작하기 위한 자원을 찾고 수집하세요.\r\n잊지 못할 순간들로 가득 찬 감동적이고 감동적인 이야기를 경험해 보세요.\r\n아늑하고 편안한 게임 플레이로 몇 시간 동안 긴장을 풀어보세요. 완료하는 데 30시간이 걸리고 Spiritfarer가 제공하는 모든 것을 경험하려면 수백 시간이 더 걸립니다.\r\n보트, 캐릭터, 고양이까지 다양한 맞춤 설정 옵션으로 나만의 모험을 만들어보세요!\r\n선택적 로컬 협동 모드에서 고양이 Daffodil로 플레이하세요.",
+          "final_price": "32000.00",
+          "price_updated_at": null,
+          "is_singleplayer": true,
+          "is_multiplayer": false,
+          "is_coop": true,
+          "is_korean": false
+        },
+        {
+          "game_id": 891,
+          "title": "My Time At Portia",
+          "title_ko": "포샤에서의 나의 시간",
+          "description": "My Time at Portia is a simulation open world RPG game set in a post-apocalyptic world. Humans are few and relics from the past are everywhere. You are starting a new life in Portia, a town on the edge of civilization. After taking over your father's abandoned workshop, you can take commissions from the town folks in order to grow your workshop and build your prestige. In order to fulfill commissions, you will spend lots of your time collecting materials from the relatively large open world.  Cut down tree, pick up herbs, mine in ruins, even plant your own garden and raise farm animals. There are vast areas for the player to explore around Portia. Deserts, islands, reefs, highlands, marshlands, and more! Each area bringing their own unique items and monsters. There are two different types of dungeons in this game. Players can gather relics and ores from the abandoned dungeons, and fight off monsters to gain look in the hazardous dungeons.\n\nBut My Time at Portia isn't just about grinding away in your workshop and the mines. Meet the wide range of NPCs each with their unique personality and behaviors. Make friends, date, and even marry someone who will help you around your workshop. Kids are even on the table! Learn more about the Old World as you go along. Will you turn over your relics to the Church of the Light where they can be properly disposed of so as to prevent another apocalypse, or will you work with the Research Lab to harness the ancient technology to rebuild society?\n\nMy Time at Portia delivers an enthralling life simulation game that balances character, building, and discovery and allows you to choose your own path through life.",
+          "description_ko": "My Time at Portia는 종말 이후의 세계를 배경으로 한 시뮬레이션 오픈 월드 RPG 게임입니다. 인간은 적고 과거의 유물은 어디에나 있습니다. 당신은 문명의 변두리 마을 포티아에서 새로운 삶을 시작하고 있습니다. 아버지의 버려진 작업장을 인수한 후 작업장을 성장시키고 명성을 쌓기 위해 마을 사람들로부터 의뢰를 받을 수 있습니다. 커미션을 이행하기 위해 상대적으로 넓은 오픈 월드에서 재료를 수집하는 데 많은 시간을 소비하게 됩니다.  나무를 베고, 약초를 줍고, 폐허에서 채굴하고, 정원을 가꾸고 농장 동물을 키울 수도 있습니다. 플레이어가 Portia 주변을 탐험할 수 있는 광대한 지역이 있습니다. 사막, 섬, 암초, 고지대, 습지대 등! 각 지역마다 고유한 아이템과 몬스터가 등장합니다. 이 게임에는 두 가지 유형의 던전이 있습니다. 플레이어는 버려진 던전에서 유물과 광석을 수집하고 몬스터와 싸워 위험한 던전을 살펴볼 수 있습니다.\n\n하지만 My Time at Portia는 작업장과 광산에서 시간을 보내는 것만이 아닙니다. 저마다 독특한 개성과 행동을 지닌 다양한 NPC들을 만나보세요. 워크숍에서 도움을 줄 수 있는 사람과 친구를 사귀고, 데이트하고, 심지어 결혼도 해보세요. 아이들도 테이블 위에 있어요! 진행하면서 올드 월드에 대해 자세히 알아보세요. 또 다른 종말을 막기 위해 유물을 적절하게 처리할 수 있는 빛의 교회에 넘겨주시겠습니까, 아니면 연구소와 협력하여 고대 기술을 활용하여 사회를 재건하시겠습니까?\n\nMy Time at Portia는 캐릭터, 건물, 발견의 균형을 맞추고 인생에서 자신만의 길을 선택할 수 있는 매혹적인 인생 시뮬레이션 게임을 제공합니다.",
+          "final_price": "34800.00",
+          "price_updated_at": null,
+          "is_singleplayer": true,
+          "is_multiplayer": false,
+          "is_coop": false,
+          "is_korean": false
+        }
+      ],
+      "manual_review": {
+        "state": "pending",
+        "note": "CHECKS_PASS는 대표 ID와 명시 필터 검사 통과만 의미한다. 전체 결과의 관련성과 추천 이유의 근거는 별도 검토한다."
+      },
+      "elapsed_seconds": 30.007
+    }
+  ],
+  "counts": {
+    "INCOMPLETE": 2,
+    "CHECKS_PASS": 1
+  }
+}

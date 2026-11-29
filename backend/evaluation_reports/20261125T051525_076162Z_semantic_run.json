@@ -1,0 +1,413 @@
+{
+  "caseset_version": "2026-11-25-v1",
+  "caseset_sha256": "3925b306ea225f193d18e757d37a5198cfb36135ad3bfedcbae3f47e5b3f8ffb",
+  "created_at_utc": "20261125T051525_076162Z",
+  "engine": "semantic",
+  "actual_search": true,
+  "limit": 5,
+  "max_candidates": 10,
+  "model": "gpt-4o-mini",
+  "llm_enabled": true,
+  "database_game_count": 1189,
+  "records": [
+    {
+      "case": {
+        "number": 1,
+        "query": "농사를 짓고 마을 주민과 관계를 쌓는 게임",
+        "expected": [
+          48
+        ],
+        "forbidden": [
+          604
+        ],
+        "expected_mode": "all",
+        "constraints": {},
+        "basis": "Stardew Valley 설명에 작물 재배, 가축 사육, 주민 교류와 결혼이 있다."
+      },
+      "status": "INCOMPLETE",
+      "baseline_games": [
+        {
+          "game_id": 48,
+          "title": "Stardew Valley",
+          "title_ko": "스타듀 밸리",
+          "description": "The hero (in the beginning you can choose gender, name and appearance) - an office worker who inherited an abandoned farm. The landscape of the farm can also be selected. For example, you can decide whether there will be a river nearby for fishing.\nThe farm area needs to be cleared, and it will take time.\nThe hero has many different activities: plant and care for plants, raise livestock, practice crafts, extract ore, and also enter into relationships with residents of the neighbouring town to earn game money. Relationships with characters include communication, performing tasks for money, exchanging, searching for fossils and even military actions and marrying. The character is limited by the reserve of strength and health - both parameters are visible on the screen, and the game automatically puts the hero to rest if the limit of his capabilities is close. The game does not set any ultimate or primary goal, its many possibilities are designed for an unlimited time.",
+          "description_ko": "주인공(시작할 때 성별, 이름, 외모를 선택할 수 있습니다)은 버려진 농장을 물려받은 회사원입니다. 농장의 지형도 선택할 수 있는데, 예를 들어 근처에 낚시를 할 수 있는 강을 둘지 정할 수 있습니다.\n농장 부지는 정리해야 하며, 여기에는 시간이 걸립니다.\n주인공에게는 다양한 활동거리가 있습니다. 작물을 심고 돌보고, 가축을 기르고, 수공예를 익히고, 광석을 캐며, 이웃 마을 주민들과 관계를 맺어 게임 머니를 벌 수 있습니다. 등장인물과의 관계에는 대화, 돈을 위한 심부름 수행, 물물교환, 화석 찾기, 심지어 전투와 결혼까지 포함됩니다. 캐릭터는 체력과 기력 수치에 제약을 받는데, 두 수치 모두 화면에 표시되며, 한계에 가까워지면 게임이 자동으로 주인공을 쉬게 합니다. 게임은 어떤 최종 목표나 주된 목표도 정해두지 않으며, 그 수많은 가능성은 무한한 시간을 위해 설계되어 있습니다.",
+          "final_price": "16000.00",
+          "price_updated_at": "2026-11-24 16:56:20.442793+00:00",
+          "is_singleplayer": true,
+          "is_multiplayer": true,
+          "is_coop": true,
+          "is_korean": true
+        },
+        {
+          "game_id": 604,
+          "title": "Factorio",
+          "title_ko": "팩토리오",
+          "description": "Factorio is an isometric space real-time strategy developed by Wube Software. \n\n###Story\nAn astronaut is stranded on the surface of a distant unknown planet, that is full with low life forms and fossil fuels. His main objective now is to survive and build a rocket to leave the planet. Luckily, the main character has a scientific background, hence why he can build any machinery from steam engines to exoskeletons, power grids, and oil plants. The planet's inhabitants start to think that they got infected by the astronaut and try to eliminate the threat as soon as possible.\n\n###Gameplay\nThe player controls only one character that can move around the map freely by walking at first and using vehicles later into the game. The unknown planet that the players explore is rich with oil, minerals, water, and other fauna.\n\nThe player controlled character can mine the resources by himself and the tools that can be crafted or by building specific mining equipment. The latter will be much more effective. The same thing goes for resource processing and other stages of item development as from the game's beginning, the players can't keep up with all the things they have to do simultaneously.\n\nThe game features a Tower Defence aspect, as the planet's inhabitants set out to kill the player and eliminate the cause of damage to their planet. The players have to build a sophisticated defense network of turrets and mines to protect themselves.",
+          "description_ko": "팩토리오는 Wube Software에서 개발한 등각 공간 실시간 전략입니다. \n\n###스토리\n우주 비행사는 낮은 생명체와 화석 연료로 가득 찬 머나먼 미지의 행성 표면에 좌초되었습니다. 이제 그의 주요 목표는 살아남아 행성을 떠나기 위한 로켓을 만드는 것입니다. 다행스럽게도 주인공은 과학적 배경을 갖고 있기 때문에 증기 엔진부터 외골격, 전력망, 석유 발전소에 이르기까지 모든 기계를 만들 수 있습니다. 행성의 주민들은 우주 비행사에 의해 감염되었다고 생각하기 시작하고 가능한 한 빨리 위협을 제거하려고 노력합니다.\n\n###게임플레이\n플레이어는 처음에는 걷고 나중에 게임에서 차량을 사용하여 지도를 자유롭게 이동할 수 있는 캐릭터 하나만 제어합니다. 플레이어가 탐험하는 미지의 행성에는 석유, 광물, 물, 기타 동물군이 풍부합니다.\n\n플레이어가 제어하는 ​​캐릭터는 스스로 자원을 채굴하거나 제작할 수 있는 도구를 사용하거나 특정 채굴 장비를 제작하여 채굴할 수 있습니다. 후자가 훨씬 더 효과적입니다. 게임 시작부터 자원 처리 및 기타 아이템 개발 단계에서도 마찬가지입니다. 플레이어는 동시에 수행해야 하는 모든 작업을 따라갈 수 없습니다.\n\n이 게임은 행성의 주민들이 플레이어를 죽이고 행성에 대한 손상 원인을 제거하기 시작하면서 타워 디펜스 측면을 특징으로 합니다. 플레이어는 자신을 보호하기 위해 포탑과 지뢰로 구성된 정교한 방어 네트워크를 구축해야 합니다.",
+          "final_price": "40000.00",
+          "price_updated_at": null,
+          "is_singleplayer": true,
+          "is_multiplayer": true,
+          "is_coop": true,
+          "is_korean": false
+        }
+      ],
+      "intent": {
+        "schema_version": 2,
+        "query": "농사를 짓고 마을 주민과 관계를 쌓는 게임",
+        "conditions": [
+          {
+            "text": "농사를 짓고 마을 주민과 관계를 쌓는 게임",
+            "source_quote": "농사를 짓고 마을 주민과 관계를 쌓는 게임",
+            "strength": "required",
+            "terms": [
+              "농사",
+              "작물 재배",
+              "농장",
+              "farm",
+              "crops",
+              "plant",
+              "주민과 관계 형성",
+              "마을 주민",
+              "community interaction"
+            ]
+          }
+        ]
+      },
+      "raw_result": {
+        "results": [],
+        "candidate_count": 1189,
+        "checked_count": 10,
+        "unchecked_count": 1179,
+        "partial": true,
+        "diagnostics": [
+          {
+            "game_id": 40,
+            "title": "The Walking Dead: Season 1",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "농장",
+                  "farm"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "not_met",
+                  "evidence": [
+                    {
+                      "field": "description",
+                      "quote": "The Walking Dead is a five-part game series set in the same universe as Robert Kirkman’s award-winning comic book series."
+                    }
+                  ],
+                  "explanation": "게임은 좀비 아포칼립스를 배경으로 한 어드벤처 호러 게임이며, 농사나 마을 주민과의 관계 형성에 대한 내용이 포함되어 있지 않다."
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 48,
+            "title": "Stardew Valley",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "농장",
+                  "farm",
+                  "plant",
+                  "마을 주민"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "unknown",
+                  "evidence": [
+                    {
+                      "field": "description",
+                      "quote": "농작물을 심고 돌보고, 가축을 기르고, 이웃 마을 주민들과 관계를 맺어 게임 머니를 벌 수 있습니다."
+                    }
+                  ],
+                  "explanation": "원문에서 검증 가능한 인용 근거가 없습니다."
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 95,
+            "title": "Counter-Strike",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "plant"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "not_met",
+                  "evidence": [
+                    {
+                      "field": "description",
+                      "quote": "Counter-Strike was a competitive game mostly used as PvP."
+                    }
+                  ],
+                  "explanation": "게임은 PvP 중심의 경쟁 게임으로, 농사나 주민과의 관계 형성을 포함하지 않기 때문에 조건을 충족하지 않는다."
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 129,
+            "title": "Grow Home",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "plant"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "not_met",
+                  "evidence": [
+                    {
+                      "field": "description",
+                      "quote": "The game tells the story of a robot named B.U.D., whose purpose is to grow a plant that can restore the atmosphere of the planet."
+                    }
+                  ],
+                  "explanation": "게임은 로봇 B.U.D.가 식물을 키우는 것을 목적으로 하고 있지만, 마을 주민과의 관계를 쌓는 요소는 언급되지 않아 주민과의 교류가 이루어지지 않음을 확인할 수 있다."
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 137,
+            "title": "Night in the Woods",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "마을 주민"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "unknown",
+                  "evidence": [
+                    {
+                      "field": "description",
+                      "quote": "게임의 주된 목표는 게임 속 세계를 탐험하는 것이다."
+                    }
+                  ],
+                  "explanation": "원문에서 검증 가능한 인용 근거가 없습니다."
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 193,
+            "title": "Black Desert Online",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "농사"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "unknown",
+                  "evidence": [
+                    {
+                      "field": "description",
+                      "quote": "Black Desert Online은 샌드박스형 살아있는 세계 MMORPG입니다. 빠르게 진행되는 액션으로 가득 찬 전투를 경험하고, 몬스터와 거대한 보스를 사냥하고, 길드에서 친구들과 싸워 노드와 지역 성을 포위하고, 낚시, 거래, 공예, 요리 등 생활 기술을 훈련하세요!"
+                    }
+                  ],
+                  "explanation": "원문에서 검증 가능한 인용 근거가 없습니다."
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 276,
+            "title": "POSTAL 2",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "마을 주민"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "unknown",
+                  "evidence": [
+                    {
+                      "field": "description",
+                      "quote": "이 게임은 심한 폭력, 블랙 유머, 외설, 미국 생활에 대한 신랄한 풍자로 가득 차 있습니다."
+                    }
+                  ],
+                  "explanation": "원문에서 검증 가능한 인용 근거가 없습니다."
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 319,
+            "title": "S.T.A.L.K.E.R.: Shadow of Chernobyl",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "plant"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "not_met",
+                  "evidence": [
+                    {
+                      "field": "description",
+                      "quote": "This post-apocalyptic game that spawned the S.T.A.L.K.E.R. franchise is inspired by (but not really based on) the 'Roadside Picnic' novel by brothers Strugatsky and Tarkovsky's movie 'Stalker', borrowing some of the terms and aesthetics from both."
+                    }
+                  ],
+                  "explanation": "게임은 포스트 아포칼립스 배경으로 스토커라는 탐험가가 되어 기억을 잃은 주인공이 자신의 과거를 찾는 내용이다. 농사나 주민과의 관계 형성에 대한 요소는 전혀 포함되어 있지 않다."
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 625,
+            "title": "Tropico 3",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "농장"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "unknown",
+                  "evidence": [
+                    {
+                      "field": "description",
+                      "quote": "주요 임무는 각 주민의 다섯 가지 기본 요구 사항, 즉 음식(농장 건설 요구 사항), 주택(주민이 집이 없거나 지불할 돈이 없으면 도시의 아름다움을 망치고 범죄를 증가시키는 판잣집을 짓는 경우), 종교(사원 건설), 오락(바, 카페, 영화관 건설) 및 의료 지원(병원 건설)의 다섯 가지 기본 요구 사항을 충족하도록 보장하는 것입니다."
+                    }
+                  ],
+                  "explanation": "원문에서 검증 가능한 인용 근거가 없습니다."
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 645,
+            "title": "Oddworld: New 'n' Tasty",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "plant"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "not_met",
+                  "evidence": [
+                    {
+                      "field": "description",
+                      "quote": "Oddworld: New 'n' Tasty is a platformer developed by Just Add Water."
+                    }
+                  ],
+                  "explanation": "게임은 농사를 짓거나 마을 주민과 관계를 쌓는 내용이 아니라, 주인공이 무도콘 노예를 구출하는 퍼즐 중심의 플랫폼 게임이다."
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          }
+        ],
+        "pipeline": "general-v2"
+      },
+      "returned_ids": [],
+      "expected_hits": [],
+      "expected_missing": [
+        48
+      ],
+      "forbidden_hits": [],
+      "constraint_violations": [],
+      "duplicate_results": false,
+      "unjudged_ids": [],
+      "expected_ranks": {},
+      "returned_games": [],
+      "manual_review": {
+        "state": "pending",
+        "note": "CHECKS_PASS는 대표 ID와 명시 필터 검사 통과만 의미한다. 전체 결과의 관련성과 추천 이유의 근거는 별도 검토한다."
+      },
+      "elapsed_seconds": 33.337
+    }
+  ],
+  "counts": {
+    "INCOMPLETE": 1
+  }
+}

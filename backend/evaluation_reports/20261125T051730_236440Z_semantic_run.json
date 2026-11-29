@@ -1,0 +1,783 @@
+{
+  "caseset_version": "2026-11-25-v1",
+  "caseset_sha256": "3925b306ea225f193d18e757d37a5198cfb36135ad3bfedcbae3f47e5b3f8ffb",
+  "created_at_utc": "20261125T051730_236440Z",
+  "engine": "semantic",
+  "actual_search": true,
+  "limit": 5,
+  "max_candidates": 10,
+  "model": "gpt-4o-mini",
+  "llm_enabled": true,
+  "database_game_count": 1189,
+  "records": [
+    {
+      "case": {
+        "number": 1,
+        "query": "농사를 짓고 마을 주민과 관계를 쌓는 게임",
+        "expected": [
+          48
+        ],
+        "forbidden": [
+          604
+        ],
+        "expected_mode": "all",
+        "constraints": {},
+        "basis": "Stardew Valley 설명에 작물 재배, 가축 사육, 주민 교류와 결혼이 있다."
+      },
+      "status": "CHECKS_PASS",
+      "baseline_games": [
+        {
+          "game_id": 48,
+          "title": "Stardew Valley",
+          "title_ko": "스타듀 밸리",
+          "description": "The hero (in the beginning you can choose gender, name and appearance) - an office worker who inherited an abandoned farm. The landscape of the farm can also be selected. For example, you can decide whether there will be a river nearby for fishing.\nThe farm area needs to be cleared, and it will take time.\nThe hero has many different activities: plant and care for plants, raise livestock, practice crafts, extract ore, and also enter into relationships with residents of the neighbouring town to earn game money. Relationships with characters include communication, performing tasks for money, exchanging, searching for fossils and even military actions and marrying. The character is limited by the reserve of strength and health - both parameters are visible on the screen, and the game automatically puts the hero to rest if the limit of his capabilities is close. The game does not set any ultimate or primary goal, its many possibilities are designed for an unlimited time.",
+          "description_ko": "주인공(시작할 때 성별, 이름, 외모를 선택할 수 있습니다)은 버려진 농장을 물려받은 회사원입니다. 농장의 지형도 선택할 수 있는데, 예를 들어 근처에 낚시를 할 수 있는 강을 둘지 정할 수 있습니다.\n농장 부지는 정리해야 하며, 여기에는 시간이 걸립니다.\n주인공에게는 다양한 활동거리가 있습니다. 작물을 심고 돌보고, 가축을 기르고, 수공예를 익히고, 광석을 캐며, 이웃 마을 주민들과 관계를 맺어 게임 머니를 벌 수 있습니다. 등장인물과의 관계에는 대화, 돈을 위한 심부름 수행, 물물교환, 화석 찾기, 심지어 전투와 결혼까지 포함됩니다. 캐릭터는 체력과 기력 수치에 제약을 받는데, 두 수치 모두 화면에 표시되며, 한계에 가까워지면 게임이 자동으로 주인공을 쉬게 합니다. 게임은 어떤 최종 목표나 주된 목표도 정해두지 않으며, 그 수많은 가능성은 무한한 시간을 위해 설계되어 있습니다.",
+          "final_price": "16000.00",
+          "price_updated_at": "2026-11-24 16:56:20.442793+00:00",
+          "is_singleplayer": true,
+          "is_multiplayer": true,
+          "is_coop": true,
+          "is_korean": true
+        },
+        {
+          "game_id": 604,
+          "title": "Factorio",
+          "title_ko": "팩토리오",
+          "description": "Factorio is an isometric space real-time strategy developed by Wube Software. \n\n###Story\nAn astronaut is stranded on the surface of a distant unknown planet, that is full with low life forms and fossil fuels. His main objective now is to survive and build a rocket to leave the planet. Luckily, the main character has a scientific background, hence why he can build any machinery from steam engines to exoskeletons, power grids, and oil plants. The planet's inhabitants start to think that they got infected by the astronaut and try to eliminate the threat as soon as possible.\n\n###Gameplay\nThe player controls only one character that can move around the map freely by walking at first and using vehicles later into the game. The unknown planet that the players explore is rich with oil, minerals, water, and other fauna.\n\nThe player controlled character can mine the resources by himself and the tools that can be crafted or by building specific mining equipment. The latter will be much more effective. The same thing goes for resource processing and other stages of item development as from the game's beginning, the players can't keep up with all the things they have to do simultaneously.\n\nThe game features a Tower Defence aspect, as the planet's inhabitants set out to kill the player and eliminate the cause of damage to their planet. The players have to build a sophisticated defense network of turrets and mines to protect themselves.",
+          "description_ko": "팩토리오는 Wube Software에서 개발한 등각 공간 실시간 전략입니다. \n\n###스토리\n우주 비행사는 낮은 생명체와 화석 연료로 가득 찬 머나먼 미지의 행성 표면에 좌초되었습니다. 이제 그의 주요 목표는 살아남아 행성을 떠나기 위한 로켓을 만드는 것입니다. 다행스럽게도 주인공은 과학적 배경을 갖고 있기 때문에 증기 엔진부터 외골격, 전력망, 석유 발전소에 이르기까지 모든 기계를 만들 수 있습니다. 행성의 주민들은 우주 비행사에 의해 감염되었다고 생각하기 시작하고 가능한 한 빨리 위협을 제거하려고 노력합니다.\n\n###게임플레이\n플레이어는 처음에는 걷고 나중에 게임에서 차량을 사용하여 지도를 자유롭게 이동할 수 있는 캐릭터 하나만 제어합니다. 플레이어가 탐험하는 미지의 행성에는 석유, 광물, 물, 기타 동물군이 풍부합니다.\n\n플레이어가 제어하는 ​​캐릭터는 스스로 자원을 채굴하거나 제작할 수 있는 도구를 사용하거나 특정 채굴 장비를 제작하여 채굴할 수 있습니다. 후자가 훨씬 더 효과적입니다. 게임 시작부터 자원 처리 및 기타 아이템 개발 단계에서도 마찬가지입니다. 플레이어는 동시에 수행해야 하는 모든 작업을 따라갈 수 없습니다.\n\n이 게임은 행성의 주민들이 플레이어를 죽이고 행성에 대한 손상 원인을 제거하기 시작하면서 타워 디펜스 측면을 특징으로 합니다. 플레이어는 자신을 보호하기 위해 포탑과 지뢰로 구성된 정교한 방어 네트워크를 구축해야 합니다.",
+          "final_price": "40000.00",
+          "price_updated_at": null,
+          "is_singleplayer": true,
+          "is_multiplayer": true,
+          "is_coop": true,
+          "is_korean": false
+        }
+      ],
+      "intent": {
+        "schema_version": 2,
+        "query": "농사를 짓고 마을 주민과 관계를 쌓는 게임",
+        "conditions": [
+          {
+            "text": "농사를 짓고 마을 주민과 관계를 쌓는다",
+            "source_quote": "농사를 짓고 마을 주민과 관계를 쌓는 게임",
+            "strength": "required",
+            "terms": [
+              "농사",
+              "작물 재배",
+              "농장",
+              "crops",
+              "farming",
+              "build relationships",
+              "villagers",
+              "community"
+            ]
+          }
+        ]
+      },
+      "raw_result": {
+        "results": [
+          {
+            "game_id": 48,
+            "match_score": 70,
+            "preference_hits": 0,
+            "title_hits": 0,
+            "reason": "게임 설명에 따르면, 플레이어는 농작물을 심고 돌보며 이웃 마을 주민들과 관계를 맺는 활동을 포함하고 있습니다. 이는 농사를 짓고 마을 주민과 관계를 쌓는 조건을 충족합니다.",
+            "semantic_evidence": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "met",
+                  "evidence_ids": [
+                    "description:4",
+                    "description:5"
+                  ],
+                  "explanation": "게임 설명에 따르면, 플레이어는 농작물을 심고 돌보며 이웃 마을 주민들과 관계를 맺는 활동을 포함하고 있습니다. 이는 농사를 짓고 마을 주민과 관계를 쌓는 조건을 충족합니다.",
+                  "evidence": [
+                    {
+                      "id": "description:4",
+                      "field": "description",
+                      "quote": "The hero has many different activities: plant and care for plants, raise livestock, practice crafts, extract ore, and also enter into relationships with residents of the neighbouring town to earn game money."
+                    },
+                    {
+                      "id": "description:5",
+                      "field": "description",
+                      "quote": "Relationships with characters include communication, performing tasks for money, exchanging, searching for fossils and even military actions and marrying."
+                    }
+                  ]
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          }
+        ],
+        "candidate_count": 1189,
+        "checked_count": 10,
+        "unchecked_count": 1179,
+        "partial": true,
+        "diagnostics": [
+          {
+            "game_id": 1,
+            "title": "Grand Theft Auto V",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "community"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "not_met",
+                  "evidence_ids": [
+                    "description:0",
+                    "description:1",
+                    "description:3",
+                    "description:4",
+                    "description:5",
+                    "description:6"
+                  ],
+                  "explanation": "게임 설명에서 농사나 주민과의 관계를 쌓는 활동에 대한 언급이 없으며, 주로 범죄와 관련된 스토리와 캐릭터 중심의 내용으로 구성되어 있다.",
+                  "evidence": [
+                    {
+                      "id": "description:0",
+                      "field": "description",
+                      "quote": "Rockstar Games went bigger, since their previous installment of the series."
+                    },
+                    {
+                      "id": "description:1",
+                      "field": "description",
+                      "quote": "You get the complicated and realistic world-building from Liberty City of GTA4 in the setting of lively and diverse Los Santos, from an old fan favorite GTA San Andreas."
+                    },
+                    {
+                      "id": "description:3",
+                      "field": "description",
+                      "quote": "Simultaneous storytelling from three unique perspectives: Follow Michael, ex-criminal living his life of leisure away from the past, Franklin, a kid that seeks the better future, and Trevor, the exact past Michael is trying to run away from."
+                    },
+                    {
+                      "id": "description:4",
+                      "field": "description",
+                      "quote": "GTA Online will provide a lot of additional challenge even for the experienced players, coming fresh from the story mode."
+                    },
+                    {
+                      "id": "description:5",
+                      "field": "description",
+                      "quote": "Now you will have other players around that can help you just as likely as ruin your mission."
+                    },
+                    {
+                      "id": "description:6",
+                      "field": "description",
+                      "quote": "Every GTA mechanic up to date can be experienced by players through the unique customizable character, and community content paired with the leveling system tends to keep everyone busy and engaged."
+                    }
+                  ]
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 7,
+            "title": "Left 4 Dead 2",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "community"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "not_met",
+                  "evidence_ids": [
+                    "description:0",
+                    "description:1",
+                    "description:2",
+                    "description:3",
+                    "description:4",
+                    "description:5"
+                  ],
+                  "explanation": "게임 설명에서 농사나 마을 주민과의 관계를 쌓는 활동에 대한 언급이 없으며, 주로 생존과 전투에 초점을 맞추고 있다.",
+                  "evidence": [
+                    {
+                      "id": "description:0",
+                      "field": "description",
+                      "quote": "Cooperative survival continues with a different set of characters."
+                    },
+                    {
+                      "id": "description:1",
+                      "field": "description",
+                      "quote": "New survivors are making their way through 5 campaigns with an added ability to play through the story of the first game as well, using not only expanded arsenal of 20 ranged and 10 melee weapons but improved AI Director."
+                    },
+                    {
+                      "id": "description:2",
+                      "field": "description",
+                      "quote": "Your surroundings and weather will change; enemy and item placement will differ from map to map, from difficulty to difficulty."
+                    },
+                    {
+                      "id": "description:3",
+                      "field": "description",
+                      "quote": "New unique special zombies, placed in the unlucky for the player spot, can end your run."
+                    },
+                    {
+                      "id": "description:4",
+                      "field": "description",
+                      "quote": "High compatibility with community mods will allow you not only to add user-created maps but player models, enemy models, and even in-game music, which will help any player to create the unique experience on top of solid game mechanics."
+                    },
+                    {
+                      "id": "description:5",
+                      "field": "description",
+                      "quote": "Competitive multiplayer mods from arena survival to a head-on competition with another team of survivors are addictive and, in addition to the campaign, will provide you with hundreds of hours of game content."
+                    }
+                  ]
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 23,
+            "title": "Terraria",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "community"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "not_met",
+                  "evidence_ids": [
+                    "description:0",
+                    "description:1",
+                    "description:5"
+                  ],
+                  "explanation": "게임 설명에서 농사나 작물 재배에 대한 언급이 없으며, 마을 주민과의 관계를 쌓는 활동도 명시되어 있지 않다.",
+                  "evidence": [
+                    {
+                      "id": "description:0",
+                      "field": "description",
+                      "quote": "Terraria is a 2D action adventure sandbox game, where players create a character and gather resources in order to gradually craft stronger weapons and armor."
+                    },
+                    {
+                      "id": "description:1",
+                      "field": "description",
+                      "quote": "Players create randomly generated maps that contain different locations within it, and by gathering specific resources and triggering special events, players will fight one of the many in-game bosses."
+                    },
+                    {
+                      "id": "description:5",
+                      "field": "description",
+                      "quote": "After gathering materials, players can craft furniture, and build settlements and houses, since after completing events or finding specific items NPCs will start to arrive, and will require player’s protection."
+                    }
+                  ]
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 40,
+            "title": "The Walking Dead: Season 1",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "농장"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "not_met",
+                  "evidence_ids": [
+                    "description:0",
+                    "description:1",
+                    "description:2",
+                    "description:4",
+                    "description:8"
+                  ],
+                  "explanation": "게임은 농사나 작물 재배와 관련된 내용이 없으며, 마을 주민과의 관계를 쌓는 요소도 포함되어 있지 않다.",
+                  "evidence": [
+                    {
+                      "id": "description:0",
+                      "field": "description",
+                      "quote": "The Walking Dead is a five-part game series set in the same universe as Robert Kirkman’s award-winning comic book series."
+                    },
+                    {
+                      "id": "description:1",
+                      "field": "description",
+                      "quote": "Play as Lee Everett, a convicted criminal, who has been given a second chance at life in a world devastated by the undead."
+                    },
+                    {
+                      "id": "description:2",
+                      "field": "description",
+                      "quote": "With corpses returning to life and survivors stopping at nothing to maintain their own safety, protecting an orphaned girl named Clementine may offer him redemption in a world gone to hell."
+                    },
+                    {
+                      "id": "description:4",
+                      "field": "description",
+                      "quote": "Based on Robert Kirkman’s Eisner-Award winning comic book series, The Walking Dead allows gamers to experience the true horror of the zombie apocalypse A tailored game experience – Live with the profound and lasting consequences of the decisions that you make in each episode."
+                    },
+                    {
+                      "id": "description:8",
+                      "field": "description",
+                      "quote": "Features meaningful decision-making, exploration, problem solving and a constant fight for survival in a world overrun by the undead Artwork inspired by the original comic books"
+                    }
+                  ]
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 48,
+            "title": "Stardew Valley",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "농장"
+                ]
+              }
+            ],
+            "admitted": true,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "met",
+                  "evidence_ids": [
+                    "description:4",
+                    "description:5"
+                  ],
+                  "explanation": "게임 설명에 따르면, 플레이어는 농작물을 심고 돌보며 이웃 마을 주민들과 관계를 맺는 활동을 포함하고 있습니다. 이는 농사를 짓고 마을 주민과 관계를 쌓는 조건을 충족합니다.",
+                  "evidence": [
+                    {
+                      "id": "description:4",
+                      "field": "description",
+                      "quote": "The hero has many different activities: plant and care for plants, raise livestock, practice crafts, extract ore, and also enter into relationships with residents of the neighbouring town to earn game money."
+                    },
+                    {
+                      "id": "description:5",
+                      "field": "description",
+                      "quote": "Relationships with characters include communication, performing tasks for money, exchanging, searching for fossils and even military actions and marrying."
+                    }
+                  ]
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 70,
+            "title": "The Elder Scrolls V: Skyrim Special Edition",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "community"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "not_met",
+                  "evidence_ids": [
+                    "description:0",
+                    "description:1",
+                    "description:2",
+                    "description:3",
+                    "description:4",
+                    "description:5",
+                    "description:6"
+                  ],
+                  "explanation": "게임 설명에는 농사나 주민과의 관계를 쌓는 활동에 대한 언급이 없다.",
+                  "evidence": [
+                    {
+                      "id": "description:0",
+                      "field": "description",
+                      "quote": "The Elder Scrolls V: Skyrim Special Edition is the 2016 reinstallment of the open world fantasy RPG, developed by Bethesda Game Studios."
+                    },
+                    {
+                      "id": "description:1",
+                      "field": "description",
+                      "quote": "Following the original release of 2011, Special Edition focuses on reshaping every sword and ax, polishing every stone in the high castles and the suburbs of the low, overall bringing a renewed experience to its fans and newcomer players."
+                    },
+                    {
+                      "id": "description:2",
+                      "field": "description",
+                      "quote": "After 5 years of the original’s glory, this collection of all the content, available with the game itself, offers to once again set foot on the snowy mountains of the Skyrim province of Tamriel."
+                    },
+                    {
+                      "id": "description:3",
+                      "field": "description",
+                      "quote": "The magnificent open world, full of breathtaking environments and landscapes, welcomes all its players to embark on another journey."
+                    },
+                    {
+                      "id": "description:4",
+                      "field": "description",
+                      "quote": "Explore the even more beautiful flora of Skyrim, fight the most dangerous fauna, and many more."
+                    },
+                    {
+                      "id": "description:5",
+                      "field": "description",
+                      "quote": "The Elder Scrolls V: Skyrim Special Edition now includes full support of community-made and developer-approved mods, allowing for even more exploration and experiments with the in-game contents."
+                    },
+                    {
+                      "id": "description:6",
+                      "field": "description",
+                      "quote": "Continually expanding, the database of various new quests, characters, and locations not disappointing any player, while some modifications try to focus on enhancing the vanilla experience to the maximum."
+                    }
+                  ]
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 83,
+            "title": "Super Meat Boy",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "community"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "not_met",
+                  "evidence_ids": [
+                    "description:0",
+                    "description:1",
+                    "description:2",
+                    "description:3",
+                    "description:4",
+                    "description:5",
+                    "description:6",
+                    "description:7"
+                  ],
+                  "explanation": "게임 설명에 따르면, '슈퍼 미트 보이'는 농사나 마을 주민과의 관계를 쌓는 요소가 전혀 없고, 대신 2D 플랫폼 게임으로서 기계적인 조작과 도전 과제를 중심으로 구성되어 있다.",
+                  "evidence": [
+                    {
+                      "id": "description:0",
+                      "field": "description",
+                      "quote": "Super Meat Boy is a fast-paced 2D platform game that rewards mechanical perfection and accuracy of controls."
+                    },
+                    {
+                      "id": "description:1",
+                      "field": "description",
+                      "quote": "Meat Boy has to save Bandage Girl from Doctor Fetus, by completing the platforming challenges."
+                    },
+                    {
+                      "id": "description:2",
+                      "field": "description",
+                      "quote": "The game has 5 main worlds, each consisting of 20 light levels, 20 dark and harder versions of those levels and a boss fight."
+                    },
+                    {
+                      "id": "description:3",
+                      "field": "description",
+                      "quote": "Meat Boy has only one life and cannot take any damage, but there is no limit on attempts, so players can try and fail the stage until they get it right or collect special bandages."
+                    },
+                    {
+                      "id": "description:4",
+                      "field": "description",
+                      "quote": "Unique replay system will show the player every try they made at the same time right after they completed the level."
+                    },
+                    {
+                      "id": "description:5",
+                      "field": "description",
+                      "quote": "Super Meat boy has multiple characters, some of them are a different skin for Meat Boy and in-game adaptations of other indie-game protagonists, that can be unlocked by completing their special challenge levels, hidden somewhere in the campaign; or by collecting set amount of bandages."
+                    },
+                    {
+                      "id": "description:6",
+                      "field": "description",
+                      "quote": "Players will be able to choose any unlocked character for any level from the main menu."
+                    },
+                    {
+                      "id": "description:7",
+                      "field": "description",
+                      "quote": "The game gives players access to the community created maps, but even without it – Super Meat Boy offers more than 300 levels."
+                    }
+                  ]
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 126,
+            "title": "Unravel Two",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "build relationships"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "not_met",
+                  "evidence_ids": [
+                    "description:2"
+                  ],
+                  "explanation": "게임은 농사나 작물 재배와 관련된 내용이 없으며, 주민과의 관계를 쌓는 대신 'Yarny'라는 캐릭터와의 관계를 강조하고 있다.",
+                  "evidence": [
+                    {
+                      "id": "description:2",
+                      "field": "description",
+                      "quote": "Then build relationships with other Yarnys in local co-op or as a single player, fostering friendship and support as you journey together."
+                    }
+                  ]
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 128,
+            "title": "A Hat in Time",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "community"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "not_met",
+                  "evidence_ids": [
+                    "description:0",
+                    "description:1",
+                    "description:2",
+                    "description:3",
+                    "description:6",
+                    "description:9"
+                  ],
+                  "explanation": "게임 설명에서 농사나 작물 재배, 마을 주민과의 관계를 쌓는 활동에 대한 언급이 없다.",
+                  "evidence": [
+                    {
+                      "id": "description:0",
+                      "field": "description",
+                      "quote": "A Hat in Time is a cute-as-heck 3D platformer featuring a little girl who stitches hats for wicked powers.A little girl and her spaceshipIn A Hat in Time you play as a tiny space-travelling girl with a big tophat."
+                    },
+                    {
+                      "id": "description:1",
+                      "field": "description",
+                      "quote": "Her adventure is halted when all her fuel, the Time Pieces, is lost and scattered across a nearby planet."
+                    },
+                    {
+                      "id": "description:2",
+                      "field": "description",
+                      "quote": "Hat Kid must now jump, fight and stitch new hats to make her way into every nook and cranny of this new world in order to restore her fuel and resume her journey."
+                    },
+                    {
+                      "id": "description:3",
+                      "field": "description",
+                      "quote": "On her way, she'll bump into the menacing Mafia of Cooks, the goofy birds of Dead Bird Studio, the spooky shadows of Subcon Forest, and more!Murder on a train!"
+                    },
+                    {
+                      "id": "description:6",
+                      "field": "description",
+                      "quote": "At one moment you'll be solving the Murder on the Owl Express by finding clues and interrogating the locals, the next moment you'll be the band marshal in The Big Parade, or sneaking through the bird-run Dead Bird Studio!Small child, giant worldsJump freely around in 5 massive worlds with new adventures to discover around every corner!"
+                    },
+                    {
+                      "id": "description:9",
+                      "field": "description",
+                      "quote": "Hats can become even more powerful, by attaching badges that are found, sold and traded by the locals!Community-funded, community-focusedA Hat in Time was successfully funded on Kickstarter, reaching nearly 10 times its goal!"
+                    }
+                  ]
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          },
+          {
+            "game_id": 140,
+            "title": "Turnip Boy Commits Tax Evasion",
+            "lexical_coverage": [
+              {
+                "index": 0,
+                "terms": [
+                  "community"
+                ]
+              }
+            ],
+            "admitted": false,
+            "verification": {
+              "checks": [
+                {
+                  "index": 0,
+                  "status": "not_met",
+                  "evidence_ids": [
+                    "description:0",
+                    "description:1",
+                    "description:2",
+                    "description:3",
+                    "description:4",
+                    "description:5",
+                    "description:6",
+                    "description:7",
+                    "description:8",
+                    "description:9",
+                    "description:10",
+                    "description:11",
+                    "description:12"
+                  ],
+                  "explanation": "게임은 농사를 짓고 마을 주민과 관계를 쌓는 것이 아니라, 탈세와 범죄를 주제로 한 어드벤처 게임이다. 주민과의 관계를 쌓는 활동이 명시적으로 언급되지 않으며, 주된 목표는 세금을 갚기 위한 모험이다.",
+                  "evidence": [
+                    {
+                      "id": "description:0",
+                      "field": "description",
+                      "quote": "Take control of an adorable turnip who happens to be an absolute menace to society."
+                    },
+                    {
+                      "id": "description:1",
+                      "field": "description",
+                      "quote": "After failing to pay taxes and getting evicted from your home, you must go on an epic quest to pay back your massive debt to Mayor Onion."
+                    },
+                    {
+                      "id": "description:2",
+                      "field": "description",
+                      "quote": "Garden tools to solve plantastic puzzles, meet eccentric vegetables and fruits, and take on treacherous fights against animals both big and small."
+                    },
+                    {
+                      "id": "description:3",
+                      "field": "description",
+                      "quote": "Along the journey uncover what’s spoiling this garden community and rise to tear down the corrupt vegetable government!"
+                    },
+                    {
+                      "id": "description:4",
+                      "field": "description",
+                      "quote": "A thrilling, single-player adventure full of tax evasion, petty crimes and more."
+                    },
+                    {
+                      "id": "description:5",
+                      "field": "description",
+                      "quote": "Dungeons full of puzzles, enemies and rare treasures to pay back your debt."
+                    },
+                    {
+                      "id": "description:6",
+                      "field": "description",
+                      "quote": "Battle massive beasts that terrorize the garden community."
+                    },
+                    {
+                      "id": "description:7",
+                      "field": "description",
+                      "quote": "Grow and harvest plants to aid in your journey."
+                    },
+                    {
+                      "id": "description:8",
+                      "field": "description",
+                      "quote": "A large cast of quirky food-based characters, all with their own stories and problems."
+                    },
+                    {
+                      "id": "description:9",
+                      "field": "description",
+                      "quote": "Tons of tax documents to rip up, allowing you to erase your paper trail and potentially destroy the government."
+                    },
+                    {
+                      "id": "description:10",
+                      "field": "description",
+                      "quote": "Earn collectible hats and alternate between which one to wear."
+                    },
+                    {
+                      "id": "description:11",
+                      "field": "description",
+                      "quote": "Multiple endings based on how effectively you commit tax evasion."
+                    },
+                    {
+                      "id": "description:12",
+                      "field": "description",
+                      "quote": "A deep history of the world and how it became what it is."
+                    }
+                  ]
+                }
+              ],
+              "title_support": [],
+              "description_truncated": false
+            }
+          }
+        ],
+        "pipeline": "general-v2-source-ids"
+      },
+      "returned_ids": [
+        48
+      ],
+      "expected_hits": [
+        48
+      ],
+      "expected_missing": [],
+      "forbidden_hits": [],
+      "constraint_violations": [],
+      "duplicate_results": false,
+      "unjudged_ids": [],
+      "expected_ranks": {
+        "48": 1
+      },
+      "returned_games": [
+        {
+          "game_id": 48,
+          "title": "Stardew Valley",
+          "title_ko": "스타듀 밸리",
+          "description": "The hero (in the beginning you can choose gender, name and appearance) - an office worker who inherited an abandoned farm. The landscape of the farm can also be selected. For example, you can decide whether there will be a river nearby for fishing.\nThe farm area needs to be cleared, and it will take time.\nThe hero has many different activities: plant and care for plants, raise livestock, practice crafts, extract ore, and also enter into relationships with residents of the neighbouring town to earn game money. Relationships with characters include communication, performing tasks for money, exchanging, searching for fossils and even military actions and marrying. The character is limited by the reserve of strength and health - both parameters are visible on the screen, and the game automatically puts the hero to rest if the limit of his capabilities is close. The game does not set any ultimate or primary goal, its many possibilities are designed for an unlimited time.",
+          "description_ko": "주인공(시작할 때 성별, 이름, 외모를 선택할 수 있습니다)은 버려진 농장을 물려받은 회사원입니다. 농장의 지형도 선택할 수 있는데, 예를 들어 근처에 낚시를 할 수 있는 강을 둘지 정할 수 있습니다.\n농장 부지는 정리해야 하며, 여기에는 시간이 걸립니다.\n주인공에게는 다양한 활동거리가 있습니다. 작물을 심고 돌보고, 가축을 기르고, 수공예를 익히고, 광석을 캐며, 이웃 마을 주민들과 관계를 맺어 게임 머니를 벌 수 있습니다. 등장인물과의 관계에는 대화, 돈을 위한 심부름 수행, 물물교환, 화석 찾기, 심지어 전투와 결혼까지 포함됩니다. 캐릭터는 체력과 기력 수치에 제약을 받는데, 두 수치 모두 화면에 표시되며, 한계에 가까워지면 게임이 자동으로 주인공을 쉬게 합니다. 게임은 어떤 최종 목표나 주된 목표도 정해두지 않으며, 그 수많은 가능성은 무한한 시간을 위해 설계되어 있습니다.",
+          "final_price": "16000.00",
+          "price_updated_at": "2026-11-24 16:56:20.442793+00:00",
+          "is_singleplayer": true,
+          "is_multiplayer": true,
+          "is_coop": true,
+          "is_korean": true
+        }
+      ],
+      "manual_review": {
+        "state": "pending",
+        "note": "CHECKS_PASS는 대표 ID와 명시 필터 검사 통과만 의미한다. 전체 결과의 관련성과 추천 이유의 근거는 별도 검토한다."
+      },
+      "elapsed_seconds": 29.354
+    }
+  ],
+  "counts": {
+    "CHECKS_PASS": 1
+  }
+}

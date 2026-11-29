@@ -1,0 +1,120 @@
+{
+  "workers_requested": 3,
+  "isolated_cold_cache": true,
+  "records": [
+    {
+      "number": 1,
+      "query": "농사를 짓고 마을 주민과 관계를 쌓는 게임",
+      "expected": [
+        48
+      ],
+      "expected_mode": "all",
+      "status": "ERROR",
+      "error_type": "GMSError",
+      "error": "GMS 연결 실패: ConnectionError",
+      "elapsed_seconds": 3.062,
+      "metrics": {
+        "http_calls": 3,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "usage_responses": 0,
+        "http_errors": 0
+      },
+      "repeat": 0,
+      "stages": {
+        "intent": {
+          "runs": 1,
+          "total_seconds": 3.04,
+          "gms_calls": 3,
+          "gms_seconds": 0.035
+        }
+      }
+    },
+    {
+      "number": 1,
+      "query": "농사를 짓고 마을 주민과 관계를 쌓는 게임",
+      "expected": [
+        48
+      ],
+      "expected_mode": "all",
+      "status": "ERROR",
+      "error_type": "GMSError",
+      "error": "GMS 연결 실패: ConnectionError",
+      "elapsed_seconds": 3.02,
+      "metrics": {
+        "http_calls": 3,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "usage_responses": 0,
+        "http_errors": 0
+      },
+      "repeat": 1,
+      "stages": {
+        "intent": {
+          "runs": 1,
+          "total_seconds": 3.02,
+          "gms_calls": 3,
+          "gms_seconds": 0.016
+        }
+      }
+    },
+    {
+      "number": 7,
+      "query": "혼자 할 수 있는 공간 이동 포털 퍼즐 게임",
+      "expected": [
+        6,
+        3
+      ],
+      "expected_mode": "all",
+      "status": "ERROR",
+      "error_type": "GMSError",
+      "error": "GMS 연결 실패: ConnectionError",
+      "elapsed_seconds": 3.02,
+      "metrics": {
+        "http_calls": 3,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "usage_responses": 0,
+        "http_errors": 0
+      },
+      "repeat": 0,
+      "stages": {
+        "intent": {
+          "runs": 1,
+          "total_seconds": 3.02,
+          "gms_calls": 3,
+          "gms_seconds": 0.017
+        }
+      }
+    },
+    {
+      "number": 7,
+      "query": "혼자 할 수 있는 공간 이동 포털 퍼즐 게임",
+      "expected": [
+        6,
+        3
+      ],
+      "expected_mode": "all",
+      "status": "ERROR",
+      "error_type": "GMSError",
+      "error": "GMS 연결 실패: ConnectionError",
+      "elapsed_seconds": 3.023,
+      "metrics": {
+        "http_calls": 3,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "usage_responses": 0,
+        "http_errors": 0
+      },
+      "repeat": 1,
+      "stages": {
+        "intent": {
+          "runs": 1,
+          "total_seconds": 3.023,
+          "gms_calls": 3,
+          "gms_seconds": 0.02
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "queries": [
+    {
+      "query": "친구와 온라인으로 함께 요리하는 게임",
+      "http": 200,
+      "result_ids": [
+        468
+      ],
+      "scores": [
+        100
+      ],
+      "history_equal": true,
+      "pipeline": "general-v10-individual-ranking"
+    },
+    {
+      "query": "농사를 짓고 마을 주민과 관계를 쌓는 게임",
+      "http": 200,
+      "result_ids": [
+        48
+      ],
+      "scores": [
+        92
+      ],
+      "history_equal": true,
+      "pipeline": "general-v10-individual-ranking"
+    },
+    {
+      "query": "혼자 할 수 있는 공간 이동 포털 퍼즐 게임",
+      "http": 200,
+      "result_ids": [
+        3,
+        6,
+        874,
+        696,
+        1057,
+        398
+      ],
+      "scores": [
+        100,
+        100,
+        100,
+        92,
+        92,
+        75
+      ],
+      "history_equal": true,
+      "pipeline": "general-v10-individual-ranking"
+    }
+  ],
+  "diagnostic_logs_rolled_back": true
+}

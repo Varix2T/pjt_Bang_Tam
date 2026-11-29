@@ -1,0 +1,20 @@
+{
+  "indexed": 1188,
+  "total": 1188,
+  "empty_features": [
+    1163,
+    1175,
+    1176,
+    1177,
+    1180,
+    1184
+  ],
+  "counts": {
+    "mechanic": 4405,
+    "theme": 2672,
+    "mood": 1182,
+    "quality": 965
+  },
+  "issues": [],
+  "original_tables_changed": []
+}
