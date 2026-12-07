@@ -1,0 +1,4 @@
+# 개인 API 키를 보관하는 로컬 환경 파일
+.env
+.env.*
+!.env.example
